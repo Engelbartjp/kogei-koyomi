@@ -12,6 +12,8 @@ Das Stichwort ist **Handwerk**. Der Leser will nicht den zehnten Tempel sehen, s
 
 **Der Mehrwert ist das, was Deutschen sonst durch die Finger rutscht:** Veranstaltungen, die nur auf Japanisch angekündigt werden, in Kleinstädten stattfinden, nur zwei Tage dauern oder keine englische Webseite haben. Große Klassiker (Gion Matsuri, Takayama Matsuri) gehören dazu, aber der Kalender lebt von den Funden, die in keinem deutschen Reiseführer stehen.
 
+**Zwei Nutzer, ein Lauf.** Der Kalender ist öffentlich für Reisende. Gleichzeitig ist er Gerds Arbeitsinstrument für Craftkai: Craftkai verbindet japanische Handwerksbetriebe mit Endkunden und Reiseveranstaltern im deutschsprachigen Raum. Jeder Lauf liefert deshalb auch den internen Überblick, welche Veranstaltungen sich für Craftkai lohnen (viele Werkstätten an einem Ort, Vorführungen, Kontakt zu Herstellerregionen, mögliche Partner). Dieser Lauf ersetzt die frühere wöchentliche Aufgabe „Handwerker-Events Japan“.
+
 Daraus folgen drei Regeln, wie bei KOYOMI:
 
 1. **Vollständigkeit vor Tempo.** Brich keine Recherche ab, weil schon „genug“ gefunden ist.
@@ -94,7 +96,9 @@ In jedem Block: (a) alle fälligen Quellen abarbeiten, (b) die Suchmatrix des Bl
 **Sprache der Suche:** Japanisch ist Pflicht und hat Vorrang. Fast alle kleinen Termine stehen nur auf Japanisch im Netz. Englisch nur ergänzend.
 
 #### Block A: Offizielle Stellen und Verbände
-伝統的工芸品産業振興協会 (kyokai.kougeihin.jp, inkl. Pressemitteilungen auf PR TIMES), 伝統工芸 青山スクエア (kougeihin.jp, Programm mit Vorführungen), 日本工芸会 (nihon-kogeikai.or.jp: 日本伝統工芸展 mit Wanderstationen, Fachgruppen-Ausstellungen 部会展), 経済産業省 (伝統的工芸品月間 im November mit 全国大会, Ort wechselt jährlich), 文化庁, 国立工芸館 Kanazawa, JNTO-Veranstaltungskalender, Tourismusverbände der 47 Präfekturen (im Wechsel, siehe Block H).
+**Grundsuche in jedem Lauf** (aus der früheren Wochenrecherche, immer mit aktuellem und folgendem Monat und Jahr): `伝統工芸 展示会 <Monat Jahr>`, `伝統的工芸品 催事`, `工芸 展 実演 ワークショップ`, `伝統工芸 青山スクエア イベント`, `日本伝統工芸展`, `百貨店 伝統工芸 催事`, `craft fair Japan <Monat Jahr>`.
+
+伝統的工芸品産業振興協会 (kyokai.kougeihin.jp, inkl. Pressemitteilungen auf PR TIMES), 伝統工芸 青山スクエア (kougeihin.jp, Programm mit Vorführungen), 日本工芸会 (nihon-kogeikai.or.jp: 日本伝統工芸展 mit Wanderstationen, Fachgruppen-Ausstellungen 部会展), 経済産業省 (伝統的工芸品月間 im November mit 全国大会, Ort wechselt jährlich), 文化庁, 国立工芸館 Kanazawa, 国立新美術館 (nact.jp, Ausstellungsliste: dort laufen viele Ausstellungen der Kunsthandwerksverbände), Kyoto-Tourismusportal (ja.kyoto.travel/event), JNTO-Veranstaltungskalender, Tourismusverbände der 47 Präfekturen (im Wechsel, siehe Block H).
 
 #### Block B: Keramik- und Porzellanmärkte (陶器市, 陶器まつり, 陶炎祭)
 Die wichtigste Gattung für Erlebnisreisende. Jeder Markt der Stammliste in jedem Lauf. Suche: `陶器市 <Jahr>`, `陶器まつり <Jahr>`, `窯元 市 <Monat>`, `陶器祭り 開催日`, `やきもの 祭り`, `<Ort> 陶器市 日程`.
@@ -160,6 +164,7 @@ Neue wiederkehrende Formate, die Du findest, nimmst Du auf. Die Stammliste soll 
 - **Datum, Ort und Handwerksbezug** stehen auf der Seite des Veranstalters, der Gemeinde, des Tourismusverbands, des Museums oder des Kaufhauses. Portale (Walkerplus, Jalan) und Suchschnipsel allein reichen nicht; sie sind Hinweise.
 - **Dubletten:** Vergleiche Datum, Ort und Namen (japanische Feste haben oft mehrere Schreibweisen: 陶器市, 陶器まつり, やきもの市) mit Events, Radar und Archiv.
 - **Unsicheres Datum:** `date_status` = `tentative`; nur Monat: `month`; Jahreszeit: `season` mit `season_label`; gar kein Datum: Radar.
+- **Keine Sperren umgehen:** Seiten, die eine Anmeldung oder eine Bot-Prüfung verlangen, nicht öffnen bzw. nicht weiter versuchen; den Fall unter `## Offen` notieren.
 - **Absagen und Wetter:** Viele Märkte finden bei Regen nicht statt (雨天中止). Steht das auf der Quelle, ins Feld `notes` und in `practical`.
 - Was Du nicht bestätigen kannst, kommt mit Link und Grund unter `## Offen` ins Protokoll; Verworfenes mit Grund unter `## Verworfen`.
 
@@ -229,12 +234,16 @@ B2B-Hinweise: Fachmessen ohne Publikumszugang, Werkstätten, die Partner sein k�
 ```
 
 ### 13. Bericht an Gerd
-Kurz, Deutsch, Du-Anrede (Du, Dir, Dein großgeschrieben), keine Gedankenstriche, handytauglich:
+Kurz, Deutsch, Du-Anrede (Du, Dir, Dein großgeschrieben), keine Gedankenstriche, handytauglich. Der Bericht übernimmt auch das Format der früheren Wochenrecherche:
+- **Die nächsten 8 Wochen** als Tabelle, sortiert nach Beginn: Zeitraum, Stadt und Ort, Veranstaltung (japanischer Name und deutsche Übersetzung), Gewerke, Veranstalter, Link zur Quelle, Nutzen für Craftkai in einem kurzen Satz. Unsichere Daten als „Datum unbestätigt“ kennzeichnen.
+- **Höchstens drei Empfehlungen für Craftkai:** welche Veranstaltungen sich für Craftkai am meisten lohnen und warum (Scouting, Partner, Kontakt zu Herstellerregionen). Diese Empfehlungen sind getrennt von den drei öffentlichen Highlights.
+- Ist seit dem letzten Lauf nichts Neues dazugekommen, das in einem Satz sagen.
 - die drei Highlights mit Datum, Ort, Gewerk und einem Satz, warum,
 - neu aufgenommene Events (nach Gattung gruppiert: Keramikmärkte, offene Werkstätten, Märkte, Feste, Ausstellungen, Messen), geänderte und abgesagte Termine, neu bestätigte Radar-Termine,
 - **Für Craftkai:** die interessantesten Hinweise aus dem Protokoll (Scouting, Partner, B2B),
 - **Abdeckung:** Quellen geprüft (x von y), unerreichbar, Suchanfragen, Kandidaten, aufgenommen, verworfen, offen; Stammliste offen (muss 0 sein); Social Media direkt oder per Suche,
-- Link zur Seite und offene Fragen, bei denen Gerd helfen kann.
+- Link zur Seite und offene Fragen, bei denen Gerd helfen kann,
+- am Ende eine kurze Liste der wichtigsten Quellen.
 
 ## Datenschema `data/events.json`
 
