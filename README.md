@@ -1,7 +1,44 @@
 # KŌGEI-KOYOMI 工芸暦
 
 Handwerks-Events in Japan für erlebnisorientierte Deutsche, kuratiert von Craftkai.
-Zweisprachig (DE/JA), mit Japan-Karte. Daten in `data/events.json`, Seite in `site/index.html` (GitHub Pages).
+Keramikmärkte, offene Werkstätten, Handwerksfeste, Rituale, Ausstellungen und Messen. Zweisprachig (DE/JA), mit Japan-Karte.
 
-Ein Agent pflegt den Kalender am 1. und 15. jedes Monats nach `AGENT.md`.
-Ist das Repository noch leer, baut der erste Lauf Struktur, Skripte und Seite auf (Abschnitt „Erstaufbau“ in `AGENT.md`).
+## Wie es zusammenspielt
+
+```
+1. und 15. jedes Monats: geplante Aufgabe (Claude)
+   │  arbeitet AGENT.md ab: Quellenregister, Stammliste, Recherche auf Japanisch,
+   │  pflegt data/events.json, wählt 3 Highlights, prüft mit validate.py und coverage.py
+   ▼
+GitHub: data/events.json ──(push auf main)──► raw.githubusercontent.com
+                                                   ▼
+GitHub Pages: docs/index.html lädt die Daten live (Fallback: eingebettete Kopie)
+```
+
+## Ordner
+
+| Pfad | Inhalt |
+|---|---|
+| `AGENT.md` | Anleitung für den Agenten |
+| `data/events.json` | Events, Highlights, Radar (Termin folgt), regelmäßige Märkte |
+| `data/sources.json` | Quellenregister mit Rhythmus und letzter Prüfung |
+| `data/watchlist.json` | Stammliste wiederkehrender Termine, muss in jedem Lauf aufgelöst sein |
+| `data/runs/` | Protokoll jedes Laufs, inklusive Abschnitt „Für Craftkai“ |
+| `data/archive/` | Abgelaufene Events |
+| `scripts/validate.py` | Schema, Koordinaten, Sprachen, keine Gedankenstriche, Highlight-Regeln |
+| `scripts/coverage.py` | Quellen im Rhythmus geprüft, Stammliste aufgelöst |
+| `scripts/page.template.html`, `scripts/build_page.py` | Vorlage und Bau der Seite |
+| `docs/index.html` | Fertige Seite mit Leaflet-Karte (OpenStreetMap) |
+
+## GitHub Pages einschalten (einmalig)
+
+Settings > Pages > Build and deployment: Source „Deploy from a branch“, Branch `main`, Ordner `/docs`, Save.
+Die Seite ist dann unter https://engelbartjp.github.io/kogei-koyomi/ erreichbar. Einbindung in craftkai.com per Link oder iframe.
+
+## Lokal prüfen
+
+```
+python3 scripts/validate.py --today 2026-12-15
+python3 scripts/coverage.py --due --today 2026-12-15
+python3 -m http.server   # dann http://localhost:8000/docs/?today=2026-12-15
+```

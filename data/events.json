@@ -1,0 +1,2556 @@
+{
+  "meta": {
+    "name": "KŌGEI-KOYOMI 工芸暦",
+    "brand": "Craftkai",
+    "schema_version": 1,
+    "updated": "2026-12-15T03:30:00+01:00",
+    "updated_by": "biweekly agent",
+    "next_update": "2027-01-01",
+    "note": {
+      "ja": "掲載情報は主催者の公式発表に基づきます。お出かけ前に公式サイトをご確認ください。",
+      "de": "Angaben nach Veröffentlichungen der Veranstalter, ohne Gewähr. Bitte vor der Reise auf der offiziellen Seite prüfen."
+    }
+  },
+  "highlights": {
+    "2026-12-15": {
+      "soon": "seki-uchizome-2027",
+      "plan": [
+        "takayama-matsuri-haru-2027",
+        "dialogue-kyoto-2027"
+      ],
+      "note": {
+        "ja": "年の瀬から春へ。正月二日の関の打ち初め、春の高山祭、京都のホテルを使った工芸展。",
+        "de": "Vom Jahreswechsel in den Frühling: das erste Schmieden in Seki am 2. Januar, das Frühlingsfest in Takayama und Handwerk in Hotelzimmern in Kyoto."
+      }
+    }
+  },
+  "events": [
+    {
+      "id": "kogeikan-design-chronicle",
+      "title": {
+        "ja": "デザイン・クロニクル展(国立工芸館)",
+        "de": "Design Chronicle im Nationalen Kunsthandwerksmuseum"
+      },
+      "summary": {
+        "ja": "工芸からモダン・デザインへ続く100年を、ドレッサーやミュシャからブロイヤー、イームズまで館蔵品でたどる。",
+        "de": "Hundert Jahre vom Kunsthandwerk zum modernen Design, von Dresser und Mucha bis Breuer und Eames, aus der eigenen Sammlung."
+      },
+      "why": {
+        "ja": "工芸の町・金沢で、手仕事と工業デザインの境目を考えられる展覧会。",
+        "de": "In der Handwerksstadt Kanazawa zeigt die Ausstellung, wo Handarbeit endet und Industriedesign beginnt."
+      },
+      "practical": {
+        "ja": "兼六園周辺文化の森。一般1,200円。月曜休館(1月11日は開館)、12月29日〜1月1日休館。",
+        "de": "Im Museumsviertel am Kenrokuen. 1.200 Yen. Montags geschlossen (11. Januar geöffnet), 29. Dezember bis 1. Januar geschlossen."
+      },
+      "start": "2026-10-09",
+      "end": "2027-01-11",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "9:30〜17:30",
+        "de": "9:30 bis 17:30 Uhr"
+      },
+      "prefecture": {
+        "ja": "石川県",
+        "de": "Ishikawa"
+      },
+      "city": {
+        "ja": "金沢市",
+        "de": "Kanazawa"
+      },
+      "venue": {
+        "ja": "国立工芸館",
+        "de": "National Crafts Museum"
+      },
+      "address_ja": "石川県金沢市出羽町3-2",
+      "lat": 36.5585,
+      "lng": 136.6597,
+      "geo_precision": "venue",
+      "type": "exhibition",
+      "crafts": [
+        "kogei_kunst",
+        "holz",
+        "glas",
+        "metall"
+      ],
+      "kogei": 2,
+      "scale": "medium",
+      "hands_on": false,
+      "english": "partly",
+      "hidden_gem": false,
+      "admission": {
+        "ja": "一般1,200円",
+        "de": "1.200 Yen"
+      },
+      "organizer": "国立工芸館",
+      "url": "https://www.momat.go.jp/craft-museum/exhibitions/573",
+      "sources": [
+        "https://nact.jp/english/artcommons/user/detail/83233"
+      ],
+      "craftkai_note": "",
+      "last_checked": "2026-12-15",
+      "stops": []
+    },
+    {
+      "id": "nihon-mingeikan-ten-2026",
+      "title": {
+        "ja": "2026年度 日本民藝館展 新作工藝公募展",
+        "de": "Mingeikan-Ausstellung 2026: neue Volkskunst aus ganz Japan"
+      },
+      "summary": {
+        "ja": "柳宗悦が創設した日本民藝館で毎年開かれる新作工芸の公募展。陶磁器、織物、染物、木漆工、ガラス、紙工、金工、竹工、藁工など各地の手仕事を展示し、頒布(販売)もする。",
+        "de": "Jährliche Ausstellung neuer Handwerksarbeiten im Japan Folk Crafts Museum, das Soetsu Yanagi gegründet hat. Keramik, Webstoffe, Färbearbeiten, Holz und Lack, Glas, Papier, Metall, Bambus und Stroh aus allen Regionen, und die Stücke werden auch verkauft."
+      },
+      "why": {
+        "ja": "民藝の本拠地で、今まさに作られている手仕事を手に取って買える数少ない機会。",
+        "de": "Im Stammhaus der Mingei-Bewegung kannst Du aktuelle Handarbeit aus ganz Japan nicht nur sehen, sondern auch kaufen."
+      },
+      "practical": {
+        "ja": "京王井の頭線駒場東大前駅から徒歩約7分。一般1,500円。月曜休館。車での来館は不可。",
+        "de": "Keio-Inokashira-Linie bis Komaba-Todaimae, dann rund 7 Minuten zu Fuß. 1.500 Yen. Montags geschlossen. Nicht mit dem Auto anreisen."
+      },
+      "start": "2026-11-22",
+      "end": "2026-12-17",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "10:00〜17:00",
+        "de": "10 bis 17 Uhr"
+      },
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都目黒区",
+        "de": "Tokyo, Meguro"
+      },
+      "venue": {
+        "ja": "日本民藝館",
+        "de": "Japan Folk Crafts Museum (Mingeikan)"
+      },
+      "address_ja": "東京都目黒区駒場4-3-33",
+      "lat": 35.6618,
+      "lng": 139.6828,
+      "geo_precision": "venue",
+      "type": "exhibition",
+      "crafts": [
+        "mingei",
+        "keramik",
+        "textil",
+        "holz",
+        "bambus"
+      ],
+      "kogei": 3,
+      "scale": "medium",
+      "hands_on": false,
+      "english": "partly",
+      "hidden_gem": false,
+      "admission": {
+        "ja": "一般1,500円",
+        "de": "1.500 Yen"
+      },
+      "organizer": "日本民藝館",
+      "url": "https://mingeikan.or.jp/exhibition/special/?lang=ja",
+      "sources": [
+        "https://www.nact.jp/english/artcommons/user/detail/83136"
+      ],
+      "craftkai_note": "Sehr gute Quelle für Werkstätten im Mingei-Umfeld, Ausstellerliste für Scouting nutzen.",
+      "last_checked": "2026-12-15",
+      "stops": []
+    },
+    {
+      "id": "dento-kogeiten-73-matsue",
+      "title": {
+        "ja": "第73回日本伝統工芸展 松江展",
+        "de": "73. Japanische Kunsthandwerksausstellung, Station Matsue"
+      },
+      "summary": {
+        "ja": "陶芸、染織、漆芸、金工、木竹工、人形、諸工芸の7部門。人間国宝の作品や受賞作など約270点を島根県立美術館で展示。週末は作家による列品解説あり。",
+        "de": "Die wichtigste jährliche Kunsthandwerksausstellung Japans auf Tournee: rund 270 Werke aus Keramik, Textil, Lack, Metall, Holz und Bambus, Puppen und weiteren Techniken, darunter Arbeiten lebender Nationalschätze. Am Wochenende Führungen durch die Ausstellenden."
+      },
+      "why": {
+        "ja": "宍道湖のほとりの美術館で、日本最高峰の工芸を東京より落ち着いて見られる。",
+        "de": "Japans höchstes Niveau im Kunsthandwerk, aber ohne das Gedränge in Tokyo und mit Blick auf den Shinji-See."
+      },
+      "practical": {
+        "ja": "JR松江駅から徒歩約15分。開館時間と観覧料は美術館公式サイトで要確認。",
+        "de": "Vom Bahnhof Matsue rund 15 Minuten zu Fuß. Öffnungszeiten und Eintritt auf der Seite des Museums prüfen."
+      },
+      "start": "2026-12-02",
+      "end": "2026-12-25",
+      "date_status": "confirmed",
+      "prefecture": {
+        "ja": "島根県",
+        "de": "Shimane"
+      },
+      "city": {
+        "ja": "松江市",
+        "de": "Matsue"
+      },
+      "venue": {
+        "ja": "島根県立美術館",
+        "de": "Shimane Art Museum"
+      },
+      "address_ja": "島根県松江市袖師町1-5",
+      "lat": 35.4626,
+      "lng": 133.0526,
+      "geo_precision": "venue",
+      "type": "exhibition",
+      "crafts": [
+        "kogei_kunst",
+        "keramik",
+        "lack",
+        "textil",
+        "metall",
+        "holz"
+      ],
+      "kogei": 3,
+      "scale": "medium",
+      "hands_on": false,
+      "english": "no",
+      "hidden_gem": false,
+      "organizer": "日本工芸会 ほか",
+      "url": "https://www.nihonkogeikai.or.jp/exhibition/honten/73/?tab=info",
+      "sources": [
+        "https://nact.jp/english/artcommons/user/detail/81275"
+      ],
+      "craftkai_note": "",
+      "last_checked": "2026-12-15",
+      "stops": []
+    },
+    {
+      "id": "aoyama-kakunodate-kabazaiku-2026",
+      "title": {
+        "ja": "角館・樺細工職人逸品展",
+        "de": "Kirschrinden-Handwerk aus Kakunodate"
+      },
+      "summary": {
+        "ja": "秋田・角館の樺細工(山桜の樹皮を使った工芸)の職人による展示販売と製作実演。",
+        "de": "Verkaufsausstellung und Vorführung von Kabazaiku aus Kakunodate in Akita: Dosen und Kästchen, überzogen mit der Rinde der Bergkirsche."
+      },
+      "why": {
+        "ja": "東北の小さな産地の職人が目の前で樹皮を貼る様子を見られる。",
+        "de": "Du siehst einem Meister aus einem kleinen Handwerksort im Norden zu, wie er Kirschrinde verarbeitet."
+      },
+      "practical": {
+        "ja": "地下鉄青山一丁目駅4番出口から徒歩約3分。入場無料、販売あり。体験は予約制の場合あり。",
+        "de": "U-Bahn Aoyama-itchome, Ausgang 4, rund 3 Minuten zu Fuß. Eintritt frei, Verkauf vor Ort. Workshops teils mit Reservierung."
+      },
+      "start": "2026-12-11",
+      "end": "2026-12-17",
+      "date_status": "confirmed",
+      "type": "exhibition",
+      "crafts": [
+        "holz"
+      ],
+      "kogei": 3,
+      "hands_on": false,
+      "hidden_gem": true,
+      "craftkai_note": "Kabazaiku ist in Deutschland kaum bekannt, Kontakt für Workshops prüfen.",
+      "last_checked": "2026-12-15",
+      "sources": [],
+      "stops": [],
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都港区",
+        "de": "Tokyo, Minato"
+      },
+      "venue": {
+        "ja": "伝統工芸 青山スクエア",
+        "de": "Aoyama Square (Traditional Crafts)"
+      },
+      "address_ja": "東京都港区赤坂8-1-22",
+      "lat": 35.6727,
+      "lng": 139.7254,
+      "geo_precision": "venue",
+      "url": "https://kougeihin.jp/event/",
+      "organizer": "伝統的工芸品産業振興協会",
+      "time": {
+        "ja": "11:00〜19:00",
+        "de": "11 bis 19 Uhr"
+      },
+      "admission": {
+        "ja": "入場無料",
+        "de": "Eintritt frei"
+      },
+      "english": "partly",
+      "scale": "small"
+    },
+    {
+      "id": "aoyama-akazu-haido-2026",
+      "title": {
+        "ja": "赤津焼 拝戸窯 稲山 食卓を飾る器探し",
+        "de": "Akazu-Keramik vom Haido-Ofen"
+      },
+      "summary": {
+        "ja": "瀬戸の赤津焼の窯元による展示販売と製作実演。",
+        "de": "Verkaufsausstellung mit Vorführung eines Akazu-yaki-Ofens aus Seto."
+      },
+      "why": {
+        "ja": "瀬戸焼の中でも七種の釉薬で知られる赤津焼を、作り手から直接買える。",
+        "de": "Akazu-yaki ist für seine sieben klassischen Glasuren bekannt, hier kaufst Du direkt beim Ofen."
+      },
+      "practical": {
+        "ja": "地下鉄青山一丁目駅4番出口から徒歩約3分。入場無料、販売あり。体験は予約制の場合あり。",
+        "de": "U-Bahn Aoyama-itchome, Ausgang 4, rund 3 Minuten zu Fuß. Eintritt frei, Verkauf vor Ort. Workshops teils mit Reservierung."
+      },
+      "start": "2026-12-18",
+      "end": "2026-12-27",
+      "date_status": "confirmed",
+      "type": "exhibition",
+      "crafts": [
+        "keramik"
+      ],
+      "kogei": 3,
+      "hands_on": false,
+      "hidden_gem": false,
+      "craftkai_note": "",
+      "last_checked": "2026-12-15",
+      "sources": [],
+      "stops": [],
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都港区",
+        "de": "Tokyo, Minato"
+      },
+      "venue": {
+        "ja": "伝統工芸 青山スクエア",
+        "de": "Aoyama Square (Traditional Crafts)"
+      },
+      "address_ja": "東京都港区赤坂8-1-22",
+      "lat": 35.6727,
+      "lng": 139.7254,
+      "geo_precision": "venue",
+      "url": "https://kougeihin.jp/event/",
+      "organizer": "伝統的工芸品産業振興協会",
+      "time": {
+        "ja": "11:00〜19:00",
+        "de": "11 bis 19 Uhr"
+      },
+      "admission": {
+        "ja": "入場無料",
+        "de": "Eintritt frei"
+      },
+      "english": "partly",
+      "scale": "small"
+    },
+    {
+      "id": "aoyama-the-master-kyoyaki-2026",
+      "title": {
+        "ja": "THE MASTER 美を極める 技を深める 京焼・清水焼",
+        "de": "THE MASTER: Kyo-yaki und Kiyomizu-yaki"
+      },
+      "summary": {
+        "ja": "京焼・清水焼の作り手による展示販売に、製作実演と製作体験が付く年末年始の企画展。",
+        "de": "Ausstellung zur Kyotoer Keramik über den Jahreswechsel, mit Vorführungen und Mitmach-Workshops."
+      },
+      "why": {
+        "ja": "東京にいながら京都の焼き物の職人と話し、自分でも手を動かせる。",
+        "de": "Mitten in Tokyo mit Kyotoer Töpfern sprechen und selbst etwas machen."
+      },
+      "practical": {
+        "ja": "地下鉄青山一丁目駅4番出口から徒歩約3分。入場無料、販売あり。体験は予約制の場合あり。",
+        "de": "U-Bahn Aoyama-itchome, Ausgang 4, rund 3 Minuten zu Fuß. Eintritt frei, Verkauf vor Ort. Workshops teils mit Reservierung."
+      },
+      "start": "2026-12-18",
+      "end": "2027-01-07",
+      "date_status": "confirmed",
+      "type": "exhibition",
+      "crafts": [
+        "keramik"
+      ],
+      "kogei": 3,
+      "hands_on": true,
+      "hidden_gem": false,
+      "craftkai_note": "Kyotoer Keramik, mögliche Partner für Workshops in Kyoto.",
+      "last_checked": "2026-12-15",
+      "sources": [],
+      "stops": [],
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都港区",
+        "de": "Tokyo, Minato"
+      },
+      "venue": {
+        "ja": "伝統工芸 青山スクエア",
+        "de": "Aoyama Square (Traditional Crafts)"
+      },
+      "address_ja": "東京都港区赤坂8-1-22",
+      "lat": 35.6727,
+      "lng": 139.7254,
+      "geo_precision": "venue",
+      "url": "https://kougeihin.jp/event/",
+      "organizer": "伝統的工芸品産業振興協会",
+      "time": {
+        "ja": "11:00〜19:00",
+        "de": "11 bis 19 Uhr"
+      },
+      "admission": {
+        "ja": "入場無料",
+        "de": "Eintritt frei"
+      },
+      "english": "partly",
+      "scale": "small"
+    },
+    {
+      "id": "toji-shimai-kobo-2026",
+      "title": {
+        "ja": "終い弘法(東寺)",
+        "de": "Shimai-Kobo: letzter Tempelmarkt des Jahres am Toji"
+      },
+      "summary": {
+        "ja": "毎月21日の弘法市のうち、一年最後の市。約1,200の露店に骨董、古道具、器、古着、正月の縁起物が並ぶ。",
+        "de": "Der letzte der monatlichen Kobo-Märkte am Toji in Kyoto: rund 1.200 Stände mit Antiquitäten, altem Werkzeug, Geschirr, alten Kimonos und Glücksbringern für Neujahr."
+      },
+      "why": {
+        "ja": "古い漆器や染付、職人の古道具を世界遺産の境内で掘り出せる。",
+        "de": "Alte Lackschalen, blau bemaltes Porzellan und gebrauchtes Handwerkszeug auf dem Gelände eines Welterbetempels."
+      },
+      "practical": {
+        "ja": "近鉄東寺駅から徒歩約10分。朝早いほど良い品が残る。現金を用意。",
+        "de": "Kintetsu bis Toji, dann rund 10 Minuten zu Fuß. Früh kommen lohnt sich. Bargeld mitnehmen."
+      },
+      "start": "2026-12-21",
+      "end": "2026-12-21",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "8:00〜15:00",
+        "de": "8 bis 15 Uhr"
+      },
+      "prefecture": {
+        "ja": "京都府",
+        "de": "Kyoto"
+      },
+      "city": {
+        "ja": "京都市",
+        "de": "Kyoto"
+      },
+      "venue": {
+        "ja": "東寺",
+        "de": "Toji"
+      },
+      "address_ja": "京都市南区九条町1",
+      "lat": 34.9806,
+      "lng": 135.7478,
+      "geo_precision": "venue",
+      "type": "market",
+      "crafts": [
+        "mingei",
+        "keramik",
+        "lack",
+        "textil"
+      ],
+      "kogei": 1,
+      "scale": "major",
+      "hands_on": false,
+      "english": "partly",
+      "hidden_gem": false,
+      "admission": {
+        "ja": "入場無料",
+        "de": "Eintritt frei"
+      },
+      "organizer": "東寺",
+      "url": "https://ja.kyoto.travel/event/single.php?event_id=5128",
+      "sources": [
+        "http://www.touji-ennichi.com/"
+      ],
+      "craftkai_note": "",
+      "last_checked": "2026-12-15",
+      "stops": []
+    },
+    {
+      "id": "kitano-shimai-tenjin-2026",
+      "title": {
+        "ja": "終い天神(北野天満宮)",
+        "de": "Shimai-Tenjin: letzter Tenjin-Markt des Jahres"
+      },
+      "summary": {
+        "ja": "毎月25日の天神市のうち一年最後の縁日。骨董、古道具、植木、古着、正月用品の露店が朝から並ぶ。",
+        "de": "Der letzte monatliche Tenjin-Markt des Jahres am Kitano-Tenmangu: Antiquitäten, Werkzeug, Pflanzen, alte Kimonos und Neujahrsschmuck."
+      },
+      "why": {
+        "ja": "東寺の終い弘法と合わせて、京都の師走の市を二つ巡れる。",
+        "de": "Zusammen mit dem Shimai-Kobo vier Tage vorher erlebst Du beide großen Jahresendmärkte Kyotos."
+      },
+      "practical": {
+        "ja": "市バス50系統「北野天満宮前」すぐ。多くの露店は9時頃から。",
+        "de": "Stadtbus 50 bis Kitano-Tenmangu-mae. Die meisten Stände öffnen gegen 9 Uhr."
+      },
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "6:30〜21:00",
+        "de": "6:30 bis 21 Uhr"
+      },
+      "prefecture": {
+        "ja": "京都府",
+        "de": "Kyoto"
+      },
+      "city": {
+        "ja": "京都市",
+        "de": "Kyoto"
+      },
+      "venue": {
+        "ja": "北野天満宮",
+        "de": "Kitano-Tenmangu"
+      },
+      "address_ja": "京都市上京区馬喰町",
+      "lat": 35.0312,
+      "lng": 135.7353,
+      "geo_precision": "venue",
+      "type": "market",
+      "crafts": [
+        "mingei",
+        "keramik",
+        "textil"
+      ],
+      "kogei": 1,
+      "scale": "major",
+      "hands_on": false,
+      "english": "partly",
+      "hidden_gem": false,
+      "admission": {
+        "ja": "入場無料",
+        "de": "Eintritt frei"
+      },
+      "organizer": "北野天満宮",
+      "url": "https://ja.kyoto.travel/event/single.php?event_id=2338",
+      "sources": [
+        "https://kitanotenmangu.or.jp/"
+      ],
+      "craftkai_note": "",
+      "last_checked": "2026-12-15",
+      "stops": []
+    },
+    {
+      "id": "kyoto-dento-kogei-taikenkai-34",
+      "title": {
+        "ja": "第34回 京都伝統工芸体験会",
+        "de": "Kyoto: Mitmachtag mit sechs Handwerksbetrieben"
+      },
+      "summary": {
+        "ja": "京都の工房を招いて毎月開かれる体験と販売の会。今回は日吉屋(京和傘)、清水商店(京扇子)、太田畳店(京たたみ)、結丸(水引)、龍村光峯(錦織)が参加。",
+        "de": "Monatlicher Mitmachtag mit Kyotoer Werkstätten. Diesmal: Hiyoshiya (Papierschirme), Shimizu Shoten (Fächer), Ota (Tatami), Yuimaru (Mizuhiki) und Tatsumura Koho (Brokatweberei)."
+      },
+      "why": {
+        "ja": "和傘やミニ畳を30分ほどで作って、その日に持ち帰れる。",
+        "de": "In rund 30 Minuten baust Du einen kleinen Papierschirm oder eine Mini-Tatami und nimmst sie gleich mit."
+      },
+      "practical": {
+        "ja": "阪急烏丸駅・地下鉄四条駅20番出口から徒歩約3分。入場無料、体験は有料(2,000〜8,800円)。機織り体験は当日先着順。",
+        "de": "Hankyu Karasuma oder U-Bahn Shijo, Ausgang 20, rund 3 Minuten zu Fuß. Eintritt frei, Workshops 2.000 bis 8.800 Yen. Weben ohne Reservierung, wer zuerst kommt."
+      },
+      "start": "2026-12-26",
+      "end": "2026-12-27",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "10:30〜17:30",
+        "de": "10:30 bis 17:30 Uhr"
+      },
+      "prefecture": {
+        "ja": "京都府",
+        "de": "Kyoto"
+      },
+      "city": {
+        "ja": "京都市",
+        "de": "Kyoto"
+      },
+      "venue": {
+        "ja": "WAKASA&CO. 京都四条店",
+        "de": "WAKASA&CO., Kyoto Shijo"
+      },
+      "address_ja": "京都市下京区四条烏丸長刀鉾町22 三光ビル",
+      "lat": 35.0035,
+      "lng": 135.7585,
+      "geo_precision": "venue",
+      "type": "workshop_day",
+      "crafts": [
+        "papier",
+        "textil",
+        "bambus",
+        "sonstiges"
+      ],
+      "kogei": 3,
+      "scale": "small",
+      "hands_on": true,
+      "english": "unknown",
+      "hidden_gem": true,
+      "admission": {
+        "ja": "入場無料、体験は有料",
+        "de": "Eintritt frei, Workshops kostenpflichtig"
+      },
+      "organizer": "株式会社わかさ生活",
+      "url": "https://ja.kyoto.travel/event/single.php?event_id=16075",
+      "sources": [],
+      "craftkai_note": "Monatliches Format mit wechselnden Kyotoer Werkstätten, gute Kontaktquelle (Hiyoshiya, Tatsumura Koho).",
+      "last_checked": "2026-12-15",
+      "stops": []
+    },
+    {
+      "id": "ibaraki-touki-kasama-daigakko-10",
+      "title": {
+        "ja": "笠間陶芸大学校の10年と現代陶芸",
+        "de": "Zehn Jahre Töpferschule Kasama und zeitgenössische Keramik"
+      },
+      "summary": {
+        "ja": "笠間陶芸大学校の10年の歩みと、そこから育った作り手を中心に現代陶芸を紹介する茨城県陶芸美術館の企画展。",
+        "de": "Ausstellung im Keramikmuseum der Präfektur Ibaraki über zehn Jahre Töpferschule Kasama und die jungen Keramikerinnen und Keramiker, die dort ausgebildet wurden."
+      },
+      "why": {
+        "ja": "笠間の若い作り手を知ってから、工芸の丘やギャラリーロードで本人の器を探せる。",
+        "de": "Erst die jungen Töpfer im Museum kennenlernen, dann ihre Arbeiten in den Galerien von Kasama suchen."
+      },
+      "practical": {
+        "ja": "JR友部駅から周遊バスまたはタクシー約15分。一般950円。月曜休館(1月11日は開館)。",
+        "de": "Ab JR Tomobe mit Rundbus oder Taxi rund 15 Minuten. 950 Yen. Montags geschlossen (11. Januar geöffnet)."
+      },
+      "start": "2027-01-02",
+      "end": "2027-03-07",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "9:30〜17:00",
+        "de": "9:30 bis 17 Uhr"
+      },
+      "prefecture": {
+        "ja": "茨城県",
+        "de": "Ibaraki"
+      },
+      "city": {
+        "ja": "笠間市",
+        "de": "Kasama"
+      },
+      "venue": {
+        "ja": "茨城県陶芸美術館",
+        "de": "Ibaraki Ceramic Art Museum"
+      },
+      "address_ja": "茨城県笠間市笠間2345 笠間芸術の森公園内",
+      "lat": 36.3815,
+      "lng": 140.2465,
+      "geo_precision": "venue",
+      "type": "exhibition",
+      "crafts": [
+        "keramik"
+      ],
+      "kogei": 3,
+      "scale": "medium",
+      "hands_on": false,
+      "english": "no",
+      "hidden_gem": true,
+      "admission": {
+        "ja": "一般950円",
+        "de": "950 Yen"
+      },
+      "organizer": "茨城県陶芸美術館",
+      "url": "https://www.tougei.museum.ibk.ed.jp/",
+      "sources": [
+        "https://artscape.jp/exhibitions/83983/"
+      ],
+      "combine": {
+        "ja": "隣の笠間工芸の丘では陶芸体験ができる。",
+        "de": "Nebenan im Kasama Craft Hill kannst Du selbst töpfern."
+      },
+      "craftkai_note": "Absolventen der Töpferschule als junge Workshop-Partner im Blick behalten.",
+      "last_checked": "2026-12-15",
+      "stops": []
+    },
+    {
+      "id": "seki-uchizome-2027",
+      "title": {
+        "ja": "古式日本刀鍛錬 打ち初め式 2027",
+        "de": "Seki: Erstes Schmieden des Jahres (Uchizome)"
+      },
+      "summary": {
+        "ja": "刀都・関で毎年1月2日に行われる刀匠の仕事始め。神事の後、古式日本刀鍛錬の実演と、刀剣研磨・外装技術の公開がある。",
+        "de": "Am 2. Januar beginnen die Schwertschmiede von Seki ihr Jahr mit einer Shinto-Zeremonie. Danach wird traditionell geschmiedet, geschliffen und an Scheiden gearbeitet, alles öffentlich."
+      },
+      "why": {
+        "ja": "700年続く関鍛冶の槌音と火花を、目の前で見られる年に一度の日。",
+        "de": "Hammerschläge und Funkenflug einer 700 Jahre alten Schmiedetradition, aus nächster Nähe und nur einmal im Jahr so."
+      },
+      "practical": {
+        "ja": "無料。鍛錬見学は整理券制で90名、9時から伝承館前で1人1枚配布。研磨の見学は整理券不要。伝承館は改修で休館中だが鍛錬場は使用。名鉄・長良川鉄道の関駅などから徒歩またはタクシー。",
+        "de": "Kostenlos. Für das Schmieden gibt es nur 90 Plätze mit Einlasskarte, Ausgabe ab 9 Uhr vor dem Museum, eine pro Person. Schleifen ohne Karte. Das Museum ist wegen Umbau geschlossen, die Schmiede wird aber genutzt. Ab Bahnhof Seki zu Fuß oder mit Taxi."
+      },
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "9:00〜11:00",
+        "de": "9 bis 11 Uhr"
+      },
+      "prefecture": {
+        "ja": "岐阜県",
+        "de": "Gifu"
+      },
+      "city": {
+        "ja": "関市",
+        "de": "Seki"
+      },
+      "venue": {
+        "ja": "関鍛冶伝承館 日本刀鍛錬場",
+        "de": "Seki Kaji Denshokan, Schmiede"
+      },
+      "address_ja": "岐阜県関市南春日町9-1",
+      "lat": 35.487,
+      "lng": 136.914,
+      "geo_precision": "venue",
+      "type": "ritual",
+      "crafts": [
+        "klingen",
+        "metall"
+      ],
+      "kogei": 3,
+      "scale": "small",
+      "hands_on": false,
+      "english": "no",
+      "hidden_gem": true,
+      "admission": {
+        "ja": "無料(整理券制)",
+        "de": "Kostenlos, mit Einlasskarte"
+      },
+      "organizer": "関市",
+      "url": "https://www.kankou-gifu.jp/event/detail_1284.html",
+      "sources": [
+        "https://www.kankou-gifu.jp/spot/detail_4962.html"
+      ],
+      "combine": {
+        "ja": "関の刃物店や「せきてらす」の岐阜関刃物会館で刃物選び。",
+        "de": "Danach Messer kaufen im Seki-Messerhaus im Besucherzentrum Seki Terrace."
+      },
+      "craftkai_note": "Messer und Schwerter: starkes Thema für deutsche Gäste, Kontakt zu Seki-Schmieden für Workshops prüfen.",
+      "last_checked": "2026-12-15",
+      "stops": []
+    },
+    {
+      "id": "aoyama-sado-mumyoi-2027",
+      "title": {
+        "ja": "佐渡無名異焼 玉堂窯元 作陶展",
+        "de": "Mumyoi-Keramik von der Insel Sado"
+      },
+      "summary": {
+        "ja": "佐渡金山の酸化鉄を含む赤土で焼く無名異焼の窯元による作陶展。",
+        "de": "Ausstellung eines Ofens aus Sado, der mit eisenhaltiger roter Erde aus der Umgebung der alten Goldmine brennt."
+      },
+      "why": {
+        "ja": "佐渡まで行かなくても、島の土から生まれた硬く赤い器に出会える。",
+        "de": "Die harte rote Keramik der Insel Sado, ohne die Fähre nehmen zu müssen."
+      },
+      "practical": {
+        "ja": "地下鉄青山一丁目駅4番出口から徒歩約3分。入場無料、販売あり。体験は予約制の場合あり。",
+        "de": "U-Bahn Aoyama-itchome, Ausgang 4, rund 3 Minuten zu Fuß. Eintritt frei, Verkauf vor Ort. Workshops teils mit Reservierung."
+      },
+      "start": "2027-01-04",
+      "end": "2027-01-14",
+      "date_status": "confirmed",
+      "type": "exhibition",
+      "crafts": [
+        "keramik"
+      ],
+      "kogei": 3,
+      "hands_on": false,
+      "hidden_gem": true,
+      "craftkai_note": "",
+      "last_checked": "2026-12-15",
+      "sources": [],
+      "stops": [],
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都港区",
+        "de": "Tokyo, Minato"
+      },
+      "venue": {
+        "ja": "伝統工芸 青山スクエア",
+        "de": "Aoyama Square (Traditional Crafts)"
+      },
+      "address_ja": "東京都港区赤坂8-1-22",
+      "lat": 35.6727,
+      "lng": 139.7254,
+      "geo_precision": "venue",
+      "url": "https://kougeihin.jp/event/",
+      "organizer": "伝統的工芸品産業振興協会",
+      "time": {
+        "ja": "11:00〜19:00",
+        "de": "11 bis 19 Uhr"
+      },
+      "admission": {
+        "ja": "入場無料",
+        "de": "Eintritt frei"
+      },
+      "english": "partly",
+      "scale": "small"
+    },
+    {
+      "id": "tokyo-dento-kogeihin-ten-70",
+      "title": {
+        "ja": "第70回 東京都伝統工芸品展",
+        "de": "70. Ausstellung des traditionellen Tokioter Handwerks"
+      },
+      "summary": {
+        "ja": "新宿髙島屋で開かれる都内最大規模の伝統工芸展。東京の伝統工芸品39品目の展示販売、職人の実演、製作体験、ブースツアー、輪島塗の復興支援コーナーがある。",
+        "de": "Die größte Handwerksausstellung Tokyos im Kaufhaus Takashimaya Shinjuku: 39 traditionelle Handwerke Tokyos mit Verkauf, Vorführungen, Workshops und geführten Rundgängen, dazu ein Bereich mit Wajima-Lack zur Unterstützung der Region nach dem Erdbeben."
+      },
+      "why": {
+        "ja": "江戸切子から東京銀器まで、東京の職人39業種に一つのフロアで会える。",
+        "de": "Von Edo-Kiriko-Glas bis Tokioter Silber: Meister aus 39 Handwerken auf einer Etage."
+      },
+      "practical": {
+        "ja": "新宿駅南口から徒歩約3分。入場無料、製作体験は有料でPeatixから事前予約可。",
+        "de": "Vom Südausgang des Bahnhofs Shinjuku rund 3 Minuten. Eintritt frei, Workshops kostenpflichtig, Reservierung über Peatix möglich."
+      },
+      "start": "2027-01-07",
+      "end": "2027-01-11",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "10:30〜19:30(最終日18:00まで)",
+        "de": "10:30 bis 19:30 Uhr, letzter Tag bis 18 Uhr"
+      },
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都渋谷区",
+        "de": "Tokyo, Shibuya"
+      },
+      "venue": {
+        "ja": "新宿髙島屋 11階催会場",
+        "de": "Takashimaya Shinjuku, 11. Etage"
+      },
+      "address_ja": "東京都渋谷区千駄ヶ谷5-24-2",
+      "lat": 35.6873,
+      "lng": 139.7024,
+      "geo_precision": "venue",
+      "type": "department_store",
+      "crafts": [
+        "glas",
+        "metall",
+        "textil",
+        "puppen",
+        "holz",
+        "lack"
+      ],
+      "kogei": 3,
+      "scale": "major",
+      "hands_on": true,
+      "english": "partly",
+      "hidden_gem": false,
+      "admission": {
+        "ja": "入場無料",
+        "de": "Eintritt frei"
+      },
+      "organizer": "東京都",
+      "url": "https://www.dento-tokyo.metro.tokyo.lg.jp/events/2027/0107.html",
+      "sources": [
+        "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120405"
+      ],
+      "craftkai_note": "39 Tokioter Gewerke an einem Ort, ideal zum Scouten von Werkstätten für Tokyo-Workshops.",
+      "last_checked": "2026-12-15",
+      "stops": []
+    },
+    {
+      "id": "aoyama-kansai-dento-2027",
+      "title": {
+        "ja": "関西の伝統工芸品展",
+        "de": "Traditionelles Handwerk aus Kansai"
+      },
+      "summary": {
+        "ja": "関西各地の伝統的工芸品を集めた展示販売。",
+        "de": "Verkaufsausstellung traditioneller Handwerksprodukte aus der Region Kansai."
+      },
+      "why": {
+        "ja": "京都、大阪、奈良、滋賀などの産地を一度に比べられる。",
+        "de": "Mehrere Handwerksregionen rund um Kyoto, Osaka und Nara auf einen Blick."
+      },
+      "practical": {
+        "ja": "地下鉄青山一丁目駅4番出口から徒歩約3分。入場無料、販売あり。体験は予約制の場合あり。",
+        "de": "U-Bahn Aoyama-itchome, Ausgang 4, rund 3 Minuten zu Fuß. Eintritt frei, Verkauf vor Ort. Workshops teils mit Reservierung."
+      },
+      "start": "2027-01-08",
+      "end": "2027-01-14",
+      "date_status": "confirmed",
+      "type": "exhibition",
+      "crafts": [
+        "kogei_kunst",
+        "sonstiges"
+      ],
+      "kogei": 3,
+      "hands_on": false,
+      "hidden_gem": false,
+      "craftkai_note": "",
+      "last_checked": "2026-12-15",
+      "sources": [],
+      "stops": [],
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都港区",
+        "de": "Tokyo, Minato"
+      },
+      "venue": {
+        "ja": "伝統工芸 青山スクエア",
+        "de": "Aoyama Square (Traditional Crafts)"
+      },
+      "address_ja": "東京都港区赤坂8-1-22",
+      "lat": 35.6727,
+      "lng": 139.7254,
+      "geo_precision": "venue",
+      "url": "https://kougeihin.jp/event/",
+      "organizer": "伝統的工芸品産業振興協会",
+      "time": {
+        "ja": "11:00〜19:00",
+        "de": "11 bis 19 Uhr"
+      },
+      "admission": {
+        "ja": "入場無料",
+        "de": "Eintritt frei"
+      },
+      "english": "partly",
+      "scale": "small"
+    },
+    {
+      "id": "aoyama-izushi-2027",
+      "title": {
+        "ja": "出石焼 240年の時を紡いだ白の美学",
+        "de": "Izushi-Porzellan: 240 Jahre Weiß"
+      },
+      "summary": {
+        "ja": "兵庫県豊岡市出石の白磁、出石焼の展示。",
+        "de": "Ausstellung des schneeweißen Izushi-Porzellans aus Toyooka in der Präfektur Hyogo."
+      },
+      "why": {
+        "ja": "城下町・出石の白磁は国内でも知る人ぞ知る存在。",
+        "de": "Das weiße Porzellan aus der kleinen Burgstadt Izushi kennen selbst in Japan nur Eingeweihte."
+      },
+      "practical": {
+        "ja": "地下鉄青山一丁目駅4番出口から徒歩約3分。入場無料、販売あり。体験は予約制の場合あり。",
+        "de": "U-Bahn Aoyama-itchome, Ausgang 4, rund 3 Minuten zu Fuß. Eintritt frei, Verkauf vor Ort. Workshops teils mit Reservierung."
+      },
+      "start": "2027-01-15",
+      "end": "2027-01-21",
+      "date_status": "confirmed",
+      "type": "exhibition",
+      "crafts": [
+        "porzellan"
+      ],
+      "kogei": 3,
+      "hands_on": false,
+      "hidden_gem": true,
+      "craftkai_note": "",
+      "last_checked": "2026-12-15",
+      "sources": [],
+      "stops": [],
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都港区",
+        "de": "Tokyo, Minato"
+      },
+      "venue": {
+        "ja": "伝統工芸 青山スクエア",
+        "de": "Aoyama Square (Traditional Crafts)"
+      },
+      "address_ja": "東京都港区赤坂8-1-22",
+      "lat": 35.6727,
+      "lng": 139.7254,
+      "geo_precision": "venue",
+      "url": "https://kougeihin.jp/event/",
+      "organizer": "伝統的工芸品産業振興協会",
+      "time": {
+        "ja": "11:00〜19:00",
+        "de": "11 bis 19 Uhr"
+      },
+      "admission": {
+        "ja": "入場無料",
+        "de": "Eintritt frei"
+      },
+      "english": "partly",
+      "scale": "small"
+    },
+    {
+      "id": "toji-hatsu-kobo-2027",
+      "title": {
+        "ja": "初弘法(東寺)",
+        "de": "Hatsu-Kobo: erster Tempelmarkt des Jahres am Toji"
+      },
+      "summary": {
+        "ja": "一年最初の弘法市。骨董、特産品、植木、陶器など約1,000軒の露店が並び、例月より多くの人で賑わう。",
+        "de": "Erster Kobo-Markt des Jahres: rund 1.000 Stände mit Antiquitäten, Regionalprodukten, Pflanzen und Keramik, mehr Andrang als sonst."
+      },
+      "why": {
+        "ja": "正月明けの京都で、古い器や道具を探す一日。",
+        "de": "Ein Tag zwischen alten Schalen und Werkzeugen im Kyoto nach Neujahr."
+      },
+      "practical": {
+        "ja": "近鉄東寺駅から徒歩約10分。現金を用意。",
+        "de": "Kintetsu bis Toji, rund 10 Minuten zu Fuß. Bargeld mitnehmen."
+      },
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "8:00〜15:00",
+        "de": "8 bis 15 Uhr"
+      },
+      "prefecture": {
+        "ja": "京都府",
+        "de": "Kyoto"
+      },
+      "city": {
+        "ja": "京都市",
+        "de": "Kyoto"
+      },
+      "venue": {
+        "ja": "東寺",
+        "de": "Toji"
+      },
+      "address_ja": "京都市南区九条町1",
+      "lat": 34.9806,
+      "lng": 135.7478,
+      "geo_precision": "venue",
+      "type": "market",
+      "crafts": [
+        "mingei",
+        "keramik"
+      ],
+      "kogei": 1,
+      "scale": "major",
+      "hands_on": false,
+      "english": "partly",
+      "hidden_gem": false,
+      "admission": {
+        "ja": "入場無料",
+        "de": "Eintritt frei"
+      },
+      "organizer": "東寺",
+      "url": "https://ja.kyoto.travel/event/single.php?event_id=2498",
+      "sources": [
+        "http://www.touji-ennichi.com/"
+      ],
+      "craftkai_note": "",
+      "last_checked": "2026-12-15",
+      "stops": []
+    },
+    {
+      "id": "aoyama-edo-kimekomi-2027",
+      "title": {
+        "ja": "江戸木目込人形 有松人形工房展",
+        "de": "Edo-Kimekomi-Puppen"
+      },
+      "summary": {
+        "ja": "桐塑の人形に布を木目込む江戸木目込人形の工房展。",
+        "de": "Werkstattausstellung von Edo-Kimekomi-Puppen, bei denen Stoff in Rillen eines Holzkörpers gedrückt wird."
+      },
+      "why": {
+        "ja": "ひな祭り前のこの時期だけの、人形づくりの細かな技。",
+        "de": "Kurz vor dem Puppenfest im März zeigt sich die feine Technik der Puppenmacher."
+      },
+      "practical": {
+        "ja": "地下鉄青山一丁目駅4番出口から徒歩約3分。入場無料、販売あり。体験は予約制の場合あり。",
+        "de": "U-Bahn Aoyama-itchome, Ausgang 4, rund 3 Minuten zu Fuß. Eintritt frei, Verkauf vor Ort. Workshops teils mit Reservierung."
+      },
+      "start": "2027-01-22",
+      "end": "2027-01-28",
+      "date_status": "confirmed",
+      "type": "exhibition",
+      "crafts": [
+        "puppen",
+        "textil"
+      ],
+      "kogei": 3,
+      "hands_on": false,
+      "hidden_gem": false,
+      "craftkai_note": "",
+      "last_checked": "2026-12-15",
+      "sources": [],
+      "stops": [],
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都港区",
+        "de": "Tokyo, Minato"
+      },
+      "venue": {
+        "ja": "伝統工芸 青山スクエア",
+        "de": "Aoyama Square (Traditional Crafts)"
+      },
+      "address_ja": "東京都港区赤坂8-1-22",
+      "lat": 35.6727,
+      "lng": 139.7254,
+      "geo_precision": "venue",
+      "url": "https://kougeihin.jp/event/",
+      "organizer": "伝統的工芸品産業振興協会",
+      "time": {
+        "ja": "11:00〜19:00",
+        "de": "11 bis 19 Uhr"
+      },
+      "admission": {
+        "ja": "入場無料",
+        "de": "Eintritt frei"
+      },
+      "english": "partly",
+      "scale": "small"
+    },
+    {
+      "id": "aoyama-mashiko-dento-kogeishi-2027",
+      "title": {
+        "ja": "益子焼伝統工芸士展",
+        "de": "Ausstellung der Mashiko-Meister"
+      },
+      "summary": {
+        "ja": "益子焼の伝統工芸士による作品展。",
+        "de": "Ausstellung der zertifizierten Meister des Mashiko-Steinzeugs."
+      },
+      "why": {
+        "ja": "春の陶器市の前に、益子の作り手を東京で知っておける。",
+        "de": "Lerne die Töpfer aus Mashiko schon vor dem großen Frühjahrsmarkt in Tokyo kennen."
+      },
+      "practical": {
+        "ja": "地下鉄青山一丁目駅4番出口から徒歩約3分。入場無料、販売あり。体験は予約制の場合あり。",
+        "de": "U-Bahn Aoyama-itchome, Ausgang 4, rund 3 Minuten zu Fuß. Eintritt frei, Verkauf vor Ort. Workshops teils mit Reservierung."
+      },
+      "start": "2027-01-22",
+      "end": "2027-02-04",
+      "date_status": "confirmed",
+      "type": "exhibition",
+      "crafts": [
+        "keramik"
+      ],
+      "kogei": 3,
+      "hands_on": false,
+      "hidden_gem": false,
+      "craftkai_note": "Mashiko-Meister vor dem Frühjahrsmarkt ansprechen.",
+      "last_checked": "2026-12-15",
+      "sources": [],
+      "stops": [],
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都港区",
+        "de": "Tokyo, Minato"
+      },
+      "venue": {
+        "ja": "伝統工芸 青山スクエア",
+        "de": "Aoyama Square (Traditional Crafts)"
+      },
+      "address_ja": "東京都港区赤坂8-1-22",
+      "lat": 35.6727,
+      "lng": 139.7254,
+      "geo_precision": "venue",
+      "url": "https://kougeihin.jp/event/",
+      "organizer": "伝統的工芸品産業振興協会",
+      "time": {
+        "ja": "11:00〜19:00",
+        "de": "11 bis 19 Uhr"
+      },
+      "admission": {
+        "ja": "入場無料",
+        "de": "Eintritt frei"
+      },
+      "english": "partly",
+      "scale": "small"
+    },
+    {
+      "id": "dento-kogeiten-73-fukuoka",
+      "title": {
+        "ja": "第73回日本伝統工芸展 福岡展",
+        "de": "73. Japanische Kunsthandwerksausstellung, Station Fukuoka"
+      },
+      "summary": {
+        "ja": "全国を巡回する日本伝統工芸展の福岡会場。7部門の入選・入賞作と人間国宝の作品を展示。",
+        "de": "Station Fukuoka der wichtigsten Kunsthandwerksausstellung Japans, mit ausgewählten Werken aus sieben Sparten und Arbeiten lebender Nationalschätze."
+      },
+      "why": {
+        "ja": "入場無料で日本の工芸の最高水準を一度に見られる。九州の窯元巡りの起点にも。",
+        "de": "Japans Spitzenhandwerk kostenlos an einem Ort, ein guter Start für eine Reise zu den Öfen Kyushus."
+      },
+      "practical": {
+        "ja": "天神の福岡三越。入場無料。最終日は17時閉場。",
+        "de": "Im Kaufhaus Mitsukoshi in Tenjin. Eintritt frei. Am letzten Tag bis 17 Uhr."
+      },
+      "start": "2027-02-03",
+      "end": "2027-02-08",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "10:00〜19:00",
+        "de": "10 bis 19 Uhr"
+      },
+      "prefecture": {
+        "ja": "福岡県",
+        "de": "Fukuoka"
+      },
+      "city": {
+        "ja": "福岡市",
+        "de": "Fukuoka"
+      },
+      "venue": {
+        "ja": "福岡三越",
+        "de": "Fukuoka Mitsukoshi"
+      },
+      "address_ja": "福岡市中央区天神2-1-1",
+      "lat": 33.5893,
+      "lng": 130.3992,
+      "geo_precision": "venue",
+      "type": "exhibition",
+      "crafts": [
+        "kogei_kunst",
+        "keramik",
+        "lack",
+        "textil",
+        "metall",
+        "holz"
+      ],
+      "kogei": 3,
+      "scale": "medium",
+      "hands_on": false,
+      "english": "no",
+      "hidden_gem": false,
+      "admission": {
+        "ja": "入場無料",
+        "de": "Eintritt frei"
+      },
+      "organizer": "日本工芸会 ほか",
+      "url": "https://www.nihonkogeikai.or.jp/exhibition/honten/73/?tab=info",
+      "sources": [
+        "https://nact.jp/english/artcommons/user/detail/82686"
+      ],
+      "craftkai_note": "",
+      "last_checked": "2026-12-15",
+      "stops": []
+    },
+    {
+      "id": "aoyama-kamo-kiri-tansu-2027",
+      "title": {
+        "ja": "加茂桐簞笥展",
+        "de": "Kiri-Kommoden aus Kamo"
+      },
+      "summary": {
+        "ja": "新潟県加茂市の桐簞笥の展示。",
+        "de": "Ausstellung der Kommoden aus Paulownienholz aus Kamo in Niigata."
+      },
+      "why": {
+        "ja": "国内生産の大部分を占める加茂の桐簞笥を、木の香りごと確かめられる。",
+        "de": "Kamo stellt einen Großteil der japanischen Paulownia-Kommoden her, hier riechst Du das Holz."
+      },
+      "practical": {
+        "ja": "地下鉄青山一丁目駅4番出口から徒歩約3分。入場無料、販売あり。体験は予約制の場合あり。",
+        "de": "U-Bahn Aoyama-itchome, Ausgang 4, rund 3 Minuten zu Fuß. Eintritt frei, Verkauf vor Ort. Workshops teils mit Reservierung."
+      },
+      "start": "2027-02-05",
+      "end": "2027-02-18",
+      "date_status": "confirmed",
+      "type": "exhibition",
+      "crafts": [
+        "holz"
+      ],
+      "kogei": 3,
+      "hands_on": false,
+      "hidden_gem": false,
+      "craftkai_note": "Holzhandwerk: passt zum Craftkai-Schwerpunkt Holz.",
+      "last_checked": "2026-12-15",
+      "sources": [],
+      "stops": [],
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都港区",
+        "de": "Tokyo, Minato"
+      },
+      "venue": {
+        "ja": "伝統工芸 青山スクエア",
+        "de": "Aoyama Square (Traditional Crafts)"
+      },
+      "address_ja": "東京都港区赤坂8-1-22",
+      "lat": 35.6727,
+      "lng": 139.7254,
+      "geo_precision": "venue",
+      "url": "https://kougeihin.jp/event/",
+      "organizer": "伝統的工芸品産業振興協会",
+      "time": {
+        "ja": "11:00〜19:00",
+        "de": "11 bis 19 Uhr"
+      },
+      "admission": {
+        "ja": "入場無料",
+        "de": "Eintritt frei"
+      },
+      "english": "partly",
+      "scale": "small"
+    },
+    {
+      "id": "hari-kuyo-asakusa-2027",
+      "title": {
+        "ja": "針供養会(浅草寺 淡島堂)",
+        "de": "Hari-Kuyo: Totenfeier für Nadeln in Asakusa"
+      },
+      "summary": {
+        "ja": "折れたり曲がったりした縫い針を豆腐に刺して供養し、裁縫の上達を祈る行事。浅草寺の淡島堂で毎年2月8日に行われる。",
+        "de": "Bei diesem Ritual werden gebrochene Näh- und Stecknadeln in Tofu gesteckt und mit Dank verabschiedet. Im Awashima-Schrein des Sensoji jedes Jahr am 8. Februar."
+      },
+      "why": {
+        "ja": "道具に感謝する日本の考え方を、和裁の職人たちと一緒に体験できる。",
+        "de": "Die japanische Haltung, Werkzeug zu danken, erlebst Du hier neben Schneiderinnen und Kimononähern."
+      },
+      "practical": {
+        "ja": "浅草駅から徒歩約5分。参拝自由。時刻は浅草寺の年中行事表に記載なし、当日現地で確認。",
+        "de": "Vom Bahnhof Asakusa rund 5 Minuten. Freier Zutritt. Eine Uhrzeit nennt der Tempel nicht, vor Ort nachfragen."
+      },
+      "start": "2027-02-08",
+      "end": "2027-02-08",
+      "date_status": "confirmed",
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都台東区",
+        "de": "Tokyo, Taito"
+      },
+      "venue": {
+        "ja": "浅草寺 淡島堂",
+        "de": "Sensoji, Awashima-do"
+      },
+      "address_ja": "東京都台東区浅草2-3-1",
+      "lat": 35.7148,
+      "lng": 139.7957,
+      "geo_precision": "venue",
+      "type": "ritual",
+      "crafts": [
+        "textil"
+      ],
+      "kogei": 2,
+      "scale": "small",
+      "hands_on": false,
+      "english": "no",
+      "hidden_gem": true,
+      "admission": {
+        "ja": "無料",
+        "de": "Kostenlos"
+      },
+      "organizer": "浅草寺",
+      "url": "https://www.senso-ji.jp/annual_event/",
+      "sources": [],
+      "craftkai_note": "",
+      "last_checked": "2026-12-15",
+      "stops": []
+    },
+    {
+      "id": "hari-kuyo-horinji-2027",
+      "title": {
+        "ja": "針供養(虚空蔵法輪寺)",
+        "de": "Hari-Kuyo im Horinji, Arashiyama"
+      },
+      "summary": {
+        "ja": "清和天皇が針を納める堂を建てたと伝わる嵐山の法輪寺の針供養。コンニャクに飾り糸の付いた長い針を刺して供養する。",
+        "de": "Nadelgedenken im Horinji in Arashiyama, wo der Brauch der Überlieferung nach begann. Lange Nadeln mit bunten Fäden werden in Konjak gesteckt."
+      },
+      "why": {
+        "ja": "嵐山の静かな寺で、京都の針供養の源流に触れられる。",
+        "de": "In einem ruhigen Tempel in Arashiyama siehst Du den Ursprung dieses Rituals."
+      },
+      "practical": {
+        "ja": "市バス28系統「嵐山公園」下車。法要は13時から、甘酒の接待あり。",
+        "de": "Stadtbus 28 bis Arashiyama-koen. Zeremonie ab 13 Uhr, dazu gibt es Amazake."
+      },
+      "start": "2027-02-08",
+      "end": "2027-02-08",
+      "date_status": "tentative",
+      "time": {
+        "ja": "13:00〜",
+        "de": "ab 13 Uhr"
+      },
+      "prefecture": {
+        "ja": "京都府",
+        "de": "Kyoto"
+      },
+      "city": {
+        "ja": "京都市",
+        "de": "Kyoto"
+      },
+      "venue": {
+        "ja": "虚空蔵法輪寺",
+        "de": "Kokuzo Horinji"
+      },
+      "address_ja": "京都市西京区嵐山虚空蔵山町",
+      "lat": 35.0118,
+      "lng": 135.6785,
+      "geo_precision": "venue",
+      "type": "ritual",
+      "crafts": [
+        "textil"
+      ],
+      "kogei": 2,
+      "scale": "small",
+      "hands_on": false,
+      "english": "no",
+      "hidden_gem": true,
+      "admission": {
+        "ja": "無料",
+        "de": "Kostenlos"
+      },
+      "organizer": "虚空蔵法輪寺",
+      "url": "https://www.kokuzohourinji.com/events.html",
+      "sources": [
+        "https://ja.kyoto.travel/event/single.php?event_id=2573"
+      ],
+      "craftkai_note": "",
+      "last_checked": "2026-12-15",
+      "stops": []
+    },
+    {
+      "id": "aoyama-ueda-tsumugi-2027",
+      "title": {
+        "ja": "手織り上田紬 小岩井紬工房展",
+        "de": "Handgewebter Ueda-Tsumugi"
+      },
+      "summary": {
+        "ja": "長野県上田の手織り紬の工房展。",
+        "de": "Werkstattausstellung handgewebter Seidenstoffe aus Ueda in Nagano."
+      },
+      "why": {
+        "ja": "大島、結城と並ぶ日本三大紬のひとつを工房から直接。",
+        "de": "Einer der drei berühmtesten Tsumugi-Stoffe Japans, direkt aus der Werkstatt."
+      },
+      "practical": {
+        "ja": "地下鉄青山一丁目駅4番出口から徒歩約3分。入場無料、販売あり。体験は予約制の場合あり。",
+        "de": "U-Bahn Aoyama-itchome, Ausgang 4, rund 3 Minuten zu Fuß. Eintritt frei, Verkauf vor Ort. Workshops teils mit Reservierung."
+      },
+      "start": "2027-02-12",
+      "end": "2027-02-18",
+      "date_status": "confirmed",
+      "type": "exhibition",
+      "crafts": [
+        "textil"
+      ],
+      "kogei": 3,
+      "hands_on": false,
+      "hidden_gem": false,
+      "craftkai_note": "",
+      "last_checked": "2026-12-15",
+      "sources": [],
+      "stops": [],
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都港区",
+        "de": "Tokyo, Minato"
+      },
+      "venue": {
+        "ja": "伝統工芸 青山スクエア",
+        "de": "Aoyama Square (Traditional Crafts)"
+      },
+      "address_ja": "東京都港区赤坂8-1-22",
+      "lat": 35.6727,
+      "lng": 139.7254,
+      "geo_precision": "venue",
+      "url": "https://kougeihin.jp/event/",
+      "organizer": "伝統的工芸品産業振興協会",
+      "time": {
+        "ja": "11:00〜19:00",
+        "de": "11 bis 19 Uhr"
+      },
+      "admission": {
+        "ja": "入場無料",
+        "de": "Eintritt frei"
+      },
+      "english": "partly",
+      "scale": "small"
+    },
+    {
+      "id": "dento-kogeiten-73-hiroshima",
+      "title": {
+        "ja": "第73回日本伝統工芸展 広島展",
+        "de": "73. Japanische Kunsthandwerksausstellung, Station Hiroshima"
+      },
+      "summary": {
+        "ja": "全国巡回の日本伝統工芸展、広島県立美術館会場。7部門の工芸作品を展示。",
+        "de": "Station Hiroshima der landesweiten Kunsthandwerksausstellung mit Werken aus sieben Sparten."
+      },
+      "why": {
+        "ja": "縮景園の隣の美術館で、工芸の名品と日本庭園を一緒に楽しめる。",
+        "de": "Das Museum liegt direkt am Shukkeien-Garten, Spitzenhandwerk und Gartenkunst an einem Nachmittag."
+      },
+      "practical": {
+        "ja": "広島駅から路面電車またはバス。観覧は有料。",
+        "de": "Ab Bahnhof Hiroshima mit Straßenbahn oder Bus. Eintritt kostenpflichtig."
+      },
+      "start": "2027-02-17",
+      "end": "2027-03-07",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "9:00〜17:00",
+        "de": "9 bis 17 Uhr"
+      },
+      "prefecture": {
+        "ja": "広島県",
+        "de": "Hiroshima"
+      },
+      "city": {
+        "ja": "広島市",
+        "de": "Hiroshima"
+      },
+      "venue": {
+        "ja": "広島県立美術館",
+        "de": "Hiroshima Prefectural Art Museum"
+      },
+      "address_ja": "広島市中区上幟町2-22",
+      "lat": 34.3979,
+      "lng": 132.4683,
+      "geo_precision": "venue",
+      "type": "exhibition",
+      "crafts": [
+        "kogei_kunst",
+        "keramik",
+        "lack",
+        "textil",
+        "metall",
+        "holz"
+      ],
+      "kogei": 3,
+      "scale": "medium",
+      "hands_on": false,
+      "english": "no",
+      "hidden_gem": false,
+      "admission": {
+        "ja": "有料",
+        "de": "Kostenpflichtig"
+      },
+      "organizer": "日本工芸会 ほか",
+      "url": "https://www.nihonkogeikai.or.jp/exhibition/honten/73/?tab=info",
+      "sources": [
+        "https://nact.jp/english/artcommons/user/detail/82686"
+      ],
+      "craftkai_note": "",
+      "last_checked": "2026-12-15",
+      "stops": []
+    },
+    {
+      "id": "aoyama-taito-ku-2027",
+      "title": {
+        "ja": "粋な職人に会えるまち 台東区の伝統工芸品展",
+        "de": "Handwerk aus Taito (Asakusa, Ueno)"
+      },
+      "summary": {
+        "ja": "浅草や上野を含む台東区の伝統工芸品を集めた展示。",
+        "de": "Ausstellung des traditionellen Handwerks aus dem Bezirk Taito mit Asakusa und Ueno."
+      },
+      "why": {
+        "ja": "見た後で浅草周辺の工房を実際に訪ねる計画が立てられる。",
+        "de": "Danach kannst Du die Werkstätten rund um Asakusa gezielt besuchen."
+      },
+      "practical": {
+        "ja": "地下鉄青山一丁目駅4番出口から徒歩約3分。入場無料、販売あり。体験は予約制の場合あり。",
+        "de": "U-Bahn Aoyama-itchome, Ausgang 4, rund 3 Minuten zu Fuß. Eintritt frei, Verkauf vor Ort. Workshops teils mit Reservierung."
+      },
+      "start": "2027-02-19",
+      "end": "2027-03-04",
+      "date_status": "confirmed",
+      "type": "exhibition",
+      "crafts": [
+        "sonstiges",
+        "leder",
+        "metall",
+        "textil"
+      ],
+      "kogei": 3,
+      "hands_on": false,
+      "hidden_gem": false,
+      "craftkai_note": "Taito: viele kleine Werkstätten, gute Kandidaten für Tokyo-Workshops.",
+      "last_checked": "2026-12-15",
+      "sources": [],
+      "stops": [],
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都港区",
+        "de": "Tokyo, Minato"
+      },
+      "venue": {
+        "ja": "伝統工芸 青山スクエア",
+        "de": "Aoyama Square (Traditional Crafts)"
+      },
+      "address_ja": "東京都港区赤坂8-1-22",
+      "lat": 35.6727,
+      "lng": 139.7254,
+      "geo_precision": "venue",
+      "url": "https://kougeihin.jp/event/",
+      "organizer": "伝統的工芸品産業振興協会",
+      "time": {
+        "ja": "11:00〜19:00",
+        "de": "11 bis 19 Uhr"
+      },
+      "admission": {
+        "ja": "入場無料",
+        "de": "Eintritt frei"
+      },
+      "english": "partly",
+      "scale": "small"
+    },
+    {
+      "id": "art-fair-tokyo-21",
+      "title": {
+        "ja": "ART FAIR TOKYO 21",
+        "de": "Art Fair Tokyo 21 (mit Kunsthandwerk)"
+      },
+      "summary": {
+        "ja": "日本最大級のアートフェア。古美術、工芸から現代美術まで約140軒のギャラリーが出展し、工芸のギャラリーや輪島漆芸技術研究所のような出展者も加わる。",
+        "de": "Japans größte Kunstmesse mit rund 140 Galerien von Antiquitäten über Kunsthandwerk bis zur Gegenwartskunst, zuletzt auch mit Kunsthandwerksgalerien und dem Lackinstitut aus Wajima."
+      },
+      "why": {
+        "ja": "工芸を美術として扱うギャラリーが一堂に会する、目を鍛える三日間。",
+        "de": "Drei Tage, an denen Kunsthandwerk als Kunst gehandelt wird, gut um das Auge zu schulen."
+      },
+      "practical": {
+        "ja": "東京国際フォーラム ホールE。11日は招待日、一般は12日から14日。入場は有料(前回ワンデーパス5,000円)。",
+        "de": "Tokyo International Forum, Halle E. 11. März nur Einladung, öffentlich 12. bis 14. März. Eintritt zuletzt 5.000 Yen pro Tag."
+      },
+      "start": "2027-03-12",
+      "end": "2027-03-14",
+      "date_status": "confirmed",
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都千代田区",
+        "de": "Tokyo, Chiyoda"
+      },
+      "venue": {
+        "ja": "東京国際フォーラム",
+        "de": "Tokyo International Forum"
+      },
+      "address_ja": "東京都千代田区丸の内3-5-1",
+      "lat": 35.6766,
+      "lng": 139.7636,
+      "geo_precision": "venue",
+      "type": "trade_fair",
+      "crafts": [
+        "kogei_kunst",
+        "lack",
+        "keramik"
+      ],
+      "kogei": 1,
+      "scale": "major",
+      "hands_on": false,
+      "english": "yes",
+      "hidden_gem": false,
+      "admission": {
+        "ja": "有料",
+        "de": "Kostenpflichtig"
+      },
+      "organizer": "aTOKYO",
+      "url": "https://artfairtokyo.com/",
+      "sources": [
+        "https://artfairtokyo.com/public_notices"
+      ],
+      "craftkai_note": "",
+      "last_checked": "2026-12-15",
+      "stops": []
+    },
+    {
+      "id": "dialogue-kyoto-2027",
+      "title": {
+        "ja": "Kyoto Crafts Exhibition DIALOGUE 2027",
+        "de": "DIALOGUE 2027: Handwerk in Hotelzimmern, Kyoto"
+      },
+      "summary": {
+        "ja": "ホテル カンラ 京都の客室を会場に、全国の工芸や手仕事の作り手が展示販売する。10回目の今回は過去最多の95ブランド。一般来場はMARKET DAYの12日と13日。",
+        "de": "Handwerksbetriebe aus ganz Japan stellen in den Zimmern des Hotel Kanra Kyoto aus und verkaufen. Zur zehnten Ausgabe kommen 95 Marken, so viele wie nie. Für alle offen am 12. und 13. März (Market Day)."
+      },
+      "why": {
+        "ja": "一部屋ごとに作り手と一対一で話せる、ホテルを丸ごと使った工芸展。",
+        "de": "Ein ganzes Hotel voller Handwerk, und in jedem Zimmer sprichst Du direkt mit den Machern."
+      },
+      "practical": {
+        "ja": "地下鉄五条駅から徒歩約1分。MARKET DAYは有料(前回1,000円)。10日と11日はバイヤー招待日。",
+        "de": "U-Bahn Gojo, rund 1 Minute zu Fuß. Market Day kostenpflichtig (zuletzt 1.000 Yen). 10. und 11. März nur für eingeladene Einkäufer."
+      },
+      "start": "2027-03-12",
+      "end": "2027-03-13",
+      "date_status": "confirmed",
+      "prefecture": {
+        "ja": "京都府",
+        "de": "Kyoto"
+      },
+      "city": {
+        "ja": "京都市",
+        "de": "Kyoto"
+      },
+      "venue": {
+        "ja": "ホテル カンラ 京都",
+        "de": "Hotel Kanra Kyoto"
+      },
+      "address_ja": "京都市下京区烏丸通六条下る北町190",
+      "lat": 34.9935,
+      "lng": 135.7596,
+      "geo_precision": "venue",
+      "type": "craft_fair",
+      "crafts": [
+        "kogei_kunst",
+        "keramik",
+        "textil",
+        "holz",
+        "metall",
+        "glas"
+      ],
+      "kogei": 3,
+      "scale": "medium",
+      "hands_on": false,
+      "english": "partly",
+      "hidden_gem": true,
+      "admission": {
+        "ja": "有料",
+        "de": "Kostenpflichtig"
+      },
+      "organizer": "KYOTO KOUGEI WEEK 実行委員会",
+      "url": "https://www.dialoguekyoto.com",
+      "sources": [
+        "https://www.pref.kyoto.jp/press/documents/2026070802.pdf"
+      ],
+      "craftkai_note": "Buyers Day 10. und 11. März nur mit Einladung: Einladung über das Kyoto-Präfekturamt (Senshoku Kogei-ka) anfragen. 95 Marken für Scouting.",
+      "last_checked": "2026-12-15",
+      "stops": []
+    },
+    {
+      "id": "takayama-matsuri-haru-2027",
+      "title": {
+        "ja": "春の高山祭(山王祭)",
+        "de": "Frühlingsfest von Takayama (Sanno Matsuri)"
+      },
+      "summary": {
+        "ja": "飛騨の匠の技を結集した12台の屋台が曳き揃えられ、からくり人形の奉納や夜祭が行われる。ユネスコ無形文化遺産「高山祭の屋台行事」。",
+        "de": "Zwölf Festwagen, Meisterwerke der Zimmerleute, Schnitzer und Lackierer aus Hida, werden aufgestellt, mechanische Puppen treten auf, abends ziehen die Wagen mit Laternen durch die Stadt. UNESCO-Kulturerbe."
+      },
+      "why": {
+        "ja": "彫刻、漆、金具、からくり。飛騨の匠の仕事が、動く姿で町じゅうに並ぶ。",
+        "de": "Schnitzerei, Lack, Beschläge und Mechanik: das Handwerk der Hida-Meister in Bewegung, mitten in der Altstadt."
+      },
+      "practical": {
+        "ja": "JR高山駅から徒歩約12分。雨天時は屋台を出さないことがあり、順延なし。宿は早めに確保。屋台に触れないこと。",
+        "de": "Vom Bahnhof Takayama rund 12 Minuten zu Fuß. Bei Regen bleiben die Wagen im Haus, es gibt keinen Ersatztermin. Unterkunft früh buchen. Die Wagen nicht berühren."
+      },
+      "start": "2027-04-14",
+      "end": "2027-04-15",
+      "date_status": "confirmed",
+      "prefecture": {
+        "ja": "岐阜県",
+        "de": "Gifu"
+      },
+      "city": {
+        "ja": "高山市",
+        "de": "Takayama"
+      },
+      "venue": {
+        "ja": "日枝神社 周辺の旧城下町",
+        "de": "Altstadt rund um den Hie-Schrein"
+      },
+      "address_ja": "岐阜県高山市",
+      "lat": 36.1408,
+      "lng": 137.2595,
+      "geo_precision": "city",
+      "type": "festival",
+      "crafts": [
+        "holz",
+        "zimmerei",
+        "lack",
+        "metall"
+      ],
+      "kogei": 2,
+      "scale": "major",
+      "hands_on": false,
+      "english": "partly",
+      "hidden_gem": false,
+      "admission": {
+        "ja": "無料",
+        "de": "Kostenlos"
+      },
+      "organizer": "飛騨・高山観光コンベンション協会",
+      "url": "https://www.kankou-gifu.jp/event/detail_8488.html",
+      "sources": [],
+      "combine": {
+        "ja": "高山祭屋台会館で通年展示の屋台も見られる。飛騨の家具工房や一位一刀彫の店も多い。",
+        "de": "Im Festwagenmuseum stehen Wagen das ganze Jahr. In Takayama gibt es viele Möbelwerkstätten und Ichii-Ittobori-Schnitzer."
+      },
+      "craftkai_note": "Hida-Holzhandwerk (Möbel, Ichii-Ittobori): passt zum Holzschwerpunkt, Werkstattbesuche koppeln.",
+      "last_checked": "2026-12-15",
+      "stops": []
+    },
+    {
+      "id": "craft-fair-matsumoto-2027",
+      "title": {
+        "ja": "クラフトフェアまつもと 2027",
+        "de": "Craft Fair Matsumoto 2027"
+      },
+      "summary": {
+        "ja": "1985年に始まった日本初の屋外クラフトフェア。あがたの森公園に全国から約300組の木工、陶磁、ガラス、金属、染織の作り手が並ぶ。5月の松本は「工芸の五月」として町じゅうで工芸の企画がある。",
+        "de": "Japans erste Open-Air-Handwerksmesse, seit 1985. Rund 300 Macherinnen und Macher aus Holz, Keramik, Glas, Metall und Textil im Park Agata-no-Mori. Der ganze Mai steht in Matsumoto unter dem Motto Kogei no Gogatsu mit Ausstellungen in der ganzen Stadt."
+      },
+      "why": {
+        "ja": "芝生の公園で、全国の作り手と直接話して器や道具を買える、日本の手仕事好きの聖地。",
+        "de": "Auf einer Parkwiese mit Bergblick kaufst Du direkt bei Handwerkern aus ganz Japan, ein Pilgerort für Freunde der Handarbeit."
+      },
+      "practical": {
+        "ja": "松本駅からバスで約10分(タウンスニーカー東コース「あがたの森公園」)。入場無料。午前中から非常に混む。",
+        "de": "Ab Bahnhof Matsumoto rund 10 Minuten mit dem Bus (Town Sneaker, Haltestelle Agatanomori-koen). Eintritt frei. Schon vormittags sehr voll."
+      },
+      "start": "2027-05-29",
+      "end": "2027-05-30",
+      "date_status": "confirmed",
+      "prefecture": {
+        "ja": "長野県",
+        "de": "Nagano"
+      },
+      "city": {
+        "ja": "松本市",
+        "de": "Matsumoto"
+      },
+      "venue": {
+        "ja": "あがたの森公園",
+        "de": "Park Agata-no-Mori"
+      },
+      "address_ja": "長野県松本市県3-1-1",
+      "lat": 36.2346,
+      "lng": 137.9806,
+      "geo_precision": "venue",
+      "type": "craft_fair",
+      "crafts": [
+        "kogei_kunst",
+        "holz",
+        "keramik",
+        "glas",
+        "metall",
+        "textil"
+      ],
+      "kogei": 3,
+      "scale": "major",
+      "hands_on": false,
+      "english": "partly",
+      "hidden_gem": false,
+      "admission": {
+        "ja": "入場無料",
+        "de": "Eintritt frei"
+      },
+      "organizer": "松本クラフト推進協会",
+      "url": "https://matsumoto-crafts.com/",
+      "sources": [
+        "https://www.iwafu.com/jp/events/1066608"
+      ],
+      "combine": {
+        "ja": "松本民芸家具の工房やショールーム、松本城。",
+        "de": "Werkstätten für Matsumoto-Mingei-Möbel und die Burg Matsumoto."
+      },
+      "craftkai_note": "300 Aussteller, sehr viele Holz- und Keramikbetriebe: bestes Scouting-Event des Jahres für die Deutschlandtour.",
+      "last_checked": "2026-12-15",
+      "stops": []
+    },
+    {
+      "id": "takayama-matsuri-aki-2027",
+      "title": {
+        "ja": "秋の高山祭(八幡祭)",
+        "de": "Herbstfest von Takayama (Hachiman Matsuri)"
+      },
+      "summary": {
+        "ja": "櫻山八幡宮の例大祭。11台の屋台が曳き揃えられ、9日だけの屋台曳き廻しと宵祭がある。",
+        "de": "Herbstfest des Sakurayama-Hachimangu mit elf Festwagen. Nur am 9. Oktober ziehen die Wagen durch die Stadt, abends mit Laternen."
+      },
+      "why": {
+        "ja": "屋台が町を巡る姿は秋だけ。金箔と漆の屋台が夕暮れに灯る。",
+        "de": "Nur im Herbst fahren die Wagen durch die Straßen, Blattgold und Lack leuchten in der Dämmerung."
+      },
+      "practical": {
+        "ja": "毎年10月9日・10日。2027年は土日で非常に混雑が予想されるため宿は早めに。詳細時刻は後日発表。",
+        "de": "Jedes Jahr am 9. und 10. Oktober, 2027 an einem Wochenende, deshalb sehr voll. Unterkunft früh buchen. Genaue Zeiten folgen."
+      },
+      "start": "2027-10-09",
+      "end": "2027-10-10",
+      "date_status": "tentative",
+      "prefecture": {
+        "ja": "岐阜県",
+        "de": "Gifu"
+      },
+      "city": {
+        "ja": "高山市",
+        "de": "Takayama"
+      },
+      "venue": {
+        "ja": "櫻山八幡宮 周辺",
+        "de": "Rund um den Sakurayama-Hachimangu"
+      },
+      "address_ja": "岐阜県高山市桜町",
+      "lat": 36.149,
+      "lng": 137.26,
+      "geo_precision": "city",
+      "type": "festival",
+      "crafts": [
+        "holz",
+        "zimmerei",
+        "lack",
+        "metall"
+      ],
+      "kogei": 2,
+      "scale": "major",
+      "hands_on": false,
+      "english": "partly",
+      "hidden_gem": false,
+      "admission": {
+        "ja": "無料",
+        "de": "Kostenlos"
+      },
+      "organizer": "飛騨・高山観光コンベンション協会",
+      "url": "https://www.kankou-gifu.jp/event/1074/",
+      "sources": [
+        "https://www.hankyu-travel.com/kokunai/event/takayama/?p_baitai=9599"
+      ],
+      "craftkai_note": "",
+      "last_checked": "2026-12-15",
+      "stops": []
+    }
+  ],
+  "radar": [
+    {
+      "id": "kasama-irodori-hatsugamaichi-2027",
+      "title": {
+        "ja": "彩初窯市(笠間)",
+        "de": "Neujahrs-Keramikmarkt Kasama"
+      },
+      "typical": {
+        "ja": "例年1月2日〜5日",
+        "de": "üblich 2. bis 5. Januar"
+      },
+      "expected_month": "2027-01",
+      "prefecture": {
+        "ja": "茨城県",
+        "de": "Ibaraki"
+      },
+      "city": {
+        "ja": "笠間市",
+        "de": "Kasama"
+      },
+      "lat": 36.382,
+      "lng": 140.248,
+      "geo_precision": "venue",
+      "type": "pottery_fair",
+      "crafts": [
+        "keramik"
+      ],
+      "url": "https://tabi-mag.jp/kasama-irodori/",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "handmade-in-japan-fes-winter-2027",
+      "title": {
+        "ja": "HandMade In Japan Fes 冬 2027",
+        "de": "HandMade In Japan Fes Winter 2027"
+      },
+      "typical": {
+        "ja": "例年1月中旬",
+        "de": "üblich Mitte Januar"
+      },
+      "expected_month": "2027-01",
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都江東区",
+        "de": "Tokyo, Koto"
+      },
+      "lat": 35.6298,
+      "lng": 139.7942,
+      "geo_precision": "venue",
+      "type": "craft_fair",
+      "crafts": [
+        "kogei_kunst",
+        "sonstiges"
+      ],
+      "url": "https://event21.co.jp/ibekatu/user/0019852.htm",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "ginza-meishoichi-2027",
+      "title": {
+        "ja": "全国伝統的工芸品祭 銀座名匠市",
+        "de": "Ginza Meisho-Ichi: Fest des traditionellen Handwerks"
+      },
+      "typical": {
+        "ja": "例年2月",
+        "de": "üblich im Februar"
+      },
+      "expected_month": "2027-02",
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都中央区",
+        "de": "Tokyo, Chuo"
+      },
+      "lat": 35.672,
+      "lng": 139.7667,
+      "geo_precision": "venue",
+      "type": "department_store",
+      "crafts": [
+        "kogei_kunst"
+      ],
+      "url": "https://meishoichi.kougeihin.jp/",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "yomitan-yachimun-ichi-2027",
+      "title": {
+        "ja": "読谷やちむん市",
+        "de": "Yachimun-Markt Yomitan"
+      },
+      "typical": {
+        "ja": "例年2月下旬の週末",
+        "de": "üblich ein Wochenende Ende Februar"
+      },
+      "expected_month": "2027-02",
+      "prefecture": {
+        "ja": "沖縄県",
+        "de": "Okinawa"
+      },
+      "city": {
+        "ja": "読谷村",
+        "de": "Yomitan"
+      },
+      "lat": 26.3956,
+      "lng": 127.7445,
+      "geo_precision": "city",
+      "type": "pottery_fair",
+      "crafts": [
+        "keramik"
+      ],
+      "url": "https://rurubu.jp/andmore/spot/20001081",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "ojiya-yukisarashi-2027",
+      "title": {
+        "ja": "小千谷縮の雪さらし",
+        "de": "Schneebleiche des Ojiya-Chijimi"
+      },
+      "typical": {
+        "ja": "例年2月下旬〜3月",
+        "de": "üblich Ende Februar bis März"
+      },
+      "expected_month": "2027-02",
+      "prefecture": {
+        "ja": "新潟県",
+        "de": "Niigata"
+      },
+      "city": {
+        "ja": "小千谷市",
+        "de": "Ojiya"
+      },
+      "lat": 37.3143,
+      "lng": 138.7951,
+      "geo_precision": "city",
+      "type": "ritual",
+      "crafts": [
+        "textil"
+      ],
+      "url": "https://www.pref.niigata.lg.jp/sec/shogyoshinko/1293144422887.html",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "arita-toukiichi-2027",
+      "title": {
+        "ja": "有田陶器市",
+        "de": "Keramikmarkt Arita"
+      },
+      "typical": {
+        "ja": "例年4月29日〜5月5日",
+        "de": "üblich 29. April bis 5. Mai"
+      },
+      "expected_month": "2027-04",
+      "prefecture": {
+        "ja": "佐賀県",
+        "de": "Saga"
+      },
+      "city": {
+        "ja": "有田町",
+        "de": "Arita"
+      },
+      "lat": 33.191,
+      "lng": 129.883,
+      "geo_precision": "city",
+      "type": "pottery_fair",
+      "crafts": [
+        "porzellan"
+      ],
+      "url": "https://www.arita-toukiichi.or.jp/",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "mashiko-haru-toukiichi-2027",
+      "title": {
+        "ja": "益子春の陶器市",
+        "de": "Frühjahrs-Keramikmarkt Mashiko"
+      },
+      "typical": {
+        "ja": "例年ゴールデンウィーク",
+        "de": "üblich zur Golden Week"
+      },
+      "expected_month": "2027-04",
+      "prefecture": {
+        "ja": "栃木県",
+        "de": "Tochigi"
+      },
+      "city": {
+        "ja": "益子町",
+        "de": "Mashiko"
+      },
+      "lat": 36.4673,
+      "lng": 140.0937,
+      "geo_precision": "city",
+      "type": "pottery_fair",
+      "crafts": [
+        "keramik"
+      ],
+      "url": "https://toukiichi.mashiko-db.net/",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "kasama-himatsuri-2027",
+      "title": {
+        "ja": "笠間の陶炎祭(ひまつり)",
+        "de": "Himatsuri Kasama"
+      },
+      "typical": {
+        "ja": "例年4月29日〜5月5日",
+        "de": "üblich 29. April bis 5. Mai"
+      },
+      "expected_month": "2027-04",
+      "prefecture": {
+        "ja": "茨城県",
+        "de": "Ibaraki"
+      },
+      "city": {
+        "ja": "笠間市",
+        "de": "Kasama"
+      },
+      "lat": 36.38,
+      "lng": 140.244,
+      "geo_precision": "venue",
+      "type": "pottery_fair",
+      "crafts": [
+        "keramik"
+      ],
+      "url": "https://www.himatsuri.net/",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "toki-minoyaki-matsuri-2027",
+      "title": {
+        "ja": "土岐美濃焼まつり",
+        "de": "Mino-yaki-Fest Toki"
+      },
+      "typical": {
+        "ja": "例年5月3日〜5日",
+        "de": "üblich 3. bis 5. Mai"
+      },
+      "expected_month": "2027-05",
+      "prefecture": {
+        "ja": "岐阜県",
+        "de": "Gifu"
+      },
+      "city": {
+        "ja": "土岐市",
+        "de": "Toki"
+      },
+      "lat": 35.3611,
+      "lng": 137.165,
+      "geo_precision": "city",
+      "type": "pottery_fair",
+      "crafts": [
+        "keramik"
+      ],
+      "url": "https://toukiichi.oribe-hills.com/",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "setomono-matsuri-2027",
+      "title": {
+        "ja": "せともの祭",
+        "de": "Setomono-Fest Seto"
+      },
+      "typical": {
+        "ja": "例年9月第2土日",
+        "de": "üblich zweites Septemberwochenende"
+      },
+      "expected_month": "2027-09",
+      "prefecture": {
+        "ja": "愛知県",
+        "de": "Aichi"
+      },
+      "city": {
+        "ja": "瀬戸市",
+        "de": "Seto"
+      },
+      "lat": 35.2238,
+      "lng": 137.084,
+      "geo_precision": "city",
+      "type": "pottery_fair",
+      "crafts": [
+        "keramik",
+        "porzellan"
+      ],
+      "url": "https://aichinow.pref.aichi.jp/tw/spots/detail/65/",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "nihon-dento-kogeiten-74-tokyo",
+      "title": {
+        "ja": "第74回日本伝統工芸展 東京展",
+        "de": "74. Japanische Kunsthandwerksausstellung Tokyo"
+      },
+      "typical": {
+        "ja": "例年9月上旬〜中旬",
+        "de": "üblich Anfang bis Mitte September"
+      },
+      "expected_month": "2027-09",
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都中央区",
+        "de": "Tokyo, Chuo"
+      },
+      "lat": 35.6857,
+      "lng": 139.7735,
+      "geo_precision": "venue",
+      "type": "exhibition",
+      "crafts": [
+        "kogei_kunst"
+      ],
+      "url": "https://www.nihonkogeikai.or.jp/",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "tsubame-sanjo-kouba-2027",
+      "title": {
+        "ja": "燕三条 工場の祭典",
+        "de": "Fabrikfest Tsubame-Sanjo"
+      },
+      "typical": {
+        "ja": "例年10月上旬の4日間",
+        "de": "üblich vier Tage Anfang Oktober"
+      },
+      "expected_month": "2027-10",
+      "prefecture": {
+        "ja": "新潟県",
+        "de": "Niigata"
+      },
+      "city": {
+        "ja": "三条市・燕市",
+        "de": "Sanjo und Tsubame"
+      },
+      "lat": 37.637,
+      "lng": 138.96,
+      "geo_precision": "city",
+      "type": "open_factory",
+      "crafts": [
+        "klingen",
+        "metall"
+      ],
+      "url": "https://kouba-fes.jp/",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "seki-hamono-matsuri-2027",
+      "title": {
+        "ja": "関刃物まつり",
+        "de": "Messerfest Seki"
+      },
+      "typical": {
+        "ja": "例年10月",
+        "de": "üblich im Oktober"
+      },
+      "expected_month": "2027-10",
+      "prefecture": {
+        "ja": "岐阜県",
+        "de": "Gifu"
+      },
+      "city": {
+        "ja": "関市",
+        "de": "Seki"
+      },
+      "lat": 35.4958,
+      "lng": 136.9177,
+      "geo_precision": "city",
+      "type": "festival",
+      "crafts": [
+        "klingen"
+      ],
+      "url": "https://www.kankou-gifu.jp/spot/detail_4962.html",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "mashiko-aki-toukiichi-2027",
+      "title": {
+        "ja": "益子秋の陶器市",
+        "de": "Herbst-Keramikmarkt Mashiko"
+      },
+      "typical": {
+        "ja": "例年11月3日前後",
+        "de": "üblich um den 3. November"
+      },
+      "expected_month": "2027-11",
+      "prefecture": {
+        "ja": "栃木県",
+        "de": "Tochigi"
+      },
+      "city": {
+        "ja": "益子町",
+        "de": "Mashiko"
+      },
+      "lat": 36.4673,
+      "lng": 140.0937,
+      "geo_precision": "city",
+      "type": "pottery_fair",
+      "crafts": [
+        "keramik"
+      ],
+      "url": "https://toukiichi.mashiko-db.net/",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "karatsu-kunchi-2027",
+      "title": {
+        "ja": "唐津くんち",
+        "de": "Karatsu Kunchi"
+      },
+      "typical": {
+        "ja": "毎年11月2日〜4日",
+        "de": "jedes Jahr 2. bis 4. November"
+      },
+      "expected_month": "2027-11",
+      "prefecture": {
+        "ja": "佐賀県",
+        "de": "Saga"
+      },
+      "city": {
+        "ja": "唐津市",
+        "de": "Karatsu"
+      },
+      "lat": 33.45,
+      "lng": 129.9688,
+      "geo_precision": "city",
+      "type": "festival",
+      "crafts": [
+        "lack",
+        "holz",
+        "papier"
+      ],
+      "url": "https://watabi.org/articles/japan-festivals-2027",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "chichibu-yomatsuri-2027",
+      "title": {
+        "ja": "秩父夜祭",
+        "de": "Nachtfest Chichibu"
+      },
+      "typical": {
+        "ja": "毎年12月2日・3日",
+        "de": "jedes Jahr 2. und 3. Dezember"
+      },
+      "expected_month": "2027-12",
+      "prefecture": {
+        "ja": "埼玉県",
+        "de": "Saitama"
+      },
+      "city": {
+        "ja": "秩父市",
+        "de": "Chichibu"
+      },
+      "lat": 35.9919,
+      "lng": 139.0858,
+      "geo_precision": "city",
+      "type": "festival",
+      "crafts": [
+        "holz",
+        "lack",
+        "metall",
+        "textil"
+      ],
+      "url": "https://watabi.org/articles/japan-festivals-2027",
+      "last_checked": "2026-12-15"
+    }
+  ],
+  "recurring": [
+    {
+      "id": "toji-kobo-ichi",
+      "title": {
+        "ja": "弘法市(東寺)",
+        "de": "Kobo-Markt am Toji"
+      },
+      "rule": {
+        "ja": "毎月21日",
+        "de": "jeden 21. des Monats"
+      },
+      "city": {
+        "ja": "京都市",
+        "de": "Kyoto"
+      },
+      "lat": 34.9806,
+      "lng": 135.7478,
+      "geo_precision": "venue",
+      "crafts": [
+        "mingei",
+        "keramik"
+      ],
+      "url": "https://ja.kyoto.travel/event/single.php?event_id=9231",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "kitano-tenjin-ichi",
+      "title": {
+        "ja": "天神市(北野天満宮)",
+        "de": "Tenjin-Markt am Kitano-Tenmangu"
+      },
+      "rule": {
+        "ja": "毎月25日",
+        "de": "jeden 25. des Monats"
+      },
+      "city": {
+        "ja": "京都市",
+        "de": "Kyoto"
+      },
+      "lat": 35.0312,
+      "lng": 135.7353,
+      "geo_precision": "venue",
+      "crafts": [
+        "mingei",
+        "keramik",
+        "textil"
+      ],
+      "url": "https://kitanotenmangu.or.jp/",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "kamigamo-tezukuri-ichi",
+      "title": {
+        "ja": "上賀茂手づくり市",
+        "de": "Handwerksmarkt am Kamigamo-Schrein"
+      },
+      "rule": {
+        "ja": "毎月第4日曜",
+        "de": "jeden vierten Sonntag"
+      },
+      "city": {
+        "ja": "京都市",
+        "de": "Kyoto"
+      },
+      "lat": 35.0603,
+      "lng": 135.7525,
+      "geo_precision": "venue",
+      "crafts": [
+        "kogei_kunst",
+        "keramik",
+        "holz"
+      ],
+      "url": "https://ja.kyoto.travel/event/single.php?event_id=9217",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "hyakumanben-tezukuri-ichi",
+      "title": {
+        "ja": "百万遍さんの手づくり市",
+        "de": "Handwerksmarkt Hyakumanben (Chionji)"
+      },
+      "rule": {
+        "ja": "毎月15日(8月休み)",
+        "de": "jeden 15. des Monats, außer August"
+      },
+      "city": {
+        "ja": "京都市",
+        "de": "Kyoto"
+      },
+      "lat": 35.0293,
+      "lng": 135.7798,
+      "geo_precision": "venue",
+      "crafts": [
+        "kogei_kunst",
+        "keramik"
+      ],
+      "url": "http://www.tedukuri-ichi.com/",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "umekoji-tezukuri-ichi",
+      "title": {
+        "ja": "梅小路公園手づくり市",
+        "de": "Handwerksmarkt im Umekoji-Park"
+      },
+      "rule": {
+        "ja": "毎月第1土曜(1月・5月休み)",
+        "de": "jeden ersten Samstag, außer Januar und Mai"
+      },
+      "city": {
+        "ja": "京都市",
+        "de": "Kyoto"
+      },
+      "lat": 34.987,
+      "lng": 135.744,
+      "geo_precision": "venue",
+      "crafts": [
+        "kogei_kunst"
+      ],
+      "url": "https://ja.kyoto.travel/event/single.php?event_id=9249",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "seki-koshiki-tanren",
+      "title": {
+        "ja": "古式日本刀鍛錬 一般公開(関)",
+        "de": "Schwertschmieden zum Zuschauen in Seki"
+      },
+      "rule": {
+        "ja": "2月〜9月・11月〜12月の第1日曜、1月2日、刃物まつり",
+        "de": "erster Sonntag Februar bis September sowie November und Dezember, dazu 2. Januar und Messerfest"
+      },
+      "city": {
+        "ja": "関市",
+        "de": "Seki"
+      },
+      "lat": 35.487,
+      "lng": 136.914,
+      "geo_precision": "venue",
+      "crafts": [
+        "klingen",
+        "metall"
+      ],
+      "url": "https://www.kankou-gifu.jp/spot/detail_4962.html",
+      "last_checked": "2026-12-15"
+    }
+  ]
+}

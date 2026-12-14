@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>工芸暦 KŌGEI-KOYOMI · Craftkai</title>
+<meta name="description" content="Handwerk erleben in Japan: Keramikmärkte, offene Werkstätten, Handwerksfeste und Ausstellungen, kuratiert von Craftkai.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.Default.min.css">
+<style>
+:root{--ink:#1d1b19;--mute:#6b665f;--line:#e7e2da;--soft:#f7f4ef;--shu:#c8402f;--shu2:#9d2d20;--gold:#a6802d}
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff;color:var(--ink);font:16px/1.7 "Noto Sans JP","Hiragino Sans","Yu Gothic",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--shu2)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+header{border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0 14px}
+.brand{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.brand h1{margin:0;font-size:clamp(24px,4vw,34px);font-weight:800;letter-spacing:.02em}
+.brand h1 span{color:var(--shu)}
+.brand p{margin:0;color:var(--mute);font-size:14px}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;flex:none}
+.lang button{border:0;background:#fff;padding:6px 14px;font:600 13px system-ui;cursor:pointer;color:var(--mute)}
+.lang button.on{background:var(--ink);color:#fff}
+#map{height:55vh;min-height:340px;max-height:620px;border-bottom:1px solid var(--line);background:#fff}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0;scrollbar-width:thin}
+.chips select,.chips button{flex:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 12px;font:14px system-ui;color:var(--ink);cursor:pointer}
+.chips button.on{background:var(--shu);border-color:var(--shu);color:#fff}
+.count{color:var(--mute);font-size:13px;padding:0 0 8px}
+h2{font-size:20px;margin:28px 0 12px}
+h2 small{color:var(--mute);font-weight:400;font-size:14px;margin-left:8px}
+.hl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.card{border:1px solid var(--line);border-radius:14px;padding:16px;background:#fff;display:flex;flex-direction:column;gap:6px}
+.card .tag{font:700 12px system-ui;letter-spacing:.06em;text-transform:uppercase;color:var(--shu)}
+.card h3{margin:0;font-size:17px;line-height:1.4}
+.meta{color:var(--mute);font-size:13px}
+.why{font-size:14px}
+.note{background:var(--soft);border-left:4px solid var(--shu);padding:10px 14px;border-radius:0 10px 10px 0;margin:14px 0 0;font-size:14px}
+.month{margin-top:22px}
+.month h3{font-size:15px;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:6px;margin:0 0 4px}
+details.ev{border-bottom:1px solid var(--line)}
+details.ev summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:104px 1fr auto;gap:12px;padding:12px 4px;align-items:start}
+details.ev summary::-webkit-details-marker{display:none}
+.d{font:700 14px system-ui;color:var(--ink)}
+.d small{display:block;color:var(--mute);font-weight:400}
+.t b{display:block;font-size:15px;line-height:1.45}
+.t span{font-size:13px;color:var(--mute)}
+.badges{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.b{font:600 11px system-ui;border-radius:999px;padding:2px 8px;border:1px solid var(--line);color:var(--mute);white-space:nowrap}
+.b.gem{border-color:var(--gold);color:var(--gold)}
+.b.hand{border-color:var(--shu);color:var(--shu)}
+.body{padding:0 4px 16px 120px;font-size:14px}
+.body p{margin:6px 0}
+.body .k{color:var(--mute);font-size:12px;font-weight:700;display:block;margin-top:10px}
+.body a.map{font-size:13px}
+.list2 .row{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:10px 4px;border-bottom:1px solid var(--line);font-size:14px}
+.list2 .row span{color:var(--mute)}
+footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line);margin-top:40px;padding:20px 0 40px}
+.leaflet-popup-content{font:14px/1.5 system-ui;margin:12px 14px}
+.leaflet-popup-content b{display:block;font-size:15px;margin-bottom:2px}
+.pin{width:16px;height:16px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+.pin.star{width:20px;height:20px;box-shadow:0 0 0 3px var(--gold)}
+.pin.radar{background:#fff!important;border:2px dashed #888}
+.pin.rec{background:#fff!important;border:3px solid #555}
+.marker-cluster-small,.marker-cluster-medium,.marker-cluster-large{background:rgba(200,64,47,.22)!important}
+.marker-cluster-small div,.marker-cluster-medium div,.marker-cluster-large div{background:#c8402f!important;color:#fff!important;font:700 12px system-ui!important}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mute);padding:8px 0 0}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+@media(max-width:820px){.hl{grid-template-columns:1fr}details.ev summary{grid-template-columns:78px 1fr}.badges{grid-column:2;justify-content:flex-start}.body{padding-left:4px}.list2 .row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+  <div class="brand"><h1><span>工芸暦</span> KŌGEI-KOYOMI</h1><p data-i18n="tagline"></p></div>
+  <div class="lang"><button data-l="de">DE</button><button data-l="ja">日本語</button></div>
+</div></header>
+<div id="map" role="region" aria-label="Karte"></div>
+<main class="wrap">
+  <div class="chips" id="filters"></div>
+  <div class="legend" id="legend"></div>
+  <div class="count" id="count"></div>
+  <section id="hl"></section>
+  <section id="list"></section>
+  <section id="radar"></section>
+  <section id="rec"></section>
+</main>
+<footer><div class="wrap" id="foot"></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js"></script>
+<script>
+var FALLBACK=/*__FALLBACK__*/;
+var LIVE="https://raw.githubusercontent.com/__GITHUB_USER__/kogei-koyomi/main/data/events.json";
+var L_=(function(){try{return localStorage.getItem("kk-lang")||"de"}catch(e){return "de"}})();
+var I={
+ tagline:{de:"Handwerk erleben in Japan. Kuratiert von Craftkai",ja:"日本で工芸を体験する。Craftkai が厳選"},
+ hl:{de:"Highlights",ja:"今回のおすすめ"},soon:{de:"Bald",ja:"もうすぐ"},plan:{de:"Jetzt planen",ja:"今から計画"},
+ all:{de:"Alle Termine",ja:"すべての予定"},radar:{de:"Termine folgen",ja:"日程発表待ち"},radarS:{de:"wiederkehrend, Datum noch nicht veröffentlicht",ja:"例年開催、今年の日程は未発表"},
+ rec:{de:"Regelmäßige Märkte",ja:"定期の市"},why:{de:"Warum hin",ja:"ここが見どころ"},pr:{de:"Praktisch",ja:"行き方・注意"},
+ comb:{de:"Kombi-Tipp",ja:"あわせて"},src:{de:"Offizielle Seite",ja:"公式サイト"},wk:{de:"Workshop bei Craftkai",ja:"Craftkai のワークショップ"},
+ hands:{de:"Mitmachen",ja:"体験あり"},gem:{de:"Geheimtipp",ja:"穴場"},en:{de:"Englisch",ja:"英語"},
+ t_all:{de:"15 Monate",ja:"15か月"},t_4w:{de:"Nächste 4 Wochen",ja:"4週間以内"},craft:{de:"Alle Gewerke",ja:"すべての工芸"},region:{de:"Alle Regionen",ja:"すべての地域"},type:{de:"Alle Arten",ja:"すべての種類"},
+ n:{de:" Termine",ja:"件"},tent:{de:"Datum unbestätigt",ja:"日程未確定"},map:{de:"Auf der Karte",ja:"地図で見る"},
+ upd:{de:"Aktualisiert",ja:"更新"},det:{de:"Details",ja:"詳細"},next:{de:"nächstes Update",ja:"次回更新"},
+ lg_ev:{de:"Termin",ja:"予定"},lg_hl:{de:"Highlight",ja:"おすすめ"},lg_r:{de:"Termin folgt",ja:"日程未発表"},lg_c:{de:"regelmäßig",ja:"定期"}
+};
+var TYPES={pottery_fair:{de:"Keramikmarkt",ja:"陶器市",c:"#c8402f"},open_factory:{de:"Offene Werkstätten",ja:"オープンファクトリー",c:"#2b6cb0"},craft_fair:{de:"Craft-Fair",ja:"クラフトフェア",c:"#2f855a"},market:{de:"Markt",ja:"市",c:"#8a6d3b"},festival:{de:"Fest",ja:"祭り",c:"#b7791f"},ritual:{de:"Ritual",ja:"行事",c:"#6b46c1"},exhibition:{de:"Ausstellung",ja:"展覧会",c:"#4a5568"},department_store:{de:"Kaufhaus",ja:"百貨店催事",c:"#c05621"},trade_fair:{de:"Messe",ja:"見本市",c:"#285e61"},design_week:{de:"Design-Woche",ja:"デザインウィーク",c:"#2c7a7b"},workshop_day:{de:"Mitmachtag",ja:"体験会",c:"#d53f8c"}};
+var CRAFTS={keramik:["Keramik","陶芸"],porzellan:["Porzellan","磁器"],lack:["Lack","漆"],holz:["Holz","木工"],zimmerei:["Zimmerei","大工"],bambus:["Bambus","竹"],klingen:["Klingen","刃物"],metall:["Metall","金工"],textil:["Textil","染織"],papier:["Papier","和紙"],glas:["Glas","ガラス"],puppen:["Puppen","人形"],kalligrafie_werkzeug:["Pinsel und Tusche","筆・墨"],stein:["Stein","石"],leder:["Leder","革"],mingei:["Mingei","民藝"],kogei_kunst:["Kunsthandwerk","工芸"],sonstiges:["Sonstiges","その他"]};
+var REG={hokkaido:["Hokkaidō","北海道"],tohoku:["Tōhoku","東北"],kanto:["Kantō","関東"],chubu:["Chūbu","中部"],kansai:["Kansai","関西"],chugoku:["Chūgoku","中国"],shikoku:["Shikoku","四国"],kyushu:["Kyūshū","九州"],okinawa:["Okinawa","沖縄"]};
+var PREF={hokkaido:["北海道"],tohoku:["青森県","岩手県","宮城県","秋田県","山形県","福島県"],kanto:["茨城県","栃木県","群馬県","埼玉県","千葉県","東京都","神奈川県"],chubu:["新潟県","富山県","石川県","福井県","山梨県","長野県","岐阜県","静岡県","愛知県"],kansai:["三重県","滋賀県","京都府","大阪府","兵庫県","奈良県","和歌山県"],chugoku:["鳥取県","島根県","岡山県","広島県","山口県"],shikoku:["徳島県","香川県","愛媛県","高知県"],kyushu:["福岡県","佐賀県","長崎県","熊本県","大分県","宮崎県","鹿児島県"],okinawa:["沖縄県"]};
+var MON_DE=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
+var WD_DE=["So","Mo","Di","Mi","Do","Fr","Sa"],WD_JA=["日","月","火","水","木","金","土"];
+var D,F={t:"all",craft:"",region:"",type:"",hands:false,gem:false},map,cluster,markers={};
+function t(o){return o?(o[L_]||o.de||""):""}
+function tx(k){return t(I[k])}
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]})}
+function pd(s){var p=s.split("-").map(Number);return new Date(p[0],p[1]-1,p[2]||1,12)}
+function today(){var q=new URLSearchParams(location.search).get("today");var d=q?pd(q):new Date();d.setHours(12,0,0,0);return d}
+function fmt(d){return L_==="ja"?(d.getMonth()+1)+"月"+d.getDate()+"日("+WD_JA[d.getDay()]+")":WD_DE[d.getDay()]+" "+d.getDate()+". "+MON_DE[d.getMonth()].slice(0,3)+"."}
+function when(e){var s=pd(e.start),en=pd(e.end);var r=fmt(s);if(e.end!==e.start)r+=L_==="ja"?"〜"+fmt(en):" bis "+fmt(en);if(s.getFullYear()!==today().getFullYear()||en.getFullYear()!==s.getFullYear())r+=L_==="ja"?" "+s.getFullYear()+"年":" "+en.getFullYear();return r}
+function regionOf(o){var p=o.prefecture&&o.prefecture.ja;for(var k in PREF)if(PREF[k].indexOf(p)>=0)return k;return ""}
+function crafts(a){return (a||[]).map(function(c){return CRAFTS[c]?CRAFTS[c][L_==="ja"?1:0]:c}).join(", ")}
+function tyName(k){return TYPES[k]?TYPES[k][L_]:k}
+function pass(e){
+ var td=today(),s=pd(e.start),en=pd(e.end);
+ if(en<td)return false;
+ if(F.t==="4w"&&(s-td)/864e5>28)return false;
+ if(/^\d{4}-\d{2}$/.test(F.t)){var m=pd(F.t+"-01"),m2=new Date(m.getFullYear(),m.getMonth()+1,0,12);if(en<m||s>m2)return false}
+ if(F.craft&&(e.crafts||[]).indexOf(F.craft)<0)return false;
+ if(F.region&&regionOf(e)!==F.region)return false;
+ if(F.type&&e.type!==F.type)return false;
+ if(F.hands&&!e.hands_on)return false;
+ if(F.gem&&!e.hidden_gem)return false;
+ return true}
+function hlIds(){var keys=Object.keys(D.highlights||{}).sort();var td=today().toISOString().slice(0,10);var k=null;keys.forEach(function(x){if(x<=td)k=x});return k?D.highlights[k]:null}
+function byId(id){return (D.events||[]).filter(function(e){return e.id===id})[0]}
+function filters(){
+ var td=today(),months=[];for(var i=0;i<15;i++){var m=new Date(td.getFullYear(),td.getMonth()+i,1,12);months.push(m)}
+ var h="<select data-f='t'><option value='all'>"+tx("t_all")+"</option><option value='4w'>"+tx("t_4w")+"</option>"+months.map(function(m){var v=m.getFullYear()+"-"+String(m.getMonth()+1).padStart(2,"0");return "<option value='"+v+"'>"+(L_==="ja"?m.getFullYear()+"年"+(m.getMonth()+1)+"月":MON_DE[m.getMonth()]+" "+m.getFullYear())+"</option>"}).join("")+"</select>";
+ h+="<select data-f='craft'><option value=''>"+tx("craft")+"</option>"+Object.keys(CRAFTS).map(function(k){return "<option value='"+k+"'>"+CRAFTS[k][L_==="ja"?1:0]+"</option>"}).join("")+"</select>";
+ h+="<select data-f='region'><option value=''>"+tx("region")+"</option>"+Object.keys(REG).map(function(k){return "<option value='"+k+"'>"+REG[k][L_==="ja"?1:0]+"</option>"}).join("")+"</select>";
+ h+="<select data-f='type'><option value=''>"+tx("type")+"</option>"+Object.keys(TYPES).map(function(k){return "<option value='"+k+"'>"+TYPES[k][L_]+"</option>"}).join("")+"</select>";
+ h+="<button data-b='hands'>"+tx("hands")+"</button><button data-b='gem'>"+tx("gem")+"</button>";
+ var el=document.getElementById("filters");el.innerHTML=h;
+ el.querySelectorAll("select").forEach(function(s){s.value=F[s.dataset.f];s.onchange=function(){F[s.dataset.f]=s.value;render(false)}});
+ el.querySelectorAll("button").forEach(function(b){b.classList.toggle("on",F[b.dataset.b]);b.onclick=function(){F[b.dataset.b]=!F[b.dataset.b];b.classList.toggle("on");render(false)}});
+ document.getElementById("legend").innerHTML="<span><i style='background:#c8402f'></i>"+tx("lg_ev")+"</span><span><i style='background:#c8402f;box-shadow:0 0 0 2px #a6802d'></i>"+tx("lg_hl")+"</span><span><i style='border:1px dashed #888'></i>"+tx("lg_r")+"</span><span><i style='border:2px solid #555'></i>"+tx("lg_c")+"</span>"}
+function badges(e){var b="<span class='b' style='border-color:"+(TYPES[e.type]||{}).c+";color:"+(TYPES[e.type]||{}).c+"'>"+tyName(e.type)+"</span>";if(e.hands_on)b+="<span class='b hand'>"+tx("hands")+"</span>";if(e.hidden_gem)b+="<span class='b gem'>"+tx("gem")+"</span>";if(e.date_status!=="confirmed")b+="<span class='b'>"+tx("tent")+"</span>";return b}
+function row(e){
+ var s=pd(e.start);
+ return "<details class='ev' id='e-"+esc(e.id)+"'><summary><div class='d'>"+(L_==="ja"?(s.getMonth()+1)+"/"+s.getDate():s.getDate()+". "+MON_DE[s.getMonth()].slice(0,3)+".")+"<small>"+(e.end!==e.start?(L_==="ja"?"〜":"bis ")+(L_==="ja"?(pd(e.end).getMonth()+1)+"/"+pd(e.end).getDate():pd(e.end).getDate()+". "+MON_DE[pd(e.end).getMonth()].slice(0,3)+"."):"")+"</small></div>"+
+ "<div class='t'><b>"+esc(t(e.title))+"</b><span>"+esc(t(e.city))+" · "+esc(t(e.venue))+" · "+esc(crafts(e.crafts))+"</span></div><div class='badges'>"+badges(e)+"</div></summary>"+
+ "<div class='body'><p>"+esc(t(e.summary))+"</p><span class='k'>"+tx("why")+"</span><p>"+esc(t(e.why))+"</p><span class='k'>"+tx("pr")+"</span><p>"+esc(when(e))+(e.time?" · "+esc(t(e.time)):"")+(e.admission?" · "+esc(t(e.admission)):"")+"</p><p>"+esc(t(e.practical))+"</p>"+
+ (e.combine?"<span class='k'>"+tx("comb")+"</span><p>"+esc(t(e.combine))+"</p>":"")+
+ "<p><a href='"+esc(e.url)+"' target='_blank' rel='noopener'>"+tx("src")+" ↗</a>"+(e.craftkai_link?" · <a href='"+esc(e.craftkai_link)+"' target='_blank' rel='noopener'>"+tx("wk")+" ↗</a>":"")+" · <a class='map' href='#map' data-fly='"+esc(e.id)+"'>"+tx("map")+"</a></p></div></details>"}
+function pin(color,cls){return L.divIcon({className:"",html:"<div class='pin "+(cls||"")+"' style='background:"+color+"'></div>",iconSize:[20,20],iconAnchor:[10,10]})}
+function popup(e,kind){var h="<b>"+esc(t(e.title))+"</b>";if(kind==="ev")h+=esc(when(e))+"<br>"+esc(t(e.city))+" · "+esc(crafts(e.crafts))+"<br><i>"+esc(t(e.why))+"</i><br><a href='#e-"+esc(e.id)+"' data-open='"+esc(e.id)+"'>"+tx("det")+"</a> · <a href='"+esc(e.url)+"' target='_blank' rel='noopener'>"+tx("src")+"</a>";else if(kind==="r")h+=esc(t(e.typical))+"<br>"+esc(t(e.city))+"<br><a href='"+esc(e.url)+"' target='_blank' rel='noopener'>"+tx("src")+"</a>";else h+=esc(t(e.rule))+"<br>"+esc(t(e.city))+"<br><a href='"+esc(e.url)+"' target='_blank' rel='noopener'>"+tx("src")+"</a>";return h}
+function drawMap(list,fit){
+ cluster.clearLayers();markers={};var hl=hlIds()||{},star=[hl.soon].concat(hl.plan||[]);var pts=[];
+ list.forEach(function(e){var m=L.marker([e.lat,e.lng],{icon:pin((TYPES[e.type]||{}).c||"#c8402f",star.indexOf(e.id)>=0?"star":"")}).bindPopup(popup(e,"ev"));cluster.addLayer(m);markers[e.id]=m;pts.push([e.lat,e.lng])});
+ if(!F.hands&&!F.gem){(D.radar||[]).forEach(function(r){if((F.craft&&(r.crafts||[]).indexOf(F.craft)<0)||(F.region&&regionOf(r)!==F.region)||(F.type&&r.type!==F.type))return;cluster.addLayer(L.marker([r.lat,r.lng],{icon:pin("#fff","radar")}).bindPopup(popup(r,"r")))});
+ (D.recurring||[]).forEach(function(r){if(F.craft&&(r.crafts||[]).indexOf(F.craft)<0)return;cluster.addLayer(L.marker([r.lat,r.lng],{icon:pin("#fff","rec")}).bindPopup(popup(r,"c")))})}
+ if(fit&&pts.length>1&&(F.region||F.t!=="all"))map.fitBounds(pts,{padding:[30,30],maxZoom:9});else if(fit&&!F.region&&F.t==="all")map.setView([36.2,137.0],5)}
+function render(fitAll){
+ document.documentElement.lang=L_;
+ document.querySelectorAll("[data-i18n]").forEach(function(n){n.textContent=tx(n.dataset.i18n)});
+ document.querySelectorAll(".lang button").forEach(function(b){b.classList.toggle("on",b.dataset.l===L_)});
+ var list=(D.events||[]).filter(pass).sort(function(a,b){return a.start<b.start?-1:a.start>b.start?1:0});
+ drawMap(list,true);
+ document.getElementById("count").textContent=list.length+tx("n");
+ var hl=hlIds(),h="";
+ if(hl&&byId(hl.soon)){h="<h2>"+tx("hl")+"</h2><div class='hl'>";[["soon",hl.soon]].concat((hl.plan||[]).map(function(x){return["plan",x]})).forEach(function(p){var e=byId(p[1]);if(!e)return;h+="<div class='card'><span class='tag'>"+tx(p[0])+(e.hidden_gem?" · "+tx("gem"):"")+"</span><h3>"+esc(t(e.title))+"</h3><div class='meta'>"+esc(when(e))+" · "+esc(t(e.city))+" · "+esc(crafts(e.crafts))+"</div><div class='why'>"+esc(t(e.why))+"</div><a href='#e-"+esc(e.id)+"' data-open='"+esc(e.id)+"'>"+tx("det")+"</a></div>"});h+="</div>";if(hl.note)h+="<div class='note'>"+esc(t(hl.note))+"</div>"}
+ document.getElementById("hl").innerHTML=h;
+ var g={},order=[];list.forEach(function(e){var s=pd(e.start),td=today();var k=s<td?td:s;var key=k.getFullYear()+"-"+String(k.getMonth()+1).padStart(2,"0");if(!g[key]){g[key]=[];order.push(key)}g[key].push(e)});
+ order.sort();var L2="<h2>"+tx("all")+"</h2>";order.forEach(function(k){var m=pd(k+"-01");L2+="<div class='month'><h3>"+(L_==="ja"?m.getFullYear()+"年"+(m.getMonth()+1)+"月":MON_DE[m.getMonth()]+" "+m.getFullYear())+"</h3>"+g[k].map(row).join("")+"</div>"});
+ document.getElementById("list").innerHTML=L2;
+ document.getElementById("radar").innerHTML=(D.radar&&D.radar.length)?"<h2>"+tx("radar")+"<small>"+tx("radarS")+"</small></h2><div class='list2'>"+D.radar.slice().sort(function(a,b){return a.expected_month<b.expected_month?-1:1}).map(function(r){return "<div class='row'><span>"+esc(t(r.typical))+"</span><div><a href='"+esc(r.url)+"' target='_blank' rel='noopener'>"+esc(t(r.title))+"</a> · "+esc(t(r.city))+" · "+esc(crafts(r.crafts))+"</div></div>"}).join("")+"</div>":"";
+ document.getElementById("rec").innerHTML=(D.recurring&&D.recurring.length)?"<h2>"+tx("rec")+"</h2><div class='list2'>"+D.recurring.map(function(r){return "<div class='row'><span>"+esc(t(r.rule))+"</span><div><a href='"+esc(r.url)+"' target='_blank' rel='noopener'>"+esc(t(r.title))+"</a> · "+esc(t(r.city))+"</div></div>"}).join("")+"</div>":"";
+ var mt=D.meta||{};document.getElementById("foot").innerHTML=esc(t(mt.note))+"<br>"+tx("upd")+": "+esc((mt.updated||"").slice(0,10))+" · "+tx("next")+": "+esc(mt.next_update||"")+" · <a href='https://craftkai.com' target='_blank' rel='noopener'>craftkai.com</a> · Karte © OpenStreetMap"
+}
+document.addEventListener("click",function(ev){var a=ev.target.closest("[data-open]");if(a){var d=document.getElementById("e-"+a.dataset.open);if(d){d.open=true}}var f=ev.target.closest("[data-fly]");if(f){var m=markers[f.dataset.fly];if(m){ev.preventDefault();window.scrollTo({top:0,behavior:"smooth"});cluster.zoomToShowLayer(m,function(){m.openPopup()})}}});
+document.querySelectorAll(".lang button").forEach(function(b){b.onclick=function(){L_=b.dataset.l;try{localStorage.setItem("kk-lang",L_)}catch(e){}filters();render(false)}});
+function start(data){D=data;map=L.map("map",{scrollWheelZoom:false,minZoom:4}).setView([36.2,137.0],5);L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"© OpenStreetMap"}).addTo(map);cluster=L.markerClusterGroup({showCoverageOnHover:false,maxClusterRadius:40});map.addLayer(cluster);filters();render(true)}
+fetch(LIVE,{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(start).catch(function(){start(FALLBACK)});
+</script>
+</body>
+</html>

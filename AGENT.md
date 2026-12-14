@@ -1,6 +1,6 @@
 # KŌGEI-KOYOMI 工芸暦: Anleitung für den zweiwöchentlichen Agenten
 
-Du pflegst den Handwerks-Kalender von **Craftkai** für Japan. Die Seite (`site/index.html`, GitHub Pages) liest `data/events.json` live aus diesem Repository. Jede Änderung, die Du auf `main` pushst, ist ohne Deployment sofort online.
+Du pflegst den Handwerks-Kalender von **Craftkai** für Japan. Die Seite (`docs/index.html`, GitHub Pages) liest `data/events.json` live aus diesem Repository. Jede Änderung, die Du auf `main` pushst, ist ohne Deployment sofort online.
 
 Lauf: am 1. und 15. jedes Monats früh (Europe/Berlin).
 
@@ -42,12 +42,12 @@ Deutsche planen Japanreisen meist 3 bis 9 Monate im Voraus. Deshalb:
 | `scripts/validate.py` | Schema, Daten, Koordinaten, Sprachen, Gedankenstriche, Highlight-Regeln. Muss mit `OK` enden |
 | `scripts/coverage.py` | Quellen im Rhythmus geprüft, Stammliste aufgelöst, Protokoll vorhanden. Muss mit `OK` enden |
 | `scripts/page.template.html`, `scripts/build_page.py` | Vorlage und Bau der Seite (nur bei Layoutänderungen) |
-| `site/index.html` | Fertige Seite mit Karte, über GitHub Pages ausgeliefert |
+| `docs/index.html` | Fertige Seite mit Karte, über GitHub Pages ausgeliefert (Quelle: Branch main, Ordner /docs) |
 
 ## Erstaufbau (nur wenn das Repository leer ist)
 
 1. **Vorlage nutzen:** Übernimm aus `Engelbartjp/koyomi-events` die Struktur, `validate.py`, `coverage.py`, `build_page.py`, das Protokollformat und die Logik des Live-Ladens mit eingebetteter Fallback-Kopie. Passe alles an das Schema unten an. Ändere nichts im KOYOMI-Repository.
-2. **Seite mit Karte bauen** (`scripts/page.template.html`, Abschnitt Seite unten), dann `python3 scripts/build_page.py --github-user Engelbartjp --repo kogei-koyomi`.
+2. **Seite mit Karte bauen** (`scripts/page.template.html`, Abschnitt Seite unten), dann `python3 scripts/build_page.py --github-user Engelbartjp`.
 3. **Stammliste anlegen** aus allen Einträgen in Abschnitt 4 (Stammliste zum Start), je Eintrag `id`, `name_de`, `name_ja`, `kind`, `region`, `typical` (üblicher Zeitraum), `url` (offizielle Seite, recherchieren), `status: open`.
 4. **Quellenregister anlegen** aus Ablauf Schritt 3 (Blöcke A bis H), je Quelle `id`, `name`, `block`, `cadence`, `method` (`fetch` oder `search`), `url` oder `query`.
 5. Danach einen **vollständigen regulären Lauf** machen (Ablauf unten), damit der Kalender beim ersten Push schon gefüllt ist.
@@ -202,7 +202,7 @@ Für das heutige Laufdatum (`highlights["YYYY-MM-DD"]`):
 3. Erst dann veröffentlichen. Musst Du vorher abbrechen, die geprüften Änderungen trotzdem veröffentlichen und das Offene genau dokumentieren.
 
 ### 11. Veröffentlichen
-`meta.updated` (ISO-Zeit mit +01:00 oder +02:00), `meta.updated_by` = "biweekly agent", `meta.next_update` = nächster 1. oder 15. Commit mit `data/events.json`, `data/sources.json`, `data/watchlist.json`, `data/runs/<heute>.md` und ggf. Archiv. Push auf `main`. `site/index.html` nur neu bauen, wenn sich die Vorlage geändert hat.
+`meta.updated` (ISO-Zeit mit +01:00 oder +02:00), `meta.updated_by` = "biweekly agent", `meta.next_update` = nächster 1. oder 15. Commit mit `data/events.json`, `data/sources.json`, `data/watchlist.json`, `data/runs/<heute>.md` und ggf. Archiv. Push auf `main`. `docs/index.html` nur neu bauen, wenn sich die Vorlage geändert hat.
 
 ### 12. Protokoll-Vorlage `data/runs/YYYY-MM-DD.md`
 ```markdown
