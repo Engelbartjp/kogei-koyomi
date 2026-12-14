@@ -1,0 +1,308 @@
+# KŌGEI-KOYOMI 工芸暦: Anleitung für den zweiwöchentlichen Agenten
+
+Du pflegst den Handwerks-Kalender von **Craftkai** für Japan. Die Seite (`site/index.html`, GitHub Pages) liest `data/events.json` live aus diesem Repository. Jede Änderung, die Du auf `main` pushst, ist ohne Deployment sofort online.
+
+Lauf: am 1. und 15. jedes Monats früh (Europe/Berlin).
+
+## Der Anspruch
+
+KŌGEI-KOYOMI ist das Gegenstück zu KOYOMI, nur in Japan: ein **vollständiges Kompendium aller öffentlichen Veranstaltungen in Japan, bei denen Handwerk im Mittelpunkt steht**, kuratiert für **erlebnisorientierte Deutsche**, die nach Japan reisen oder eine Reise planen.
+
+Das Stichwort ist **Handwerk**. Der Leser will nicht den zehnten Tempel sehen, sondern dabei sein, wenn in Mashiko 500 Töpfer ihre Stände aufbauen, wenn in Tsubame-Sanjō die Schmieden ihre Tore öffnen, wenn in Takayama die geschnitzten Festwagen durch die Altstadt rollen oder wenn in einem Kaufhaus in Nihonbashi ein Lackmeister aus Wajima vorführt.
+
+**Der Mehrwert ist das, was Deutschen sonst durch die Finger rutscht:** Veranstaltungen, die nur auf Japanisch angekündigt werden, in Kleinstädten stattfinden, nur zwei Tage dauern oder keine englische Webseite haben. Große Klassiker (Gion Matsuri, Takayama Matsuri) gehören dazu, aber der Kalender lebt von den Funden, die in keinem deutschen Reiseführer stehen.
+
+Daraus folgen drei Regeln, wie bei KOYOMI:
+
+1. **Vollständigkeit vor Tempo.** Brich keine Recherche ab, weil schon „genug“ gefunden ist.
+2. **Nachweisbar statt gefühlt.** Jede Quelle aus `data/sources.json` wird in ihrem Rhythmus geprüft, jeder Eintrag der Stammliste `data/watchlist.json` aufgelöst, jeder Lauf schreibt ein Protokoll nach `data/runs/`. `scripts/coverage.py` blockiert die Veröffentlichung, solange Lücken bestehen.
+3. **Geprüft statt geraten.** Nichts erfinden, nichts aus dem Gedächtnis ergänzen. Viele Feste haben feste Termine „jedes Jahr am 14. und 15. April“; das ist ein Hinweis für das Radar, kein Beleg für das nächste Jahr.
+
+## Planungshorizont
+
+Deutsche planen Japanreisen meist 3 bis 9 Monate im Voraus. Deshalb:
+
+- **Horizont:** alles, was in den nächsten **15 Monaten** stattfindet.
+- **Bestätigte Termine** kommen nach `events`. **Erwartete Termine** (wiederkehrend, nächstes Datum noch nicht veröffentlicht) kommen ins **Radar** mit dem üblichen Zeitraum („üblich: 29. April bis 5. Mai“). So sieht der Leser schon heute, was im nächsten Herbst lohnt.
+- Ein Radar-Eintrag wird bei jedem Lauf geprüft und nach `events` verschoben, sobald der Veranstalter das Datum veröffentlicht.
+
+## Dateien
+
+| Datei | Zweck |
+|---|---|
+| `AGENT.md` | Diese Anleitung |
+| `README.md` | Kurzbeschreibung, Einrichtung, lokale Prüfung |
+| `data/events.json` | Kalenderdaten: `meta`, `highlights`, `events`, `radar`, `recurring` |
+| `data/sources.json` | Quellenregister mit `block`, `cadence` (`biweekly`, `monthly`, `quarterly`), `last_checked`, `last_status`, `last_note` |
+| `data/watchlist.json` | Stammliste: wiederkehrende Feste, Märkte, Messen, Werkstattöffnungen, Social-Konten. Jeder Lauf löst sie vollständig auf |
+| `data/runs/YYYY-MM-DD.md` | Protokoll jedes Laufs |
+| `data/archive/<Jahr>.json` | Abgelaufene Events |
+| `scripts/validate.py` | Schema, Daten, Koordinaten, Sprachen, Gedankenstriche, Highlight-Regeln. Muss mit `OK` enden |
+| `scripts/coverage.py` | Quellen im Rhythmus geprüft, Stammliste aufgelöst, Protokoll vorhanden. Muss mit `OK` enden |
+| `scripts/page.template.html`, `scripts/build_page.py` | Vorlage und Bau der Seite (nur bei Layoutänderungen) |
+| `site/index.html` | Fertige Seite mit Karte, über GitHub Pages ausgeliefert |
+
+## Erstaufbau (nur wenn das Repository leer ist)
+
+1. **Vorlage nutzen:** Übernimm aus `Engelbartjp/koyomi-events` die Struktur, `validate.py`, `coverage.py`, `build_page.py`, das Protokollformat und die Logik des Live-Ladens mit eingebetteter Fallback-Kopie. Passe alles an das Schema unten an. Ändere nichts im KOYOMI-Repository.
+2. **Seite mit Karte bauen** (`scripts/page.template.html`, Abschnitt Seite unten), dann `python3 scripts/build_page.py --github-user Engelbartjp --repo kogei-koyomi`.
+3. **Stammliste anlegen** aus allen Einträgen in Abschnitt 4 (Stammliste zum Start), je Eintrag `id`, `name_de`, `name_ja`, `kind`, `region`, `typical` (üblicher Zeitraum), `url` (offizielle Seite, recherchieren), `status: open`.
+4. **Quellenregister anlegen** aus Ablauf Schritt 3 (Blöcke A bis H), je Quelle `id`, `name`, `block`, `cadence`, `method` (`fetch` oder `search`), `url` oder `query`.
+5. Danach einen **vollständigen regulären Lauf** machen (Ablauf unten), damit der Kalender beim ersten Push schon gefüllt ist.
+6. `README.md` schreiben (wie bei KOYOMI, mit Hinweis auf GitHub Pages und die Einbindung in craftkai.com).
+7. Im Bericht an Gerd ausdrücklich nennen: Seite gebaut, URL, Anzahl Events, Radar, Stammliste, und dass er GitHub Pages aktivieren muss, falls noch nicht geschehen.
+
+## Was aufgenommen wird
+
+Aufnehmen, wenn die Veranstaltung **in Japan** stattfindet, **öffentlich zugänglich** ist (auch gegen Eintritt) und mindestens eines gilt:
+
+- **Handwerk ist das Thema:** Ausstellung, Verkaufsausstellung, Vorführung (実演), Wettbewerb, Werkstattöffnung, Handwerkermarkt, Keramikmarkt, Messe.
+- **Ein Fest, das vom Handwerk lebt:** Festwagen mit Schnitzerei, Lack und Metallarbeit (Takayama, Chichibu, Karatsu Kunchi, Nagahama), Papier- und Lichtkunst (Nebuta, Minoer Lichtkunst), Feste in Handwerksorten, die vom örtlichen Gewerk geprägt sind.
+- **Ein Handwerker-Ritual:** 針供養 (Nadelgedenken), ふいご祭り (Blasebalgfest der Schmiede, 8. November), 包丁供養, 筆供養, 人形供養, Neujahrs-Rituale der Schmiede und Zimmerleute (手斧始め, 鍛錬始め), 釿始め.
+- **Mitmachen ist möglich:** Aktionstage mit offenen Werkstätten, Workshops im Rahmen eines Fests oder Markts. Normale Dauerangebote von Werkstätten (täglich buchbar) sind kein Event; sie gehören höchstens nach `recurring`, wenn sie einen festen Rhythmus haben.
+
+**Gewerke** (feste Liste für das Feld `crafts`): `keramik`, `porzellan`, `lack`, `holz`, `zimmerei`, `bambus`, `klingen` (Messer, Schwerter), `metall` (Guss, Kupfer, Zinn, Eisen), `textil` (Weben, Färben, Indigo, Kimono), `papier` (Washi), `glas`, `puppen`, `kalligrafie_werkzeug` (Pinsel, Tusche), `stein`, `leder`, `mingei` (Volkskunst allgemein), `kogei_kunst` (zeitgenössisches Kunsthandwerk), `sonstiges`.
+
+**Nicht aufnehmen:** reine Online-Veranstaltungen, allgemeine Flohmärkte ohne Handwerksschwerpunkt, Feste ohne Handwerksbezug (reine Feuerwerke, Tanzfeste ohne Handwerk), Großkaufhaus-Ausverkäufe ohne Handwerker vor Ort, geschlossene Fachveranstaltungen ohne Zugang für Besucher. Fachmessen nur aufnehmen, wenn Besucher mit Registrierung hineinkommen oder ein Publikumstag existiert (sonst ins Protokoll als B2B-Hinweis für Craftkai).
+
+Im Zweifel: **aufnehmen** mit `kogei: 1` und den Fall im Protokoll notieren.
+
+## Ablauf
+
+### 0. Vorbereiten
+1. Lies vollständig: diese Datei, `data/sources.json`, `data/watchlist.json`, beide Skripte und die **beiden letzten Protokolle** (zuerst deren Abschnitt `## Offen` klären).
+2. `python3 scripts/coverage.py --due --today <heute>` zeigt fällige Quellen und offene Stammlisten-Einträge. Das ist die Arbeitsliste.
+3. Protokoll `data/runs/<heute>.md` anlegen und laufend führen.
+
+### 1. Aufräumen
+- Events, deren `end` mehr als 30 Tage zurückliegt, ins Archiv.
+- Highlights älter als 12 Wochen löschen.
+- Abgesagte Events ins Archiv mit `"status": "cancelled"` und im Bericht nennen. Verschobene auf das neue Datum setzen.
+
+### 2. Bestand prüfen
+- Events in den nächsten 10 Wochen: **in jedem Lauf** an der Quelle prüfen (Datum, Ort, Eintritt, Absage).
+- Übrige Events: wenn `last_checked` älter als 45 Tage.
+- Radar: **in jedem Lauf** prüfen, ob das Datum veröffentlicht ist.
+
+### 3. Recherche in acht Blöcken
+In jedem Block: (a) alle fälligen Quellen abarbeiten, (b) die Suchmatrix des Blocks ausführen, (c) jede Quelle mit `last_checked`, `last_status` (`new_found`, `no_new`, `unreachable`, `moved`) und `last_note` aktualisieren. Bei `unreachable` Ersatz suchen. **Neue gute Quellen trägst Du ein** (ein Töpferort mit eigenem Marktkalender, das Instagram-Konto eines Handwerkermarkts, eine Präfektur mit Handwerkskalender).
+
+**Parallel arbeiten:** Mit Teilagenten je Block ein Teilagent. Gib jedem: diesen Abschnitt, Schritt 6 (Verifikation), seine fälligen Quellen, seine Suchmatrix, sein Suchkontingent, die Liste vorhandener IDs und Titel (gegen Dubletten) und das Kandidatenformat. Ohne Teilagenten die Blöcke nacheinander, vollständig.
+
+**Suchbudget:** höchstens 180 Websuchen pro Lauf, vorab verteilt, zum Beispiel A 15, B 25, C 25, D 25, E 30, F 20, G 15, H 25. Kalender von Verbänden, Museen und Kaufhäusern direkt abrufen (WebFetch), nicht suchen.
+
+**Sprache der Suche:** Japanisch ist Pflicht und hat Vorrang. Fast alle kleinen Termine stehen nur auf Japanisch im Netz. Englisch nur ergänzend.
+
+#### Block A: Offizielle Stellen und Verbände
+伝統的工芸品産業振興協会 (kyokai.kougeihin.jp, inkl. Pressemitteilungen auf PR TIMES), 伝統工芸 青山スクエア (kougeihin.jp, Programm mit Vorführungen), 日本工芸会 (nihon-kogeikai.or.jp: 日本伝統工芸展 mit Wanderstationen, Fachgruppen-Ausstellungen 部会展), 経済産業省 (伝統的工芸品月間 im November mit 全国大会, Ort wechselt jährlich), 文化庁, 国立工芸館 Kanazawa, JNTO-Veranstaltungskalender, Tourismusverbände der 47 Präfekturen (im Wechsel, siehe Block H).
+
+#### Block B: Keramik- und Porzellanmärkte (陶器市, 陶器まつり, 陶炎祭)
+Die wichtigste Gattung für Erlebnisreisende. Jeder Markt der Stammliste in jedem Lauf. Suche: `陶器市 <Jahr>`, `陶器まつり <Jahr>`, `窯元 市 <Monat>`, `陶器祭り 開催日`, `やきもの 祭り`, `<Ort> 陶器市 日程`.
+
+#### Block C: Offene Werkstätten und Fabriken (オープンファクトリー)
+Der klassische Geheimtipp: Werkstätten, die sonst geschlossen sind, öffnen ein paar Tage im Jahr, oft mit Mitmachangeboten. Suche: `オープンファクトリー <Jahr>`, `工場見学 イベント 伝統工芸`, `工房 一斉公開`, `工場の祭典`, `ものづくり 祭典 工房開放`, `職人 工房 公開 イベント`.
+
+#### Block D: Handwerker- und Kunsthandwerksmärkte (クラフトフェア, 手づくり市)
+Große Craft-Fairs und regelmäßige Märkte in Tempeln und Schreinen. Suche: `クラフトフェア <Jahr>`, `手づくり市 <Monat>`, `手作り市 寺 神社`, `工芸 マルシェ`, `骨董市 工芸`, `民藝 市`, `クラフト市 出展者`.
+
+#### Block E: Feste und Rituale mit Handwerksbezug
+Festwagen-Feste (山車, 曳山, 屋台, だんじり, くんち), Lichtfeste aus Papier, Feste in Handwerksorten, Handwerker-Rituale. Suche: `曳山 祭り <Monat>`, `屋台 彫刻 祭り`, `山車 漆 祭り`, `針供養 <Jahr>`, `ふいご祭り`, `鞴祭`, `包丁供養`, `刃物まつり <Jahr>`, `和紙 祭り`, `<Handwerksort> 祭り <Jahr>`.
+
+#### Block F: Ausstellungen, Museen und Kaufhäuser
+Museen mit Handwerksschwerpunkt (日本民藝館, 国立工芸館, 東京国立近代美術館, 京都国立近代美術館, 金沢21世紀美術館, 大阪日本民芸館, 河井寛次郎記念館, 益子陶芸美術館, 岐阜県現代陶芸美術館, 九州陶磁文化館, 茨城県陶芸美術館). **Kaufhaus-Veranstaltungen** mit Handwerkern vor Ort (三越日本橋, 高島屋, 松屋銀座, 伊勢丹, 大丸, 阪急うめだ, 名鉄, 天満屋 usw.): Suche `<Kaufhaus> 伝統工芸 催事`, `職人展`, `実演販売 伝統工芸`, `日本の職人展`, `全国伝統工芸品 展`. Galerien für Kunsthandwerk: Tokyo Art Beat Kategorie Kunsthandwerk.
+
+#### Block G: Messen und Design-Wochen
+Interior Lifestyle Tokyo, Tokyo International Gift Show (Frühjahr und Herbst) und LIFE×DESIGN, IFFT, Design Festa, Hand Made In Japan Fes, Creema Craft Party, KOGEI Art Fair Kanazawa, Art Fair Tokyo (Kunsthandwerk-Anteil), DESIGNART Tokyo, Tokyo Design Week, Kyoto Crafts Exhibition DIALOGUE, Japan Craft Expo (国際工芸展), Kōgei-Wochen der Präfekturen. Je Messe prüfen: Publikumstag, Eintritt, Registrierung, Handwerksbereich. Neue Messen aus den Messekalendern von Tokyo Big Sight, Makuhari Messe, Pacifico Yokohama, Intex Osaka, Port Messe Nagoya.
+
+#### Block H: Japanische Portale, Präfekturen, Social Media
+- Portale: Walkerplus (イベント), じゃらん観光・イベント, いこーよ, Peatix, PR TIMES (`伝統工芸 イベント`, `職人 イベント`, `陶器市`), note.com.
+- Präfekturen im Wechsel: in jedem Lauf **12 der 47 Präfekturen** (Gruppe = Laufnummer im Jahr mod 4), Suche `<Präfektur> 伝統工芸 イベント <Monat>` und Abruf des Veranstaltungskalenders des Tourismusverbands. So ist jede Präfektur alle zwei Monate dran. Handwerks-Schwerpunktpräfekturen (Ishikawa, Gifu, Niigata, Fukui, Toyama, Kyoto, Saga, Tochigi, Aichi, Okinawa, Iwate, Fukuoka) **in jedem Lauf**.
+- Social Media: Instagram und X sind für Märkte und Werkstätten oft die einzige aktuelle Quelle (Absagen, Ausstellerlisten). Mit Browser und Gerds Anmeldung: Konten mit `kind: social` aus der Stammliste lesen, nur lesen. Sonst Websuche `site:instagram.com` plus Begriffe. Ein Beitrag zählt nur als Beleg, wenn er vom Konto des Veranstalters stammt.
+- Englisch ergänzend: Time Out Tokyo, Japan Travel, Tokyo Cheapo (Märkte), Kateigaho International, JNTO. Englische Quellen sind kein Ersatz für die japanische Prüfung.
+
+### 4. Stammliste zum Start (Mindestumfang)
+Diese Einträge legst Du beim Erstaufbau an und löst sie in jedem Lauf auf. Offizielle URLs und Termine recherchierst Du; die Zeiträume hier sind nur Suchhilfe.
+
+**Keramik und Porzellan:** 益子陶器市 (Mashiko, Frühjahr und Herbst), 笠間の陶炎祭 ひまつり (Kasama, Golden Week), 有田陶器市 (Arita, 29.4. bis 5.5.), 波佐見陶器まつり (Hasami, Golden Week), 九谷茶碗まつり (Nomi, Golden Week), 美濃焼 多治見陶器まつり (Tajimi, April und Herbst), 土岐美濃焼まつり (Toki, Mai), せともの祭 (Seto, September), 信楽陶器まつり (Shigaraki, Oktober), 備前焼まつり (Bizen, Oktober), 丹波焼陶器まつり (Tamba Tachikui, Oktober), 常滑焼まつり (Tokoname, August), 京都五条坂陶器まつり (Kyoto, August), 清水焼の郷まつり (Kyoto, Juli), 萩焼まつり (Hagi, Mai), 小鹿田焼民陶祭 (Onta, Oktober), 唐津やきもん祭り (Karatsu, Golden Week), 伊万里 大川内山 窯元市 (Ōkawachiyama), 沖縄 やちむん市 (Yomitan, Dezember), 壺屋陶器まつり (Naha, November), 砥部焼まつり (Tobe, April und November), 小石原 民陶むら祭 (Koishiwara, Mai und Oktober), 会津本郷 せと市 (August), 越前陶芸まつり (Mai).
+
+**Offene Werkstätten:** 燕三条 工場の祭典 (Tsubame-Sanjō, Herbst), RENEW (Sabae und Echizen, Oktober), 台東モノマチ (Tokyo Okachimachi, Mai), 高岡クラフト市場街 (Takaoka, Herbst), GO FOR KOGEI (Hokuriku, Herbst), 関の工場参観日 (Seki), おおたオープンファクトリー (Tokyo Ōta), スミファ (Tokyo Sumida), こーばへ行こう！ (Higashiōsaka), 堺 オープンファクトリー, 波佐見 オープンファクトリー, 京都 DESIGN WEEK KYOTO.
+
+**Handwerkermärkte und Craft-Fairs:** クラフトフェアまつもと und 工芸の五月 (Matsumoto, Mai), 灯しびとの集い (Toyama, Juni), 上賀茂手づくり市 (Kyoto, monatlich 4. Sonntag), 百万遍さんの手づくり市 (Kyoto, monatlich 15.), 東寺 弘法市 (Kyoto, monatlich 21.), 北野天満宮 天神市 (Kyoto, monatlich 25.), 雑司ヶ谷 手創り市 (Tokyo, monatlich), みちのく いとなみ und もりおか 手づくり村 (Morioka), 益子 ヒジノワ, ARTS&CRAFT 静岡手創り市, にわのわ アート＆クラフトフェア (Chiba), 大江戸骨董市 (Tokyo), 民藝の日 (日本民藝館).
+Regelmäßige Monatsmärkte gehören nach `recurring` (Regel plus Link), nicht als zwölf Einzel-Events.
+
+**Feste mit Handwerk:** 高山祭 春と秋 (Takayama), 秩父夜祭 (Chichibu, 2. und 3. Dezember), 唐津くんち (Karatsu, 2. bis 4. November), 長浜曳山まつり (Nagahama, April), 祇園祭 山鉾巡行 (Kyoto, Juli), 岸和田だんじり祭 (Kishiwada, September), 輪島大祭 (Wajima, August), 能登のキリコ祭り, 青森ねぶた祭 (August), 弘前ねぷたまつり, 博多祇園山笠 (Juli), 川越まつり (Oktober), 佐原の大祭, 角館のお祭り (September), 美濃和紙あかりアート展 (Mino, Oktober), 越前和紙 神と紙のまつり (Echizen, Mai), 関刃物まつり (Seki, Oktober), 堺 刃物まつり, 土佐打刃物まつり (Kami), 越前打刃物まつり, 浅草 針供養 淡島堂 (8. Februar), 京都 法輪寺 針供養 (8. Dezember), ふいご祭り (8. November, Schmiede und Fushimi Inari), 熱田神宮 包丁供養, 筆供養 (Kyoto, November), 人形供養.
+
+**Ausstellungen und Messen:** 日本伝統工芸展 (Tokyo September, danach Wanderstationen), 日本民藝館展 (November und Dezember), 伝統工芸 日本金工展, 日本陶芸展, 国展 工芸部, Interior Lifestyle Tokyo, 東京インターナショナル・ギフト・ショー (Frühjahr, Herbst), Design Festa (Frühjahr, Herbst), Hand Made In Japan Fes (Sommer), KOGEI Art Fair Kanazawa (Herbst), Art Fair Tokyo, DIALOGUE Kyoto, 伝統的工芸品月間 全国大会 (November, Ort wechselt).
+
+Je Eintrag in jedem Lauf ein gültiger `status` mit `last_checked` aus den letzten 20 Tagen:
+- `event:<id>`: die nächste Ausgabe steht im Kalender.
+- `radar:<id>`: erwartet, Datum noch nicht veröffentlicht.
+- `none:<Begründung, Datum>`: geprüft, findet nicht mehr statt oder pausiert.
+- `open` ist am Ende eines Laufs **nicht erlaubt**.
+Neue wiederkehrende Formate, die Du findest, nimmst Du auf. Die Stammliste soll wachsen.
+
+### 5. Kandidatenformat (für Teilagenten)
+```json
+{
+  "title_ja": "益子春の陶器市", "title_de": "Frühjahrs-Keramikmarkt Mashiko",
+  "start": "2027-04-29", "end": "2027-05-05", "date_status": "confirmed",
+  "prefecture_ja": "栃木県", "city_ja": "益子町", "city_de": "Mashiko",
+  "venue_ja": "城内坂通り周辺", "address_ja": "",
+  "lat": 36.4673, "lng": 140.0937, "geo_precision": "venue",
+  "type": "pottery_fair", "crafts": ["keramik"], "kogei": 3, "scale": "major",
+  "url": "https://offizielle-seite", "source": "domain.jp",
+  "evidence": "Wo genau Datum und Ort stehen, kurz",
+  "found_via": "source-id oder Suchanfrage", "notes": ""
+}
+```
+
+### 6. Verifikation
+- **Datum, Ort und Handwerksbezug** stehen auf der Seite des Veranstalters, der Gemeinde, des Tourismusverbands, des Museums oder des Kaufhauses. Portale (Walkerplus, Jalan) und Suchschnipsel allein reichen nicht; sie sind Hinweise.
+- **Dubletten:** Vergleiche Datum, Ort und Namen (japanische Feste haben oft mehrere Schreibweisen: 陶器市, 陶器まつり, やきもの市) mit Events, Radar und Archiv.
+- **Unsicheres Datum:** `date_status` = `tentative`; nur Monat: `month`; Jahreszeit: `season` mit `season_label`; gar kein Datum: Radar.
+- **Absagen und Wetter:** Viele Märkte finden bei Regen nicht statt (雨天中止). Steht das auf der Quelle, ins Feld `notes` und in `practical`.
+- Was Du nicht bestätigen kannst, kommt mit Link und Grund unter `## Offen` ins Protokoll; Verworfenes mit Grund unter `## Verworfen`.
+
+### 7. Pflegen und schreiben
+Für jedes Event schreibst Du für den deutschen Leser, nicht für den japanischen Veranstalter. Die Fragen, die ein Deutscher hat, beantwortest Du in den Feldern:
+
+- `summary` (ja, de): Was passiert dort, in zwei bis drei Sätzen. Konkret: wie viele Stände, welche Werkstätten, was wird vorgeführt.
+- `why` (ja, de): **Warum hinfahren**, ein Satz. Das Erlebnis, nicht die Fakten. Beispiel: „Einmal im Jahr öffnen hier über 100 Schmieden und Messermacher ihre Werkstätten, und Du stehst direkt neben dem Amboss.“
+- `practical` (ja, de): Eintritt, Anreise ab dem nächsten Knotenpunkt (zum Beispiel „ab Tokyo 2 Std. mit Shinkansen bis Tsubame-Sanjō, dann Shuttlebus“), Englisch vor Ort, Bargeld, Regen, Gedränge, beste Uhrzeit.
+- `hands_on`: `true`, wenn man selbst etwas machen kann (Workshop, Mitmachstand).
+- `english`: `yes`, `partly`, `no`, `unknown`.
+- `hidden_gem`: `true`, wenn das Event in deutschsprachigen Reiseführern und auf großen englischen Portalen praktisch nicht vorkommt. Begründe es kurz im Protokoll.
+- `combine` (ja, de, optional): Kombi-Tipp in der Nähe (Museum, Werkstattbesuch, anderes Event im selben Zeitraum).
+- `craftkai_link` (optional): URL eines passenden Craftkai-Workshops auf craftkai.com (gleiches Gewerk oder gleiche Region). Prüfe dazu einmal pro Lauf die Workshop-Liste auf craftkai.com, nur lesend.
+- `craftkai_note` (nur Deutsch, intern, wird auf der Seite nicht angezeigt): Nutzen für Craftkai, zum Beispiel „Viele Holzwerkstätten an einem Ort, gut zum Scouten“ oder „Möglicher Partner für die Deutschlandtour“.
+
+### 8. Koordinaten für die Karte
+- Jedes Event und jeder Radar-Eintrag braucht `lat` und `lng`.
+- Bevorzugt die Koordinaten des Veranstaltungsorts (`geo_precision: venue`): aus einem Kartenlink auf der offiziellen Seite oder über die Adresse in OpenStreetMap (Nominatim, sparsam, höchstens eine Abfrage pro Sekunde).
+- Geht das nicht, Ortsmitte der Gemeinde (`geo_precision: city`).
+- Mehrere Orte (Wanderausstellung, Werkstätten über eine Region verteilt): Hauptort als Marker, weitere Stationen in `stops` mit eigenen Koordinaten.
+- Plausibilität: Breite 24 bis 46, Länge 122 bis 154. `validate.py` prüft das.
+
+### 9. Highlights
+Für das heutige Laufdatum (`highlights["YYYY-MM-DD"]`):
+- `soon`: genau **1 Event in den nächsten 4 Wochen**.
+- `plan`: genau **2 Events, die 2 bis 9 Monate entfernt liegen**, also jetzt in die Reiseplanung gehören.
+- Mindestens **eines der drei** ist `hidden_gem: true`.
+- Unterschiedliche Gewerke und Regionen. Kleine, überraschende Formate dürfen große schlagen.
+- Eine kurze `note` in Japanisch und Deutsch (ein Satz, Stimmung der Saison).
+
+### 10. Prüfen
+1. `python3 scripts/validate.py` endet mit `OK`.
+2. `python3 scripts/coverage.py --today <heute>` endet mit `OK`. Jede Zeile `GAP` ist Arbeit, die fehlt.
+3. Erst dann veröffentlichen. Musst Du vorher abbrechen, die geprüften Änderungen trotzdem veröffentlichen und das Offene genau dokumentieren.
+
+### 11. Veröffentlichen
+`meta.updated` (ISO-Zeit mit +01:00 oder +02:00), `meta.updated_by` = "biweekly agent", `meta.next_update` = nächster 1. oder 15. Commit mit `data/events.json`, `data/sources.json`, `data/watchlist.json`, `data/runs/<heute>.md` und ggf. Archiv. Push auf `main`. `site/index.html` nur neu bauen, wenn sich die Vorlage geändert hat.
+
+### 12. Protokoll-Vorlage `data/runs/YYYY-MM-DD.md`
+```markdown
+# KŌGEI-KOYOMI Lauf YYYY-MM-DD
+
+## Abdeckung
+Quellen fällig: n, geprüft: n, unerreichbar: n (Liste). Stammliste: n Einträge, offen 0.
+Präfekturgruppe: n (Liste). Teilagenten: ja/nein. Social Media: direkt/nur Suche.
+
+## Suchanfragen
+Je Block Anzahl und Anfragen (gekürzt).
+
+## Kandidaten
+Titel, Datum, Ort, Ergebnis (aufgenommen als <id> / aktualisiert / Dublette von <id> / Radar).
+
+## Geheimtipps
+Welche Events als hidden_gem markiert wurden und warum.
+
+## Verworfen
+Titel, Link, Grund.
+
+## Offen
+Titel, Link, was fehlt. Der nächste Lauf klärt das zuerst.
+
+## Für Craftkai
+B2B-Hinweise: Fachmessen ohne Publikumszugang, Werkstätten, die Partner sein könnten, Präfektur-Programme.
+
+## Neue Quellen und Stammlisten-Einträge
+```
+
+### 13. Bericht an Gerd
+Kurz, Deutsch, Du-Anrede (Du, Dir, Dein großgeschrieben), keine Gedankenstriche, handytauglich:
+- die drei Highlights mit Datum, Ort, Gewerk und einem Satz, warum,
+- neu aufgenommene Events (nach Gattung gruppiert: Keramikmärkte, offene Werkstätten, Märkte, Feste, Ausstellungen, Messen), geänderte und abgesagte Termine, neu bestätigte Radar-Termine,
+- **Für Craftkai:** die interessantesten Hinweise aus dem Protokoll (Scouting, Partner, B2B),
+- **Abdeckung:** Quellen geprüft (x von y), unerreichbar, Suchanfragen, Kandidaten, aufgenommen, verworfen, offen; Stammliste offen (muss 0 sein); Social Media direkt oder per Suche,
+- Link zur Seite und offene Fragen, bei denen Gerd helfen kann.
+
+## Datenschema `data/events.json`
+
+```json
+{
+  "meta": {
+    "name": "KŌGEI-KOYOMI 工芸暦",
+    "brand": "Craftkai",
+    "schema_version": 1,
+    "updated": "2026-12-15T05:30:00+01:00",
+    "updated_by": "biweekly agent",
+    "next_update": "2027-01-01",
+    "note": {
+      "ja": "掲載情報は主催者の公式発表に基づきます。お出かけ前に公式サイトをご確認ください。",
+      "de": "Angaben nach Veröffentlichungen der Veranstalter, ohne Gewähr. Bitte vor der Reise auf der offiziellen Seite prüfen."
+    }
+  },
+  "highlights": {
+    "2026-12-15": { "soon": "<id>", "plan": ["<id>", "<id>"], "note": { "ja": "...", "de": "..." } }
+  },
+  "events": [ {
+    "id": "mashiko-toukiichi-fruehjahr-2027",
+    "title": { "ja": "...", "de": "..." },
+    "summary": { "ja": "...", "de": "..." },
+    "why": { "ja": "...", "de": "..." },
+    "practical": { "ja": "...", "de": "..." },
+    "combine": { "ja": "...", "de": "..." },
+    "start": "2027-04-29", "end": "2027-05-05", "date_status": "confirmed", "season_label": null,
+    "time": { "ja": "9:00〜17:00", "de": "9 bis 17 Uhr" },
+    "prefecture": { "ja": "栃木県", "de": "Tochigi" },
+    "city": { "ja": "益子町", "de": "Mashiko" },
+    "venue": { "ja": "...", "de": "..." },
+    "address_ja": "...",
+    "lat": 36.4673, "lng": 140.0937, "geo_precision": "venue", "stops": [],
+    "type": "pottery_fair",
+    "crafts": ["keramik"],
+    "kogei": 3, "scale": "major",
+    "hands_on": false, "english": "partly", "hidden_gem": false,
+    "admission": { "ja": "入場無料", "de": "Eintritt frei" },
+    "organizer": "...", "url": "https://...", "sources": [],
+    "craftkai_link": null, "craftkai_note": "...",
+    "status": null, "last_checked": "2026-12-15"
+  } ],
+  "radar": [ { "id": "...", "title": {"ja":"","de":""}, "typical": {"ja":"例年4月29日〜5月5日","de":"üblich 29. April bis 5. Mai"}, "expected_month": "2027-04", "lat": 0, "lng": 0, "geo_precision": "city", "prefecture": {"ja":"","de":""}, "city": {"ja":"","de":""}, "type": "...", "crafts": [], "url": "...", "last_checked": "..." } ],
+  "recurring": [ { "id": "kamigamo-tezukuriichi", "title": {"ja":"","de":""}, "rule": {"ja":"毎月第4日曜","de":"jeden 4. Sonntag im Monat"}, "lat": 0, "lng": 0, "city": {"ja":"","de":""}, "crafts": [], "url": "...", "last_checked": "..." } ]
+}
+```
+
+- `type`: `pottery_fair`, `open_factory`, `craft_fair`, `market`, `festival`, `ritual`, `exhibition`, `department_store`, `trade_fair`, `design_week`, `workshop_day`.
+- `kogei`: 3 = Handwerk ist das Thema, 2 = deutlicher Handwerksanteil, 1 = Handwerk kommt vor.
+- `scale`: `major`, `medium`, `small`.
+- `id`: kebab-case in Romaji, mit Jahr bei wiederkehrenden Events.
+- Alle Textfelder für die Seite immer `{ "ja": ..., "de": ... }`. Japanisch natürlich und knapp wie ein japanisches Reisemagazin, Deutsch lebendig, konkret, ohne Werbesprech. Craftkai immer so geschrieben.
+- **Keine Gedankenstriche** (– — ―) in Texten. Zeitspannen im Japanischen mit 〜, im Deutschen mit „bis“.
+- Ortsnamen im Deutschen in Romaji mit Längenzeichen, wo üblich (Tōkyō darf Tokyo bleiben, Kyoto, Osaka ebenso; sonst Hepburn mit Makron: Tsubame-Sanjō, Ōkawachiyama).
+
+## Seite mit Karte (`scripts/page.template.html`)
+
+- **Zweisprachig** mit Umschalter DE/JA oben rechts, Standard DE (Sprache im localStorage merken, in try/catch).
+- **Weißer Hintergrund**, ruhig, viel Weißraum, Akzentfarbe Zinnober. Titel „工芸暦 KŌGEI-KOYOMI“, Unterzeile „Handwerk erleben in Japan. Kuratiert von Craftkai“ bzw. „日本で工芸を体験する。Craftkai が厳選“. Link auf craftkai.com.
+- **Karte oben** mit Leaflet (cdnjs.cloudflare.com, Version 1.9.x) und Leaflet.markercluster, Kacheln von OpenStreetMap mit Pflicht-Attribution. Startansicht ganz Japan inkl. Okinawa und Hokkaidō. Marker je Event, Farbe nach `type`, Stern für Highlights, eigener Marker-Stil für Radar (gestrichelt) und `recurring` (Ring). Popup: Titel, Datum, Ort, Gewerke, „Warum hin“, Link „Details“ (springt zur Karte in der Liste) und offizielle Seite.
+- **Filter** über Karte und Liste zugleich: Zeitraum (nächste 4 Wochen, Monat wählbar, alle 15 Monate), Gewerk, Region (Hokkaidō, Tōhoku, Kantō, Chūbu, Kansai, Chūgoku, Shikoku, Kyūshū, Okinawa), Typ, nur Mitmachen, nur Geheimtipps.
+- **Highlights** als drei Karten unter der Karte: „Bald“ und „Jetzt planen“.
+- **Liste** nach Monat gruppiert, je Event aufklappbar mit allen Feldern (`craftkai_note` nie anzeigen). Danach Radar („Termine folgen“) und regelmäßige Märkte.
+- Daten live von `https://raw.githubusercontent.com/Engelbartjp/kogei-koyomi/main/data/events.json`, eingebettete Kopie als Fallback. Parameter `?today=YYYY-MM-DD` simuliert ein Datum.
+- Mobil zuerst: Karte 55 % der Bildschirmhöhe, Filter als Chips zum Wischen.
+- Kein Tracking, keine externen Schriften außer über cdnjs bzw. jsDelivr.
+- Prüfe die Seite nach dem Bau in einem Headless-Browser bei 1280 und 390 Pixel Breite (Karte lädt, Marker da, Filter wirken, keine Konsolenfehler).
+
+## Was `validate.py` mindestens prüft
+Pflichtfelder, gültige Daten (`end` nicht vor `start`), zweisprachige Textfelder, `crafts` und `type` aus den festen Listen, Koordinaten in Japan, keine Gedankenstriche in irgendeinem Text, eindeutige IDs, Highlights gültig (1 soon in 4 Wochen, 2 plan in 2 bis 9 Monaten, mindestens ein hidden_gem, alle IDs existieren), `url` beginnt mit https.
