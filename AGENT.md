@@ -233,6 +233,13 @@ B2B-Hinweise: Fachmessen ohne Publikumszugang, Werkstätten, die Partner sein k�
 ## Neue Quellen und Stammlisten-Einträge
 ```
 
+### 12a. Inhalte für craftkai.com und Instagram
+Solange der Kalender nicht direkt auf craftkai.com eingebunden ist, liefert jeder Lauf zwei Texte, die Gerd selbst veröffentlicht. Vorlage sind die Dateien vom 15.12.2026 in `content/`.
+- `content/YYYY-MM-DD-artikel.md`: Artikel für den Bereich Articles auf craftkai.com. Erst Englisch, dann Deutsch (Startsprache von craftkai.com ist Englisch). Zeitraum: die nächsten acht Wochen. 6 bis 8 Termine, nur aus `events`, bevorzugt Mitmachen, Geheimtipps und Rituale, Mischung aus Regionen und Gewerken. Pro Termin: Ort und Datum als fette Zeile, zwei bis drei Sätze, offizieller Link. Vorläufige Termine als solche kennzeichnen. Am Ende Hinweis „nach Veröffentlichungen der Veranstalter“ und Link zum vollständigen Kalender.
+- `content/YYYY-MM-DD-instagram.md`: Karussell mit 6 bis 8 Folien (Titelfolie, Termine, Schlussfolie mit „Link in der Bio“), je Folie höchstens drei kurze Zeilen; Caption auf Deutsch und Englisch mit Hashtags. Hinweis für die Gestaltung: weißer Hintergrund, keine Fotos der Veranstalter (Bildrechte).
+- Keine Texte aus Quellen kopieren, alles in eigenen Worten. Keine Gedankenstriche. Deutsche Du-Anrede großschreiben. Interne Felder wie `craftkai_note` nie verwenden.
+- Im Bericht an Gerd beide Dateien verlinken.
+
 ### 13. Bericht an Gerd
 Kurz, Deutsch, Du-Anrede (Du, Dir, Dein großgeschrieben), keine Gedankenstriche, handytauglich. Der Bericht übernimmt auch das Format der früheren Wochenrecherche:
 - **Die nächsten 8 Wochen** als Tabelle, sortiert nach Beginn: Zeitraum, Stadt und Ort, Veranstaltung (japanischer Name und deutsche Übersetzung), Gewerke, Veranstalter, Link zur Quelle, Nutzen für Craftkai in einem kurzen Satz. Unsichere Daten als „Datum unbestätigt“ kennzeichnen.

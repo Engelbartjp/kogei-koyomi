@@ -75,6 +75,11 @@ def main():
     data = json.loads((ROOT / "data" / "events.json").read_text(encoding="utf-8"))
     errors = []
     walk_text({k: v for k, v in data.items()}, "data", errors)
+    content_dir = pathlib.Path(__file__).resolve().parent.parent / "content"
+    if content_dir.is_dir():
+        for f in sorted(content_dir.glob("*.md")):
+            if DASHES.search(f.read_text(encoding="utf-8")):
+                errors.append(f"content/{f.name}: contains a dash character")
 
     ids = set()
     events = {}
