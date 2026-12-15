@@ -206,9 +206,9 @@
       "kind": "pottery_fair",
       "region": "Saga",
       "typical": "Frühjahr und Herbst",
-      "status": "open",
-      "last_checked": null,
-      "note": ""
+      "status": "event:imari-candle-christmas-2026",
+      "last_checked": "2026-12-15",
+      "note": "Frühjahrs-Ofenmarkt zuletzt 2017 gefunden; heute Windspiel-Markt im Sommer und Candle Christmas im Dezember"
     },
     {
       "id": "yomitan-yachimun",
@@ -307,7 +307,7 @@
       "typical": "Mai",
       "status": "open",
       "last_checked": "2026-12-15",
-      "note": "Suche ohne Treffer zu 2027, offizielle Seite direkt prüfen"
+      "note": "zweite Suche ohne Treffer zu 2026 und 2027"
     },
     {
       "id": "takaoka-craft-ichibamachi",
@@ -338,8 +338,8 @@
       "kind": "open_factory",
       "region": "Gifu",
       "typical": "Herbst",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:seki-kojo-sankanbi-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -349,9 +349,9 @@
       "kind": "open_factory",
       "region": "Tokyo",
       "typical": "unregelmäßig",
-      "status": "open",
-      "last_checked": null,
-      "note": ""
+      "status": "radar:ota-open-factory-2027",
+      "last_checked": "2026-12-15",
+      "note": "Termin 2026 nicht gefunden, Muster von 2025"
     },
     {
       "id": "sumifa",
@@ -360,9 +360,9 @@
       "kind": "open_factory",
       "region": "Tokyo",
       "typical": "Herbst",
-      "status": "open",
-      "last_checked": null,
-      "note": ""
+      "status": "radar:sumifa-2027",
+      "last_checked": "2026-12-15",
+      "note": "nur Termin 2024 gefunden"
     },
     {
       "id": "koba-e-iko",
@@ -371,8 +371,8 @@
       "kind": "open_factory",
       "region": "Osaka",
       "typical": "Herbst",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:koba-e-iko-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -382,9 +382,9 @@
       "kind": "open_factory",
       "region": "Osaka",
       "typical": "unregelmäßig",
-      "status": "open",
-      "last_checked": null,
-      "note": ""
+      "status": "radar:factorism-2027",
+      "last_checked": "2026-12-15",
+      "note": "kein eigenes Format für Sakai gefunden; Sakai ist Teil von FactorISM"
     },
     {
       "id": "hasami-open-factory",
@@ -405,8 +405,8 @@
       "region": "Kyoto",
       "typical": "Frühjahr oder Herbst",
       "status": "open",
-      "last_checked": null,
-      "note": ""
+      "last_checked": "2026-12-15",
+      "note": "Organisation aktiv, aber kein Termin 2026 oder 2027 gefunden"
     },
     {
       "id": "craft-fair-matsumoto",
@@ -428,7 +428,7 @@
       "typical": "Juni",
       "status": "open",
       "last_checked": "2026-12-15",
-      "note": "Suche ohne Treffer, offizielle Seite direkt prüfen"
+      "note": "zweite Suche ohne Treffer"
     },
     {
       "id": "kamigamo",
@@ -481,8 +481,8 @@
       "kind": "market",
       "region": "Tokyo",
       "typical": "monatlich",
-      "status": "open",
-      "last_checked": null,
+      "status": "recurring:zoshigaya-tezukuriichi",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -493,8 +493,8 @@
       "region": "Iwate",
       "typical": "unregelmäßig",
       "status": "open",
-      "last_checked": null,
-      "note": ""
+      "last_checked": "2026-12-15",
+      "note": "keine Ankündigung gefunden"
     },
     {
       "id": "morioka-tezukurimura",
@@ -515,8 +515,8 @@
       "region": "Tochigi",
       "typical": "unregelmäßig",
       "status": "open",
-      "last_checked": null,
-      "note": ""
+      "last_checked": "2026-12-15",
+      "note": "keine Ankündigung gefunden"
     },
     {
       "id": "shizuoka-tezukuri",
@@ -525,9 +525,9 @@
       "kind": "craft_fair",
       "region": "Shizuoka",
       "typical": "Mai und November",
-      "status": "open",
-      "last_checked": null,
-      "note": ""
+      "status": "radar:shizuoka-tezukuriichi-2027",
+      "last_checked": "2026-12-15",
+      "note": "Frühjahrstermin noch nicht bekannt"
     },
     {
       "id": "niwanowa",
@@ -536,8 +536,8 @@
       "kind": "craft_fair",
       "region": "Chiba",
       "typical": "Juni",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:niwanowa-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -559,8 +559,8 @@
       "region": "Tokyo",
       "typical": "unregelmäßig",
       "status": "open",
-      "last_checked": null,
-      "note": ""
+      "last_checked": "2026-12-15",
+      "note": "nicht gefunden; Mingeikan-Sonderausstellung Januar bis März 2027 eingetragen"
     },
     {
       "id": "takayama-haru",
@@ -679,8 +679,8 @@
       "kind": "festival",
       "region": "Aomori",
       "typical": "August",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:hirosaki-neputa-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -745,8 +745,8 @@
       "kind": "festival",
       "region": "Fukui",
       "typical": "Mai",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:echizen-kami-matsuri-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -790,8 +790,8 @@
       "region": "Kochi",
       "typical": "November",
       "status": "open",
-      "last_checked": null,
-      "note": ""
+      "last_checked": "2026-12-15",
+      "note": "keine Ankündigung gefunden"
     },
     {
       "id": "echizen-uchihamono",
@@ -800,9 +800,9 @@
       "kind": "festival",
       "region": "Fukui",
       "typical": "Herbst",
-      "status": "open",
-      "last_checked": null,
-      "note": ""
+      "status": "event:takefu-hatsuuchi-2027",
+      "last_checked": "2026-12-15",
+      "note": "eigenes Messerfest nicht gefunden; Neujahrsschmieden in Takefu eingetragen"
     },
     {
       "id": "harikuyo-asakusa",
@@ -845,8 +845,8 @@
       "region": "Aichi",
       "typical": "unregelmäßig",
       "status": "open",
-      "last_checked": null,
-      "note": ""
+      "last_checked": "2026-12-15",
+      "note": "auf den Jahresplänen des Schreins nicht gefunden"
     },
     {
       "id": "fude-kuyo",
@@ -866,9 +866,9 @@
       "kind": "ritual",
       "region": "landesweit",
       "typical": "unregelmäßig",
-      "status": "open",
-      "last_checked": null,
-      "note": ""
+      "status": "radar:hokyoji-ningyo-kuyo-2027",
+      "last_checked": "2026-12-15",
+      "note": "dazu Iwatsuki am 3.11. im Radar"
     },
     {
       "id": "ojiya-yukisarashi",
@@ -932,8 +932,8 @@
       "kind": "exhibition",
       "region": "Tokyo",
       "typical": "unregelmäßig",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:kinkoten-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -944,8 +944,8 @@
       "region": "Tokyo",
       "typical": "alle zwei Jahre",
       "status": "open",
-      "last_checked": null,
-      "note": ""
+      "last_checked": "2026-12-15",
+      "note": "nicht gefunden; Ceramics Japan in Tajimi und Keramikausstellung Mino 2027 eingetragen"
     },
     {
       "id": "kokuten-kogei",
@@ -954,8 +954,8 @@
       "kind": "exhibition",
       "region": "Tokyo",
       "typical": "Frühjahr",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:kokuten-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -1009,9 +1009,9 @@
       "kind": "craft_fair",
       "region": "landesweit",
       "typical": "unregelmäßig",
-      "status": "open",
-      "last_checked": null,
-      "note": ""
+      "status": "radar:hmj-fes-sommer-2027",
+      "last_checked": "2026-12-15",
+      "note": "läuft heute als HandMade In Japan Fes"
     },
     {
       "id": "kogei-art-fair-kanazawa",
@@ -1053,8 +1053,8 @@
       "kind": "design_week",
       "region": "Tokyo",
       "typical": "Herbst",
-      "status": "open",
-      "last_checked": null,
+      "status": "none:Format nicht mehr auffindbar; DESIGNART steht im Radar, 2026-12-15",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -1076,8 +1076,8 @@
       "region": "Tokyo",
       "typical": "unregelmäßig",
       "status": "open",
-      "last_checked": null,
-      "note": ""
+      "last_checked": "2026-12-15",
+      "note": "nicht gefunden; Takaoka Craft Competition 2027 eingetragen"
     },
     {
       "id": "dentoteki-gekkan",
@@ -1186,6 +1186,105 @@
       "region": "Kyoto",
       "typical": "November",
       "status": "radar:sennyuji-momiji-2027",
+      "last_checked": "2026-12-15",
+      "note": ""
+    },
+    {
+      "id": "mingeikan-sonderausstellung",
+      "name_ja": "日本民藝館 特別展",
+      "name_de": "Mingeikan Sonderausstellungen",
+      "kind": "exhibition",
+      "region": "Tokyo",
+      "typical": "wechselnd",
+      "status": "event:mingeikan-yanagi-shushu-2027",
+      "last_checked": "2026-12-15",
+      "note": ""
+    },
+    {
+      "id": "gifu-gendai-tougei",
+      "name_ja": "岐阜県現代陶芸美術館 企画展",
+      "name_de": "Keramikmuseum Gifu",
+      "kind": "exhibition",
+      "region": "Gifu",
+      "typical": "wechselnd",
+      "status": "event:ceramics-japan-gifu-2026",
+      "last_checked": "2026-12-15",
+      "note": ""
+    },
+    {
+      "id": "ishikawa-craft-pride",
+      "name_ja": "ISHIKAWA CRAFT PRIDE",
+      "name_de": "Ishikawa Craft Pride Tokyo",
+      "kind": "department_store",
+      "region": "Tokyo",
+      "typical": "Februar",
+      "status": "radar:ishikawa-craft-pride-2027",
+      "last_checked": "2026-12-15",
+      "note": ""
+    },
+    {
+      "id": "echizen-shikki-matsuri",
+      "name_ja": "越前漆器まつり",
+      "name_de": "Lackfest Kawada",
+      "kind": "festival",
+      "region": "Fukui",
+      "typical": "Mai",
+      "status": "radar:echizen-shikki-matsuri-2027",
+      "last_checked": "2026-12-15",
+      "note": ""
+    },
+    {
+      "id": "okawachiyama-furin",
+      "name_ja": "鍋島藩窯 風鈴市",
+      "name_de": "Windspiel-Markt Okawachiyama",
+      "kind": "market",
+      "region": "Saga",
+      "typical": "Sommer",
+      "status": "radar:okawachiyama-furin-2027",
+      "last_checked": "2026-12-15",
+      "note": ""
+    },
+    {
+      "id": "takaoka-craft-compe",
+      "name_ja": "工芸都市高岡クラフトコンペティション",
+      "name_de": "Takaoka Craft Competition",
+      "kind": "exhibition",
+      "region": "Toyama",
+      "typical": "alle zwei Jahre",
+      "status": "radar:takaoka-craft-ten-2027",
+      "last_checked": "2026-12-15",
+      "note": ""
+    },
+    {
+      "id": "mino-intl-ceramics",
+      "name_ja": "国際陶磁器展 美濃",
+      "name_de": "Internationale Keramikausstellung Mino",
+      "kind": "exhibition",
+      "region": "Gifu",
+      "typical": "mehrjährig",
+      "status": "radar:mino-intl-ceramics-2027",
+      "last_checked": "2026-12-15",
+      "note": ""
+    },
+    {
+      "id": "iwatsuki-ningyo-kuyo",
+      "name_ja": "人形のまち岩槻 人形供養祭",
+      "name_de": "Puppengedenken Iwatsuki",
+      "kind": "ritual",
+      "region": "Saitama",
+      "typical": "November",
+      "status": "radar:iwatsuki-ningyo-kuyo-2027",
+      "last_checked": "2026-12-15",
+      "note": ""
+    },
+    {
+      "id": "osafune-token",
+      "name_ja": "備前長船刀剣まつり",
+      "name_de": "Schwertfest Osafune",
+      "kind": "festival",
+      "region": "Okayama",
+      "typical": "November",
+      "status": "radar:osafune-token-matsuri-2027",
       "last_checked": "2026-12-15",
       "note": ""
     }

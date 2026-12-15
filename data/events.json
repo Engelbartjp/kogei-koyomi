@@ -92,6 +92,68 @@
       "stops": []
     },
     {
+      "date_status": "confirmed",
+      "stops": [],
+      "sources": [],
+      "craftkai_note": "",
+      "last_checked": "2026-12-15",
+      "english": "no",
+      "hidden_gem": false,
+      "hands_on": false,
+      "id": "ceramics-japan-gifu-2026",
+      "title": {
+        "ja": "セラミックス・ジャパン 戦後日本の陶磁デザイン",
+        "de": "Ceramics Japan: Keramikdesign der Nachkriegszeit"
+      },
+      "summary": {
+        "ja": "戦後日本の陶磁器産業の発展とデザインの流れを、白山陶器の醤油差しやノリタケの食器などで紹介する企画展。",
+        "de": "Wie Japans Keramikindustrie nach dem Krieg ihr Design fand: von der Sojasauce-Kanne von Hakusan bis zum Noritake-Service."
+      },
+      "why": {
+        "ja": "美濃焼の産地で、日用の器のデザイン史をまとめて見られる。",
+        "de": "Mitten in der Mino-Region die Designgeschichte des Alltagsgeschirrs auf einen Blick."
+      },
+      "practical": {
+        "ja": "多治見市のセラミックパークMINO内。月曜休館。",
+        "de": "Im Ceramic Park Mino in Tajimi. Montags geschlossen."
+      },
+      "start": "2026-10-24",
+      "end": "2027-01-17",
+      "time": {
+        "ja": "10:00〜18:00",
+        "de": "10 bis 18 Uhr"
+      },
+      "prefecture": {
+        "ja": "岐阜県",
+        "de": "Gifu"
+      },
+      "city": {
+        "ja": "多治見市",
+        "de": "Tajimi"
+      },
+      "venue": {
+        "ja": "岐阜県現代陶芸美術館",
+        "de": "Museum of Modern Ceramic Art, Gifu"
+      },
+      "address_ja": "岐阜県多治見市東町4-2-5",
+      "lat": 35.353,
+      "lng": 137.149,
+      "geo_precision": "city",
+      "type": "exhibition",
+      "crafts": [
+        "keramik",
+        "porzellan"
+      ],
+      "kogei": 2,
+      "scale": "medium",
+      "admission": {
+        "ja": "有料",
+        "de": "Eintritt"
+      },
+      "organizer": "岐阜県現代陶芸美術館",
+      "url": "https://artscape.jp/exhibitions/80830/"
+    },
+    {
       "id": "nihon-mingeikan-ten-2026",
       "title": {
         "ja": "2026年度 日本民藝館展 新作工藝公募展",
@@ -157,6 +219,65 @@
       "craftkai_note": "Sehr gute Quelle für Werkstätten im Mingei-Umfeld, Ausstellerliste für Scouting nutzen.",
       "last_checked": "2026-12-15",
       "stops": []
+    },
+    {
+      "date_status": "confirmed",
+      "stops": [],
+      "sources": [
+        "https://www.iwafu.com/jp/events/1162669"
+      ],
+      "craftkai_note": "",
+      "last_checked": "2026-12-15",
+      "english": "no",
+      "hidden_gem": true,
+      "hands_on": true,
+      "id": "imari-candle-christmas-2026",
+      "title": {
+        "ja": "イマリ・キャンドル・クリスマス2026(大川内山)",
+        "de": "Imari Candle Christmas im Porzellandorf Okawachiyama"
+      },
+      "summary": {
+        "ja": "鍋島焼の産地・大川内山を、キャンドルとイルミネーション、磁器や窯道具「ボシ」で作った提灯で彩る冬のイベント。窯元を巡りながら焼き物にふれる体験もある。",
+        "de": "Das Dorf der Nabeshima-Porzellanöfen wird im Advent mit Kerzen, Lichtern und Laternen aus Porzellan und alten Brennkapseln geschmückt. Unterwegs besuchst Du die Öfen und kannst selbst Keramik anfassen und ausprobieren."
+      },
+      "why": {
+        "ja": "藩窯の里を、年に一度だけの灯りの中で歩ける。",
+        "de": "Das alte Fürstenofen-Dorf nur in diesen Wochen im Kerzenlicht erleben."
+      },
+      "practical": {
+        "ja": "伊万里市大川内山一帯。詳細と日ごとの催しは公式サイトで確認。",
+        "de": "Okawachiyama bei Imari. Details und Tagesprogramm auf der offiziellen Seite."
+      },
+      "start": "2026-12-01",
+      "end": "2026-12-25",
+      "prefecture": {
+        "ja": "佐賀県",
+        "de": "Saga"
+      },
+      "city": {
+        "ja": "伊万里市",
+        "de": "Imari"
+      },
+      "venue": {
+        "ja": "大川内山",
+        "de": "Okawachiyama"
+      },
+      "address_ja": "佐賀県伊万里市大川内町",
+      "lat": 33.2367,
+      "lng": 129.8556,
+      "geo_precision": "city",
+      "type": "festival",
+      "crafts": [
+        "porzellan"
+      ],
+      "kogei": 3,
+      "scale": "small",
+      "admission": {
+        "ja": "公式サイトで確認",
+        "de": "siehe offizielle Seite"
+      },
+      "organizer": "イマリ・キャンドル・クリスマス実行委員会",
+      "url": "https://candle-christmas.com"
     },
     {
       "id": "dento-kogeiten-73-matsue",
@@ -662,6 +783,67 @@
       "stops": []
     },
     {
+      "date_status": "tentative",
+      "stops": [],
+      "sources": [],
+      "craftkai_note": "Takefu Knife Village bietet ganzjährig Messerkurse an: Kandidat für Werkstattbesuche.",
+      "last_checked": "2026-12-15",
+      "english": "no",
+      "hidden_gem": true,
+      "hands_on": false,
+      "id": "takefu-hatsuuchi-2027",
+      "title": {
+        "ja": "初打(タケフナイフビレッジ)",
+        "de": "Hatsu-uchi: erstes Schmieden um Mitternacht in Takefu"
+      },
+      "summary": {
+        "ja": "越前打刃物の共同工房タケフナイフビレッジで、設立当初から毎年元旦0時に行われる神事。白装束に烏帽子の職人3人が古式鍛錬を披露する。",
+        "de": "Im Gemeinschaftsatelier der Echizen-Messerschmiede schmieden jedes Jahr um Mitternacht zum Neujahr drei Meister in weißen Gewändern und Hofhüten nach alter Methode."
+      },
+      "why": {
+        "ja": "年が明けた瞬間、刃物産地の火花を間近で見られる。",
+        "de": "Der Jahreswechsel mit Funken aus der Esse, mitten in einer der ältesten Messerregionen Japans."
+      },
+      "practical": {
+        "ja": "越前市のタケフナイフビレッジ。毎年元旦0時の恒例行事。2027年の告知は公式情報で確認。",
+        "de": "Takefu Knife Village in Echizen. Findet jedes Jahr um 0 Uhr am Neujahrstag statt, die Ankündigung für 2027 bitte prüfen."
+      },
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": {
+        "ja": "0:00",
+        "de": "0 Uhr"
+      },
+      "prefecture": {
+        "ja": "福井県",
+        "de": "Fukui"
+      },
+      "city": {
+        "ja": "越前市",
+        "de": "Echizen"
+      },
+      "venue": {
+        "ja": "タケフナイフビレッジ",
+        "de": "Takefu Knife Village"
+      },
+      "address_ja": "福井県越前市余川町",
+      "lat": 35.903,
+      "lng": 136.197,
+      "geo_precision": "city",
+      "type": "ritual",
+      "crafts": [
+        "klingen"
+      ],
+      "kogei": 3,
+      "scale": "small",
+      "admission": {
+        "ja": "公式情報で確認",
+        "de": "siehe offizielle Seite"
+      },
+      "organizer": "タケフナイフビレッジ",
+      "url": "https://fuku-iro.jp/event/detail_13186.html"
+    },
+    {
       "id": "ibaraki-touki-kasama-daigakko-10",
       "title": {
         "ja": "笠間陶芸大学校の10年と現代陶芸",
@@ -856,6 +1038,67 @@
       },
       "english": "partly",
       "scale": "small"
+    },
+    {
+      "date_status": "confirmed",
+      "stops": [],
+      "sources": [],
+      "craftkai_note": "",
+      "last_checked": "2026-12-15",
+      "english": "partly",
+      "hidden_gem": false,
+      "hands_on": false,
+      "id": "mingeikan-yanagi-shushu-2027",
+      "title": {
+        "ja": "創設90年記念 柳宗悦・蒐集物語(日本民藝館)",
+        "de": "Soetsu Yanagi und seine Sammlung: 90 Jahre Mingeikan"
+      },
+      "summary": {
+        "ja": "柳宗悦の著書『蒐集物語』に登場する品々と、柳が愛した工芸品を中心に紹介する創設90年記念の特別展。",
+        "de": "Sonderausstellung zum 90. Jubiläum des Volkskunstmuseums: die Stücke, über die Yanagi in seinem Buch zur Sammlung schrieb, und weitere Lieblingsstücke des Gründers der Mingei-Bewegung."
+      },
+      "why": {
+        "ja": "民藝運動の原点を、創設者の目線で見られる。",
+        "de": "Die Mingei-Bewegung durch die Augen ihres Gründers sehen, am Ort, den er selbst aufgebaut hat."
+      },
+      "practical": {
+        "ja": "京王井の頭線駒場東大前駅近く。月曜休館(祝日は開館)。一般1,500円。",
+        "de": "Nahe Bahnhof Komaba-Todaimae. Montags geschlossen, außer an Feiertagen. 1.500 Yen."
+      },
+      "start": "2027-01-06",
+      "end": "2027-03-10",
+      "time": {
+        "ja": "10:00〜17:00",
+        "de": "10 bis 17 Uhr"
+      },
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都目黒区",
+        "de": "Tokyo, Meguro"
+      },
+      "venue": {
+        "ja": "日本民藝館",
+        "de": "Japan Folk Crafts Museum"
+      },
+      "address_ja": "東京都目黒区駒場4-3-33",
+      "lat": 35.6627,
+      "lng": 139.6807,
+      "geo_precision": "venue",
+      "type": "exhibition",
+      "crafts": [
+        "mingei"
+      ],
+      "kogei": 3,
+      "scale": "medium",
+      "admission": {
+        "ja": "一般1,500円",
+        "de": "1.500 Yen"
+      },
+      "organizer": "日本民藝館",
+      "url": "https://mingeikan.or.jp/special/?lang=en"
     },
     {
       "id": "tokyo-dento-kogeihin-ten-70",
@@ -3925,6 +4168,611 @@
       ],
       "url": "https://kogei-artfair.jp/",
       "last_checked": "2026-12-15"
+    },
+    {
+      "id": "ishikawa-craft-pride-2027",
+      "title": {
+        "ja": "石川の伝統工芸展 ISHIKAWA CRAFT PRIDE",
+        "de": "Ishikawa Craft Pride im Tokyo International Forum"
+      },
+      "typical": {
+        "ja": "2026年は2月6日〜8日",
+        "de": "2026: 6. bis 8. Februar"
+      },
+      "expected_month": "2027-02",
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都千代田区",
+        "de": "Tokyo, Chiyoda"
+      },
+      "lat": 35.6767,
+      "lng": 139.7637,
+      "geo_precision": "city",
+      "type": "department_store",
+      "crafts": [
+        "lack",
+        "porzellan",
+        "metall",
+        "kogei_kunst"
+      ],
+      "url": "https://matcha-jp.com/en/26711",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "kokuten-2027",
+      "title": {
+        "ja": "国展(工芸部を含む)",
+        "de": "Kokuten mit Kunsthandwerk-Abteilung"
+      },
+      "typical": {
+        "ja": "国立新美術館の使用予定は4月27日〜5月10日(実際の会期とは異なる)",
+        "de": "Saal im National Art Center gebucht 27.4. bis 10.5., Ausstellung etwas kürzer"
+      },
+      "expected_month": "2027-04",
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都港区",
+        "de": "Tokyo, Minato"
+      },
+      "lat": 35.6653,
+      "lng": 139.7263,
+      "geo_precision": "city",
+      "type": "exhibition",
+      "crafts": [
+        "kogei_kunst",
+        "keramik",
+        "textil",
+        "holz"
+      ],
+      "url": "https://www.nact.jp/news/media/fc168e43170c4d732e45a24180de578a.pdf",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "echizen-kami-matsuri-2027",
+      "title": {
+        "ja": "岡太神社・大瀧神社 春の例大祭(紙の神様)",
+        "de": "Frühlingsfest der Papiergöttin, Echizen"
+      },
+      "typical": {
+        "ja": "毎年5月3日〜5日",
+        "de": "jedes Jahr 3. bis 5. Mai"
+      },
+      "expected_month": "2027-05",
+      "prefecture": {
+        "ja": "福井県",
+        "de": "Fukui"
+      },
+      "city": {
+        "ja": "越前市",
+        "de": "Echizen"
+      },
+      "lat": 35.927,
+      "lng": 136.234,
+      "geo_precision": "city",
+      "type": "ritual",
+      "crafts": [
+        "papier"
+      ],
+      "url": "https://fuku-e.com/lsc/upfile/spot/0000/1048/1048_1_file.pdf",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "echizen-shikki-matsuri-2027",
+      "title": {
+        "ja": "河和田塗 越前漆器まつり(越前箪笥まつり・えちぜん和紙の市同時開催)",
+        "de": "Lackfest Kawada mit Kommoden- und Papiermarkt"
+      },
+      "typical": {
+        "ja": "例年5月3日〜4日",
+        "de": "üblich 3. und 4. Mai"
+      },
+      "expected_month": "2027-05",
+      "prefecture": {
+        "ja": "福井県",
+        "de": "Fukui"
+      },
+      "city": {
+        "ja": "鯖江市",
+        "de": "Sabae"
+      },
+      "lat": 35.926,
+      "lng": 136.256,
+      "geo_precision": "city",
+      "type": "festival",
+      "crafts": [
+        "lack",
+        "holz",
+        "papier"
+      ],
+      "url": "https://fuku-iro.jp/event/detail_11707.html",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "kinkoten-2027",
+      "title": {
+        "ja": "伝統工芸日本金工展",
+        "de": "Japanische Metallkunst-Ausstellung"
+      },
+      "typical": {
+        "ja": "2026年は東京5月23日〜6月19日、熊本7月8日〜9月13日",
+        "de": "2026: Tokyo 23.5. bis 19.6., Kumamoto 8.7. bis 13.9."
+      },
+      "expected_month": "2027-05",
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都足立区",
+        "de": "Tokyo, Adachi"
+      },
+      "lat": 35.748,
+      "lng": 139.801,
+      "geo_precision": "city",
+      "type": "exhibition",
+      "crafts": [
+        "metall"
+      ],
+      "url": "https://www.nact.jp/artcommons/user/detail/81786",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "niwanowa-2027",
+      "title": {
+        "ja": "にわのわ アート&クラフトフェア・チバ",
+        "de": "Niwanowa Art and Craft Fair, Sakura"
+      },
+      "typical": {
+        "ja": "例年6月第1週末",
+        "de": "üblich erstes Juniwochenende"
+      },
+      "expected_month": "2027-06",
+      "prefecture": {
+        "ja": "千葉県",
+        "de": "Chiba"
+      },
+      "city": {
+        "ja": "佐倉市",
+        "de": "Sakura"
+      },
+      "lat": 35.7222,
+      "lng": 140.2195,
+      "geo_precision": "city",
+      "type": "craft_fair",
+      "crafts": [
+        "keramik",
+        "holz",
+        "kogei_kunst"
+      ],
+      "url": "https://maruchiba.jp/event/detail_12757.html",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "okawachiyama-furin-2027",
+      "title": {
+        "ja": "鍋島藩窯 風鈴市(大川内山)",
+        "de": "Windspiel-Markt im Porzellandorf Okawachiyama"
+      },
+      "typical": {
+        "ja": "2026年は6月20日〜8月31日",
+        "de": "2026: 20. Juni bis 31. August"
+      },
+      "expected_month": "2027-06",
+      "prefecture": {
+        "ja": "佐賀県",
+        "de": "Saga"
+      },
+      "city": {
+        "ja": "伊万里市",
+        "de": "Imari"
+      },
+      "lat": 33.2367,
+      "lng": 129.8556,
+      "geo_precision": "city",
+      "type": "market",
+      "crafts": [
+        "porzellan"
+      ],
+      "url": "https://www.iwafu.com/jp/events/1025309",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "hmj-fes-sommer-2027",
+      "title": {
+        "ja": "HandMade In Japan Fes'(夏)",
+        "de": "HandMade In Japan Fes Sommer"
+      },
+      "typical": {
+        "ja": "2026年は7月11日〜12日",
+        "de": "2026: 11. und 12. Juli"
+      },
+      "expected_month": "2027-07",
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都江東区",
+        "de": "Tokyo, Koto"
+      },
+      "lat": 35.6298,
+      "lng": 139.7942,
+      "geo_precision": "city",
+      "type": "craft_fair",
+      "crafts": [
+        "kogei_kunst",
+        "keramik",
+        "holz",
+        "leder"
+      ],
+      "url": "https://prtimes.jp/main/html/rd/p/000000279.000018086.html",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "hirosaki-neputa-2027",
+      "title": {
+        "ja": "弘前ねぷたまつり",
+        "de": "Neputa Hirosaki"
+      },
+      "typical": {
+        "ja": "毎年8月1日〜7日",
+        "de": "jedes Jahr 1. bis 7. August"
+      },
+      "expected_month": "2027-08",
+      "prefecture": {
+        "ja": "青森県",
+        "de": "Aomori"
+      },
+      "city": {
+        "ja": "弘前市",
+        "de": "Hirosaki"
+      },
+      "lat": 40.6031,
+      "lng": 140.4641,
+      "geo_precision": "city",
+      "type": "festival",
+      "crafts": [
+        "papier"
+      ],
+      "url": "https://prtimes.jp/main/html/rd/p/000000002.000183298.html",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "takaoka-craft-ten-2027",
+      "title": {
+        "ja": "工芸都市高岡2027クラフトコンペティション 展示",
+        "de": "Takaoka Craft Competition: Ausstellung"
+      },
+      "typical": {
+        "ja": "高岡で2027年9月下旬、東京で11月中旬(予定)",
+        "de": "geplant: Ende September Takaoka, Mitte November Tokyo"
+      },
+      "expected_month": "2027-09",
+      "prefecture": {
+        "ja": "富山県",
+        "de": "Toyama"
+      },
+      "city": {
+        "ja": "高岡市",
+        "de": "Takaoka"
+      },
+      "lat": 36.755,
+      "lng": 137.012,
+      "geo_precision": "city",
+      "type": "exhibition",
+      "crafts": [
+        "metall",
+        "lack",
+        "kogei_kunst"
+      ],
+      "url": "https://kyodonewsprwire.jp/release/202610208316",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "shizuoka-tezukuriichi-2027",
+      "title": {
+        "ja": "ARTS&CRAFT静岡手創り市",
+        "de": "Arts and Craft Shizuoka"
+      },
+      "typical": {
+        "ja": "年2回、2026年秋は10月10日〜11日",
+        "de": "zweimal im Jahr, Herbst 2026 am 10. und 11. Oktober"
+      },
+      "expected_month": "2027-05",
+      "prefecture": {
+        "ja": "静岡県",
+        "de": "Shizuoka"
+      },
+      "city": {
+        "ja": "静岡市",
+        "de": "Shizuoka"
+      },
+      "lat": 34.994,
+      "lng": 138.408,
+      "geo_precision": "city",
+      "type": "craft_fair",
+      "crafts": [
+        "keramik",
+        "holz",
+        "textil"
+      ],
+      "url": "https://www.at-s.com/event/article/117892",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "ota-open-factory-2027",
+      "title": {
+        "ja": "おおたオープンファクトリー",
+        "de": "Offene Fabriken Ota"
+      },
+      "typical": {
+        "ja": "2025年は10月25日(土)",
+        "de": "2025: Samstag, 25. Oktober"
+      },
+      "expected_month": "2027-10",
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都大田区",
+        "de": "Tokyo, Ota"
+      },
+      "lat": 35.5613,
+      "lng": 139.716,
+      "geo_precision": "city",
+      "type": "open_factory",
+      "crafts": [
+        "metall"
+      ],
+      "url": "https://www.city.ota.tokyo.jp/kuseijoho/press/releaseR07/2025101001.html",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "factorism-2027",
+      "title": {
+        "ja": "FactorISM〜アトツギたちの文化祭〜(堺ほか)",
+        "de": "FactorISM: offene Fabriken in Osaka (u. a. Sakai)"
+      },
+      "typical": {
+        "ja": "2026年は10月22日〜25日",
+        "de": "2026: 22. bis 25. Oktober"
+      },
+      "expected_month": "2027-10",
+      "prefecture": {
+        "ja": "大阪府",
+        "de": "Osaka"
+      },
+      "city": {
+        "ja": "門真市ほか",
+        "de": "Kadoma und andere"
+      },
+      "lat": 34.7375,
+      "lng": 135.5872,
+      "geo_precision": "city",
+      "type": "open_factory",
+      "crafts": [
+        "metall",
+        "klingen",
+        "sonstiges"
+      ],
+      "url": "https://www.pref.osaka.lg.jp/mono/openfactory/index.html",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "koba-e-iko-2027",
+      "title": {
+        "ja": "こーばへ行こう!(東大阪)",
+        "de": "Koba e iko: Werkstätten in Higashiosaka"
+      },
+      "typical": {
+        "ja": "2026年は10月30日〜11月14日の金土",
+        "de": "2026: freitags und samstags vom 30.10. bis 14.11."
+      },
+      "expected_month": "2027-10",
+      "prefecture": {
+        "ja": "大阪府",
+        "de": "Osaka"
+      },
+      "city": {
+        "ja": "東大阪市",
+        "de": "Higashiosaka"
+      },
+      "lat": 34.6795,
+      "lng": 135.6008,
+      "geo_precision": "city",
+      "type": "open_factory",
+      "crafts": [
+        "metall",
+        "sonstiges"
+      ],
+      "url": "https://www.pref.osaka.lg.jp/mono/openfactory/index.html",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "mino-intl-ceramics-2027",
+      "title": {
+        "ja": "第14回 国際陶磁器展 美濃",
+        "de": "14. Internationale Keramikausstellung Mino"
+      },
+      "typical": {
+        "ja": "2027年10月〜11月の1か月間",
+        "de": "einen Monat zwischen Oktober und November 2027"
+      },
+      "expected_month": "2027-10",
+      "prefecture": {
+        "ja": "岐阜県",
+        "de": "Gifu"
+      },
+      "city": {
+        "ja": "多治見市",
+        "de": "Tajimi"
+      },
+      "lat": 35.353,
+      "lng": 137.149,
+      "geo_precision": "city",
+      "type": "exhibition",
+      "crafts": [
+        "keramik",
+        "porzellan"
+      ],
+      "url": "https://compe.japandesign.ne.jp/international-ceramic-mino-2026/",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "hokyoji-ningyo-kuyo-2027",
+      "title": {
+        "ja": "人形供養祭(宝鏡寺・人形寺)",
+        "de": "Puppengedenken im Puppentempel Hokyoji"
+      },
+      "typical": {
+        "ja": "毎年10月14日",
+        "de": "jedes Jahr 14. Oktober"
+      },
+      "expected_month": "2027-10",
+      "prefecture": {
+        "ja": "京都府",
+        "de": "Kyoto"
+      },
+      "city": {
+        "ja": "京都市上京区",
+        "de": "Kyoto, Kamigyo"
+      },
+      "lat": 35.0328,
+      "lng": 135.7505,
+      "geo_precision": "city",
+      "type": "ritual",
+      "crafts": [
+        "puppen"
+      ],
+      "url": "https://ja.kyoto.travel/event/single.php?event_id=5057",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "iwatsuki-ningyo-kuyo-2027",
+      "title": {
+        "ja": "人形のまち岩槻 人形供養祭",
+        "de": "Puppengedenken in der Puppenstadt Iwatsuki"
+      },
+      "typical": {
+        "ja": "例年11月3日",
+        "de": "üblich 3. November"
+      },
+      "expected_month": "2027-11",
+      "prefecture": {
+        "ja": "埼玉県",
+        "de": "Saitama"
+      },
+      "city": {
+        "ja": "さいたま市岩槻区",
+        "de": "Saitama, Iwatsuki"
+      },
+      "lat": 35.9497,
+      "lng": 139.6936,
+      "geo_precision": "city",
+      "type": "ritual",
+      "crafts": [
+        "puppen"
+      ],
+      "url": "https://www.iwafu.com/th/events/1162527",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "seki-kojo-sankanbi-2027",
+      "title": {
+        "ja": "関の工場参観日",
+        "de": "Seki Factory Open Day"
+      },
+      "typical": {
+        "ja": "2026年は11月12日〜14日",
+        "de": "2026: 12. bis 14. November"
+      },
+      "expected_month": "2027-11",
+      "prefecture": {
+        "ja": "岐阜県",
+        "de": "Gifu"
+      },
+      "city": {
+        "ja": "関市",
+        "de": "Seki"
+      },
+      "lat": 35.4955,
+      "lng": 136.9178,
+      "geo_precision": "city",
+      "type": "open_factory",
+      "crafts": [
+        "klingen",
+        "metall"
+      ],
+      "url": "https://www.kankou-gifu.jp/event/detail_9719.html",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "sumifa-2027",
+      "title": {
+        "ja": "スミファ(すみだファクトリーめぐり)",
+        "de": "Sumifa: Werkstätten in Sumida"
+      },
+      "typical": {
+        "ja": "11月の2日間(2024年は22日〜23日)",
+        "de": "zwei Tage im November (2024: 22. und 23.)"
+      },
+      "expected_month": "2027-11",
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都墨田区",
+        "de": "Tokyo, Sumida"
+      },
+      "lat": 35.7106,
+      "lng": 139.8015,
+      "geo_precision": "city",
+      "type": "open_factory",
+      "crafts": [
+        "glas",
+        "metall",
+        "leder",
+        "textil"
+      ],
+      "url": "https://www.city.sumida.lg.jp/wadai/r6/061119.files/061119.pdf",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "osafune-token-matsuri-2027",
+      "title": {
+        "ja": "備前長船刀剣まつり",
+        "de": "Schwertfest Bizen Osafune"
+      },
+      "typical": {
+        "ja": "2026年は11月23日",
+        "de": "2026: 23. November"
+      },
+      "expected_month": "2027-11",
+      "prefecture": {
+        "ja": "岡山県",
+        "de": "Okayama"
+      },
+      "city": {
+        "ja": "瀬戸内市",
+        "de": "Setouchi"
+      },
+      "lat": 34.6744,
+      "lng": 134.1414,
+      "geo_precision": "city",
+      "type": "festival",
+      "crafts": [
+        "klingen"
+      ],
+      "url": "https://www.iwafu.com/en/events/1165765",
+      "last_checked": "2026-12-15"
     }
   ],
   "recurring": [
@@ -4096,6 +4944,32 @@
         "textil"
       ],
       "url": "https://www.antique-market.jp/",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "zoshigaya-tezukuriichi",
+      "title": {
+        "ja": "雑司ヶ谷 手創り市(鬼子母神・大鳥神社)",
+        "de": "Handwerksmarkt Zoshigaya"
+      },
+      "rule": {
+        "ja": "おもに月1回、第3日曜日",
+        "de": "meist einmal im Monat am dritten Sonntag"
+      },
+      "city": {
+        "ja": "東京都豊島区",
+        "de": "Tokyo, Toshima"
+      },
+      "lat": 35.7197,
+      "lng": 139.7146,
+      "geo_precision": "venue",
+      "crafts": [
+        "keramik",
+        "holz",
+        "textil",
+        "kogei_kunst"
+      ],
+      "url": "https://livejapan.com/ja/in-tokyo/in-pref-tokyo/in-ikebukuro/article-a0000090/",
       "last_checked": "2026-12-15"
     }
   ]
