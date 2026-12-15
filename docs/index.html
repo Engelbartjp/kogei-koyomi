@@ -110,6 +110,7 @@ var REG={hokkaido:["Hokkaidō","北海道"],tohoku:["Tōhoku","東北"],kanto:["
 var PREF={hokkaido:["北海道"],tohoku:["青森県","岩手県","宮城県","秋田県","山形県","福島県"],kanto:["茨城県","栃木県","群馬県","埼玉県","千葉県","東京都","神奈川県"],chubu:["新潟県","富山県","石川県","福井県","山梨県","長野県","岐阜県","静岡県","愛知県"],kansai:["三重県","滋賀県","京都府","大阪府","兵庫県","奈良県","和歌山県"],chugoku:["鳥取県","島根県","岡山県","広島県","山口県"],shikoku:["徳島県","香川県","愛媛県","高知県"],kyushu:["福岡県","佐賀県","長崎県","熊本県","大分県","宮崎県","鹿児島県"],okinawa:["沖縄県"]};
 var MON_DE=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
 var WD_DE=["So","Mo","Di","Mi","Do","Fr","Sa"],WD_JA=["日","月","火","水","木","金","土"];
+var JP=[[31.0,129.5],[41.6,142.0]];
 var D,F={t:"all",craft:"",region:"",type:"",hands:false,gem:false},map,cluster,markers={};
 function t(o){return o?(o[L_]||o.de||""):""}
 function tx(k){return t(I[k])}
@@ -160,7 +161,7 @@ function drawMap(list,fit){
  list.forEach(function(e){var m=L.marker([e.lat,e.lng],{icon:pin((TYPES[e.type]||{}).c||"#c8402f",star.indexOf(e.id)>=0?"star":"")}).bindPopup(popup(e,"ev"));cluster.addLayer(m);markers[e.id]=m;pts.push([e.lat,e.lng])});
  if(!F.hands&&!F.gem){(D.radar||[]).forEach(function(r){if((F.craft&&(r.crafts||[]).indexOf(F.craft)<0)||(F.region&&regionOf(r)!==F.region)||(F.type&&r.type!==F.type))return;cluster.addLayer(L.marker([r.lat,r.lng],{icon:pin("#fff","radar")}).bindPopup(popup(r,"r")))});
  (D.recurring||[]).forEach(function(r){if(F.craft&&(r.crafts||[]).indexOf(F.craft)<0)return;cluster.addLayer(L.marker([r.lat,r.lng],{icon:pin("#fff","rec")}).bindPopup(popup(r,"c")))})}
- if(fit&&pts.length>1&&(F.region||F.t!=="all"))map.fitBounds(pts,{padding:[30,30],maxZoom:9});else if(fit&&!F.region&&F.t==="all")map.setView([36.2,137.0],5)}
+ if(fit){if(pts.length>1)map.fitBounds(pts,{padding:[28,28],maxZoom:F.region?9:7});else if(pts.length===1)map.setView(pts[0],8);else map.fitBounds(JP,{padding:[10,10]})}}
 function render(fitAll){
  document.documentElement.lang=L_;
  document.querySelectorAll("[data-i18n]").forEach(function(n){n.textContent=tx(n.dataset.i18n)});
@@ -180,7 +181,7 @@ function render(fitAll){
 }
 document.addEventListener("click",function(ev){var a=ev.target.closest("[data-open]");if(a){var d=document.getElementById("e-"+a.dataset.open);if(d){d.open=true}}var f=ev.target.closest("[data-fly]");if(f){var m=markers[f.dataset.fly];if(m){ev.preventDefault();window.scrollTo({top:0,behavior:"smooth"});cluster.zoomToShowLayer(m,function(){m.openPopup()})}}});
 document.querySelectorAll(".lang button").forEach(function(b){b.onclick=function(){L_=b.dataset.l;try{localStorage.setItem("kk-lang",L_)}catch(e){}filters();render(false)}});
-function start(data){D=data;map=L.map("map",{scrollWheelZoom:false,minZoom:4}).setView([36.2,137.0],5);L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"© OpenStreetMap"}).addTo(map);cluster=L.markerClusterGroup({showCoverageOnHover:false,maxClusterRadius:40});map.addLayer(cluster);filters();render(true)}
+function start(data){D=data;map=L.map("map",{scrollWheelZoom:false,minZoom:4,zoomSnap:0.25,zoomDelta:0.5}).fitBounds(JP);L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"© OpenStreetMap"}).addTo(map);cluster=L.markerClusterGroup({showCoverageOnHover:false,maxClusterRadius:40});map.addLayer(cluster);filters();render(true)}
 fetch(LIVE,{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(start).catch(function(){start(FALLBACK)});
 </script>
 </body>
