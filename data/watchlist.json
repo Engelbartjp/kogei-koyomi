@@ -52,8 +52,8 @@
       "kind": "pottery_fair",
       "region": "Nagasaki",
       "typical": "GW",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:hasami-toukimatsuri-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -63,8 +63,8 @@
       "kind": "pottery_fair",
       "region": "Ishikawa",
       "typical": "3. bis 5.5.",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:kutani-chawan-matsuri-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -74,8 +74,8 @@
       "kind": "pottery_fair",
       "region": "Gifu",
       "typical": "April und Herbst",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:tajimi-toukimatsuri-haru-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -107,8 +107,8 @@
       "kind": "pottery_fair",
       "region": "Shiga",
       "typical": "Oktober",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:shigaraki-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -118,8 +118,8 @@
       "kind": "pottery_fair",
       "region": "Okayama",
       "typical": "Oktober",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:bizen-yaki-matsuri-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -129,8 +129,8 @@
       "kind": "pottery_fair",
       "region": "Hyogo",
       "typical": "Oktober",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:tamba-sato-meguri-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -140,8 +140,8 @@
       "kind": "pottery_fair",
       "region": "Aichi",
       "typical": "August",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:tokoname-yaki-matsuri-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -151,8 +151,8 @@
       "kind": "pottery_fair",
       "region": "Kyoto",
       "typical": "August",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:gojo-wakamiya-toukisai-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -162,8 +162,8 @@
       "kind": "pottery_fair",
       "region": "Kyoto",
       "typical": "Juli",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:kyopo-aki-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -173,8 +173,8 @@
       "kind": "pottery_fair",
       "region": "Yamaguchi",
       "typical": "Mai",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:hagi-yaki-matsuri-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -184,8 +184,8 @@
       "kind": "pottery_fair",
       "region": "Oita",
       "typical": "Oktober",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:onta-minto-sai-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -195,8 +195,8 @@
       "kind": "pottery_fair",
       "region": "Saga",
       "typical": "GW",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:karatsu-yakimon-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -228,8 +228,8 @@
       "kind": "pottery_fair",
       "region": "Okinawa",
       "typical": "November",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:tsuboya-toukimatsuri-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -239,8 +239,8 @@
       "kind": "pottery_fair",
       "region": "Ehime",
       "typical": "April und November",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:tobe-yaki-matsuri-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -250,8 +250,8 @@
       "kind": "pottery_fair",
       "region": "Fukuoka",
       "typical": "Mai und Oktober",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:koishiwara-minto-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -261,8 +261,8 @@
       "kind": "pottery_fair",
       "region": "Fukushima",
       "typical": "August",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:aizu-hongo-setoichi-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -272,8 +272,8 @@
       "kind": "pottery_fair",
       "region": "Fukui",
       "typical": "Mai",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:echizen-tougei-matsuri-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -294,8 +294,8 @@
       "kind": "open_factory",
       "region": "Fukui",
       "typical": "Oktober",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:renew-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -306,8 +306,8 @@
       "region": "Tokyo",
       "typical": "Mai",
       "status": "open",
-      "last_checked": null,
-      "note": ""
+      "last_checked": "2026-12-15",
+      "note": "Suche ohne Treffer zu 2027, offizielle Seite direkt prüfen"
     },
     {
       "id": "takaoka-craft-ichibamachi",
@@ -316,8 +316,8 @@
       "kind": "open_factory",
       "region": "Toyama",
       "typical": "Herbst",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:takaoka-ichibamachi-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -327,8 +327,8 @@
       "kind": "open_factory",
       "region": "Hokuriku",
       "typical": "Herbst",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:go-for-kogei-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -393,8 +393,8 @@
       "kind": "open_factory",
       "region": "Nagasaki",
       "typical": "unregelmäßig",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:open-hasami-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -427,8 +427,8 @@
       "region": "Toyama",
       "typical": "Juni",
       "status": "open",
-      "last_checked": null,
-      "note": ""
+      "last_checked": "2026-12-15",
+      "note": "Suche ohne Treffer, offizielle Seite direkt prüfen"
     },
     {
       "id": "kamigamo",
@@ -503,8 +503,8 @@
       "kind": "craft_fair",
       "region": "Iwate",
       "typical": "ganzjährig",
-      "status": "open",
-      "last_checked": null,
+      "status": "none:ganzjährig geöffnete Einrichtung, kein Event, 2026-12-15",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -547,8 +547,8 @@
       "kind": "market",
       "region": "Tokyo",
       "typical": "mehrmals im Monat",
-      "status": "open",
-      "last_checked": null,
+      "status": "recurring:oedo-kotto-ichi",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -613,8 +613,8 @@
       "kind": "festival",
       "region": "Shiga",
       "typical": "April",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:nagahama-hikiyama-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -624,8 +624,8 @@
       "kind": "festival",
       "region": "Kyoto",
       "typical": "Juli",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:gion-matsuri-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -635,8 +635,8 @@
       "kind": "festival",
       "region": "Osaka",
       "typical": "September",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:kishiwada-danjiri-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -646,8 +646,8 @@
       "kind": "festival",
       "region": "Ishikawa",
       "typical": "August",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:wajima-taisai-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -657,8 +657,8 @@
       "kind": "festival",
       "region": "Ishikawa",
       "typical": "Sommer",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:wajima-taisai-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -668,8 +668,8 @@
       "kind": "festival",
       "region": "Aomori",
       "typical": "2. bis 7.8.",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:aomori-nebuta-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -690,8 +690,8 @@
       "kind": "festival",
       "region": "Fukuoka",
       "typical": "Juli",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:hakata-yamakasa-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -701,8 +701,8 @@
       "kind": "festival",
       "region": "Saitama",
       "typical": "Oktober",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:kawagoe-matsuri-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -712,8 +712,8 @@
       "kind": "festival",
       "region": "Chiba",
       "typical": "Juli und Oktober",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:sawara-taisai-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -723,8 +723,8 @@
       "kind": "festival",
       "region": "Akita",
       "typical": "September",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:kakunodate-matsuri-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -734,8 +734,8 @@
       "kind": "festival",
       "region": "Gifu",
       "typical": "Oktober",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:mino-washi-akari-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -778,8 +778,8 @@
       "kind": "festival",
       "region": "Osaka",
       "typical": "Herbst",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:sakai-hamono-matsuri-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -833,8 +833,8 @@
       "kind": "ritual",
       "region": "landesweit",
       "typical": "8.11.",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:fushimi-inari-hitakisai-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -855,8 +855,8 @@
       "kind": "ritual",
       "region": "Kyoto",
       "typical": "November",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:fude-kuyo-shogakuan-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -965,8 +965,8 @@
       "kind": "trade_fair",
       "region": "Tokyo",
       "typical": "Juni",
-      "status": "open",
-      "last_checked": null,
+      "status": "none:nur Fachbesucher, 23. bis 25.6.2027 im Protokoll für Craftkai, 2026-12-15",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -987,8 +987,8 @@
       "kind": "craft_fair",
       "region": "Tokyo",
       "typical": "Mai und November",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:design-festa-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -998,7 +998,7 @@
       "kind": "craft_fair",
       "region": "Tokyo",
       "typical": "Januar und Juli",
-      "status": "radar:handmade-in-japan-fes-winter-2027",
+      "status": "event:hmj-fes-haru-2027",
       "last_checked": "2026-12-15",
       "note": ""
     },
@@ -1020,8 +1020,8 @@
       "kind": "craft_fair",
       "region": "Ishikawa",
       "typical": "Herbst",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:kogei-art-fair-kanazawa-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -1042,8 +1042,8 @@
       "kind": "design_week",
       "region": "Tokyo",
       "typical": "Oktober",
-      "status": "open",
-      "last_checked": null,
+      "status": "radar:designart-tokyo-2027",
+      "last_checked": "2026-12-15",
       "note": ""
     },
     {
@@ -1087,8 +1087,8 @@
       "region": "wechselnd",
       "typical": "November",
       "status": "open",
-      "last_checked": null,
-      "note": ""
+      "last_checked": "2026-12-15",
+      "note": "2026 als KOUGEI EXPO in Kanagawa (7. bis 9.11.), Ort 2027 noch nicht bekannt"
     },
     {
       "id": "kyoto-taikenkai",
@@ -1098,6 +1098,94 @@
       "region": "Kyoto",
       "typical": "monatlich",
       "status": "event:kyoto-dento-kogei-taikenkai-34",
+      "last_checked": "2026-12-15",
+      "note": ""
+    },
+    {
+      "id": "takumi-gallery-fukuoka",
+      "name_ja": "匠ギャラリー 企画展",
+      "name_de": "Takumi Gallery Fukuoka",
+      "kind": "exhibition",
+      "region": "Fukuoka",
+      "typical": "wechselnd",
+      "status": "event:takumi-gallery-oshogatsu-2026",
+      "last_checked": "2026-12-15",
+      "note": ""
+    },
+    {
+      "id": "shiga-tabisuru-kogei",
+      "name_ja": "しがのいいもの、旅する工芸",
+      "name_de": "Wanderndes Handwerk aus Shiga",
+      "kind": "department_store",
+      "region": "landesweit",
+      "typical": "Tournee",
+      "status": "event:shiga-tabisuru-kogei-fukuoka-2027",
+      "last_checked": "2026-12-15",
+      "note": ""
+    },
+    {
+      "id": "kurashi-no-utsuwa-ehime",
+      "name_ja": "全国くらしの器フェアin愛媛",
+      "name_de": "Geschirrmesse Matsuyama",
+      "kind": "craft_fair",
+      "region": "Ehime",
+      "typical": "Februar",
+      "status": "event:ehime-kurashi-no-utsuwa-2027",
+      "last_checked": "2026-12-15",
+      "note": ""
+    },
+    {
+      "id": "haru-kyopo",
+      "name_ja": "春KYOPO",
+      "name_de": "Frühlings-KYOPO",
+      "kind": "pottery_fair",
+      "region": "Kyoto",
+      "typical": "März",
+      "status": "event:haru-kyopo-2027",
+      "last_checked": "2026-12-15",
+      "note": ""
+    },
+    {
+      "id": "nagano-dento-kogeihinten",
+      "name_ja": "長野県伝統工芸品展",
+      "name_de": "Handwerksausstellung Nagano",
+      "kind": "department_store",
+      "region": "Nagano",
+      "typical": "Januar",
+      "status": "radar:nagano-dento-kogeihin-ten-2027",
+      "last_checked": "2026-12-15",
+      "note": ""
+    },
+    {
+      "id": "tajimi-aki",
+      "name_ja": "たじみ陶器まつり(秋)",
+      "name_de": "Tajimi Herbst",
+      "kind": "pottery_fair",
+      "region": "Gifu",
+      "typical": "Oktober",
+      "status": "radar:tajimi-toukimatsuri-aki-2027",
+      "last_checked": "2026-12-15",
+      "note": ""
+    },
+    {
+      "id": "tsuginote",
+      "name_ja": "ツギノテ",
+      "name_de": "Tsuginote Takaoka",
+      "kind": "craft_fair",
+      "region": "Toyama",
+      "typical": "Oktober",
+      "status": "radar:tsuginote-2027",
+      "last_checked": "2026-12-15",
+      "note": ""
+    },
+    {
+      "id": "sennyuji-momiji",
+      "name_ja": "窯元もみじまつり",
+      "name_de": "Ahorn-Fest der Kyotoer Öfen",
+      "kind": "pottery_fair",
+      "region": "Kyoto",
+      "typical": "November",
+      "status": "radar:sennyuji-momiji-2027",
       "last_checked": "2026-12-15",
       "note": ""
     }

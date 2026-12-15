@@ -52,7 +52,7 @@
       "cadence": "quarterly",
       "method": "fetch",
       "url": "https://www.meti.go.jp/policy/mono_info_service/mono/nichiyo-densan/",
-      "last_checked": null,
+      "last_checked": "2026-12-15",
       "last_status": null,
       "last_note": ""
     },
@@ -162,7 +162,7 @@
       "cadence": "biweekly",
       "method": "search",
       "query": "オープンファクトリー <Jahr> | 工場見学 イベント 伝統工芸 | 工房 一斉公開",
-      "last_checked": null,
+      "last_checked": "2026-12-15",
       "last_status": null,
       "last_note": ""
     },
@@ -184,7 +184,7 @@
       "cadence": "monthly",
       "method": "fetch",
       "url": "https://renew-fukui.com/",
-      "last_checked": null,
+      "last_checked": "2026-12-15",
       "last_status": null,
       "last_note": ""
     },
@@ -195,7 +195,7 @@
       "cadence": "monthly",
       "method": "fetch",
       "url": "https://monomachi.com/",
-      "last_checked": null,
+      "last_checked": "2026-12-15",
       "last_status": null,
       "last_note": ""
     },
@@ -294,7 +294,7 @@
       "cadence": "biweekly",
       "method": "fetch",
       "url": "https://www.mistore.jp/",
-      "last_checked": null,
+      "last_checked": "2026-12-15",
       "last_status": null,
       "last_note": ""
     },
@@ -316,7 +316,7 @@
       "cadence": "monthly",
       "method": "search",
       "query": "陶芸美術館 展覧会 <Monat> | 民芸館 企画展 | 工芸館 展覧会",
-      "last_checked": null,
+      "last_checked": "2026-12-15",
       "last_status": null,
       "last_note": ""
     },
@@ -382,7 +382,7 @@
       "cadence": "biweekly",
       "method": "search",
       "query": "site:walkerplus.com 伝統工芸 OR 陶器市 OR 手づくり市",
-      "last_checked": null,
+      "last_checked": "2026-12-15",
       "last_status": null,
       "last_note": ""
     },
@@ -393,7 +393,7 @@
       "cadence": "biweekly",
       "method": "search",
       "query": "site:prtimes.jp 伝統工芸 イベント | 職人 イベント | 陶器市",
-      "last_checked": null,
+      "last_checked": "2026-12-15",
       "last_status": null,
       "last_note": ""
     },
@@ -404,7 +404,7 @@
       "cadence": "biweekly",
       "method": "search",
       "query": "<Präfektur> 伝統工芸 イベント <Monat>",
-      "last_checked": null,
+      "last_checked": "2026-12-15",
       "last_status": null,
       "last_note": ""
     },
