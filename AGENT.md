@@ -38,6 +38,7 @@ Deutsche planen Japanreisen meist 3 bis 9 Monate im Voraus. Deshalb:
 | `data/sources.json` | Quellenregister mit `block`, `cadence` (`biweekly`, `monthly`, `quarterly`), `last_checked`, `last_status`, `last_note` |
 | `data/watchlist.json` | Stammliste: wiederkehrende Feste, Märkte, Messen, Werkstattöffnungen, Social-Konten. Jeder Lauf löst sie vollständig auf |
 | `data/runs/YYYY-MM-DD.md` | Protokoll jedes Laufs |
+| `content/YYYY-MM-DD-artikel.md`, `content/YYYY-MM-DD-instagram.md` | Artikel für craftkai.com und Instagram-Karussell (Schritt 12a) |
 | `data/archive/<Jahr>.json` | Abgelaufene Events |
 | `scripts/validate.py` | Schema, Daten, Koordinaten, Sprachen, Gedankenstriche, Highlight-Regeln. Muss mit `OK` enden |
 | `scripts/coverage.py` | Quellen im Rhythmus geprüft, Stammliste aufgelöst, Protokoll vorhanden. Muss mit `OK` enden |
