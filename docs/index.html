@@ -202,7 +202,7 @@ function baseMap(){
   m.on("error",function(){});
  }catch(e){GL=null;L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"© OpenStreetMap"}).addTo(map)}
 }
-function start(data){D=data;map=L.map("map",{scrollWheelZoom:false,minZoom:4,zoomSnap:0.25,zoomDelta:0.5}).fitBounds(JP);baseMap();cluster=L.markerClusterGroup({showCoverageOnHover:false,maxClusterRadius:40});map.addLayer(cluster);filters();render(true)}
+function start(data){D=data;map=L.map("map",{scrollWheelZoom:false,minZoom:4,maxZoom:18,zoomSnap:0.25,zoomDelta:0.5}).fitBounds(JP);baseMap();cluster=L.markerClusterGroup({showCoverageOnHover:false,maxClusterRadius:40});map.addLayer(cluster);filters();render(true)}
 fetch(LIVE,{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(start).catch(function(){start(FALLBACK)});
 </script>
 </body>
