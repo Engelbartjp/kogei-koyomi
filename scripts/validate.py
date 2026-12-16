@@ -52,8 +52,8 @@ def bi(ev, key, errors, required=True):
         if required:
             errors.append(f"{ev.get('id')}.{key}: missing")
         return
-    if not isinstance(v, dict) or not v.get("ja") or not v.get("de"):
-        errors.append(f"{ev.get('id')}.{key}: needs ja and de")
+    if not isinstance(v, dict) or not v.get("ja") or not v.get("de") or not v.get("en"):
+        errors.append(f"{ev.get('id')}.{key}: needs ja, de and en")
 
 
 def geo(ev, errors):

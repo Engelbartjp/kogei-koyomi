@@ -266,37 +266,38 @@ Kurz, Deutsch, Du-Anrede (Du, Dir, Dein großgeschrieben), keine Gedankenstriche
     "next_update": "2027-01-01",
     "note": {
       "ja": "掲載情報は主催者の公式発表に基づきます。お出かけ前に公式サイトをご確認ください。",
-      "de": "Angaben nach Veröffentlichungen der Veranstalter, ohne Gewähr. Bitte vor der Reise auf der offiziellen Seite prüfen."
+      "de": "Angaben nach Veröffentlichungen der Veranstalter, ohne Gewähr. Bitte vor der Reise auf der offiziellen Seite prüfen.",
+      "en": "Based on the organisers' announcements, without guarantee. Please check the official website before you travel."
     }
   },
   "highlights": {
-    "2026-12-15": { "soon": "<id>", "plan": ["<id>", "<id>"], "note": { "ja": "...", "de": "..." } }
+    "2026-12-15": { "soon": "<id>", "plan": ["<id>", "<id>"], "note": { "ja": "...", "de": "...", "en": "..." } }
   },
   "events": [ {
     "id": "mashiko-toukiichi-fruehjahr-2027",
-    "title": { "ja": "...", "de": "..." },
-    "summary": { "ja": "...", "de": "..." },
-    "why": { "ja": "...", "de": "..." },
-    "practical": { "ja": "...", "de": "..." },
-    "combine": { "ja": "...", "de": "..." },
+    "title": { "ja": "...", "de": "...", "en": "..." },
+    "summary": { "ja": "...", "de": "...", "en": "..." },
+    "why": { "ja": "...", "de": "...", "en": "..." },
+    "practical": { "ja": "...", "de": "...", "en": "..." },
+    "combine": { "ja": "...", "de": "...", "en": "..." },
     "start": "2027-04-29", "end": "2027-05-05", "date_status": "confirmed", "season_label": null,
-    "time": { "ja": "9:00〜17:00", "de": "9 bis 17 Uhr" },
-    "prefecture": { "ja": "栃木県", "de": "Tochigi" },
-    "city": { "ja": "益子町", "de": "Mashiko" },
-    "venue": { "ja": "...", "de": "..." },
+    "time": { "ja": "9:00〜17:00", "de": "9 bis 17 Uhr", "en": "9:00 to 17:00" },
+    "prefecture": { "ja": "栃木県", "de": "Tochigi", "en": "Tochigi" },
+    "city": { "ja": "益子町", "de": "Mashiko", "en": "Mashiko" },
+    "venue": { "ja": "...", "de": "...", "en": "..." },
     "address_ja": "...",
     "lat": 36.4673, "lng": 140.0937, "geo_precision": "venue", "stops": [],
     "type": "pottery_fair",
     "crafts": ["keramik"],
     "kogei": 3, "scale": "major",
     "hands_on": false, "english": "partly", "hidden_gem": false,
-    "admission": { "ja": "入場無料", "de": "Eintritt frei" },
+    "admission": { "ja": "入場無料", "de": "Eintritt frei", "en": "Free entry" },
     "organizer": "...", "url": "https://...", "sources": [],
     "craftkai_link": null, "craftkai_note": "...",
     "status": null, "last_checked": "2026-12-15"
   } ],
-  "radar": [ { "id": "...", "title": {"ja":"","de":""}, "typical": {"ja":"例年4月29日〜5月5日","de":"üblich 29. April bis 5. Mai"}, "expected_month": "2027-04", "lat": 0, "lng": 0, "geo_precision": "city", "prefecture": {"ja":"","de":""}, "city": {"ja":"","de":""}, "type": "...", "crafts": [], "url": "...", "last_checked": "..." } ],
-  "recurring": [ { "id": "kamigamo-tezukuriichi", "title": {"ja":"","de":""}, "rule": {"ja":"毎月第4日曜","de":"jeden 4. Sonntag im Monat"}, "lat": 0, "lng": 0, "city": {"ja":"","de":""}, "crafts": [], "url": "...", "last_checked": "..." } ]
+  "radar": [ { "id": "...", "title": {"ja":"","de":"","en":""}, "typical": {"ja":"例年4月29日〜5月5日","de":"üblich 29. April bis 5. Mai","en":"usually 29 April to 5 May"}, "expected_month": "2027-04", "lat": 0, "lng": 0, "geo_precision": "city", "prefecture": {"ja":"","de":"","en":""}, "city": {"ja":"","de":"","en":""}, "type": "...", "crafts": [], "url": "...", "last_checked": "..." } ],
+  "recurring": [ { "id": "kamigamo-tezukuriichi", "title": {"ja":"","de":"","en":""}, "rule": {"ja":"毎月第4日曜","de":"jeden 4. Sonntag im Monat","en":"every fourth Sunday"}, "lat": 0, "lng": 0, "city": {"ja":"","de":"","en":""}, "crafts": [], "url": "...", "last_checked": "..." } ]
 }
 ```
 
@@ -304,13 +305,13 @@ Kurz, Deutsch, Du-Anrede (Du, Dir, Dein großgeschrieben), keine Gedankenstriche
 - `kogei`: 3 = Handwerk ist das Thema, 2 = deutlicher Handwerksanteil, 1 = Handwerk kommt vor.
 - `scale`: `major`, `medium`, `small`.
 - `id`: kebab-case in Romaji, mit Jahr bei wiederkehrenden Events.
-- Alle Textfelder für die Seite immer `{ "ja": ..., "de": ... }`. Japanisch natürlich und knapp wie ein japanisches Reisemagazin, Deutsch lebendig, konkret, ohne Werbesprech. Craftkai immer so geschrieben.
+- Alle Textfelder für die Seite immer `{ "ja": ..., "de": ..., "en": ... }`. Japanisch natürlich und knapp wie ein japanisches Reisemagazin, Deutsch lebendig, konkret, ohne Werbesprech, Englisch klar und natürlich für internationale Reisende (britische Schreibweise, Daten wie „2 to 5 May“, Uhrzeiten wie „9:00 to 17:00“). Die Seite hat drei Reiter: DE, EN und 日本語. Craftkai immer so geschrieben.
 - **Keine Gedankenstriche** (– — ―) in Texten. Zeitspannen im Japanischen mit 〜, im Deutschen mit „bis“.
 - Ortsnamen im Deutschen in Romaji mit Längenzeichen, wo üblich (Tōkyō darf Tokyo bleiben, Kyoto, Osaka ebenso; sonst Hepburn mit Makron: Tsubame-Sanjō, Ōkawachiyama).
 
 ## Seite mit Karte (`scripts/page.template.html`)
 
-- **Zweisprachig** mit Umschalter DE/JA oben rechts, Standard DE (Sprache im localStorage merken, in try/catch).
+- **Dreisprachig** mit Umschalter DE/EN/日本語 oben rechts, Standard DE (Sprache im localStorage merken, in try/catch; Link mit ?lang=en oder ?lang=ja öffnet direkt die Sprache). Die Kartenbeschriftung folgt der Sprache (OpenFreeMap, Rückfall auf OpenStreetMap).
 - **Weißer Hintergrund**, ruhig, viel Weißraum, Akzentfarbe Zinnober. Titel „工芸暦 KŌGEI-KOYOMI“, Unterzeile „Handwerk erleben in Japan. Kuratiert von Craftkai“ bzw. „日本で工芸を体験する。Craftkai が厳選“. Link auf craftkai.com.
 - **Karte oben** mit Leaflet (cdnjs.cloudflare.com, Version 1.9.x) und Leaflet.markercluster, Kacheln von OpenStreetMap mit Pflicht-Attribution. Startansicht ganz Japan inkl. Okinawa und Hokkaidō. Marker je Event, Farbe nach `type`, Stern für Highlights, eigener Marker-Stil für Radar (gestrichelt) und `recurring` (Ring). Popup: Titel, Datum, Ort, Gewerke, „Warum hin“, Link „Details“ (springt zur Karte in der Liste) und offizielle Seite.
 - **Filter** über Karte und Liste zugleich: Zeitraum (nächste 4 Wochen, Monat wählbar, alle 15 Monate), Gewerk, Region (Hokkaidō, Tōhoku, Kantō, Chūbu, Kansai, Chūgoku, Shikoku, Kyūshū, Okinawa), Typ, nur Mitmachen, nur Geheimtipps.
@@ -322,4 +323,4 @@ Kurz, Deutsch, Du-Anrede (Du, Dir, Dein großgeschrieben), keine Gedankenstriche
 - Prüfe die Seite nach dem Bau in einem Headless-Browser bei 1280 und 390 Pixel Breite (Karte lädt, Marker da, Filter wirken, keine Konsolenfehler).
 
 ## Was `validate.py` mindestens prüft
-Pflichtfelder, gültige Daten (`end` nicht vor `start`), zweisprachige Textfelder, `crafts` und `type` aus den festen Listen, Koordinaten in Japan, keine Gedankenstriche in irgendeinem Text, eindeutige IDs, Highlights gültig (1 soon in 4 Wochen, 2 plan in 2 bis 9 Monaten, mindestens ein hidden_gem, alle IDs existieren), `url` beginnt mit https.
+Pflichtfelder, gültige Daten (`end` nicht vor `start`), dreisprachige Textfelder (ja, de, en), `crafts` und `type` aus den festen Listen, Koordinaten in Japan, keine Gedankenstriche in irgendeinem Text, eindeutige IDs, Highlights gültig (1 soon in 4 Wochen, 2 plan in 2 bis 9 Monaten, mindestens ein hidden_gem, alle IDs existieren), `url` beginnt mit https.

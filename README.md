@@ -1,7 +1,7 @@
 # KŌGEI-KOYOMI 工芸暦
 
 Handwerks-Events in Japan für erlebnisorientierte Deutsche, kuratiert von Craftkai.
-Keramikmärkte, offene Werkstätten, Handwerksfeste, Rituale, Ausstellungen und Messen. Zweisprachig (DE/JA), mit Japan-Karte.
+Keramikmärkte, offene Werkstätten, Handwerksfeste, Rituale, Ausstellungen und Messen. Dreisprachig (DE/EN/JA), mit Japan-Karte. Englische Ansicht: https://engelbartjp.github.io/kogei-koyomi/?lang=en
 
 ## Wie es zusammenspielt
 

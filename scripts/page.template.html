@@ -8,6 +8,7 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.min.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.Default.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css">
 <style>
 :root{--ink:#1d1b19;--mute:#6b665f;--line:#e7e2da;--soft:#f7f4ef;--shu:#c8402f;--shu2:#9d2d20;--gold:#a6802d}
 *{box-sizing:border-box}
@@ -73,9 +74,9 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line);margin-
 <body>
 <header><div class="wrap top">
   <div class="brand"><h1><span>工芸暦</span> KŌGEI-KOYOMI</h1><p data-i18n="tagline"></p></div>
-  <div class="lang"><button data-l="de">DE</button><button data-l="ja">日本語</button></div>
+  <div class="lang"><button data-l="de">DE</button><button data-l="en">EN</button><button data-l="ja">日本語</button></div>
 </div></header>
-<div id="map" role="region" aria-label="Karte"></div>
+<div id="map" role="region" aria-label="Map"></div>
 <main class="wrap">
   <div class="chips" id="filters"></div>
   <div class="legend" id="legend"></div>
@@ -88,28 +89,37 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line);margin-
 <footer><div class="wrap" id="foot"></div></footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@maplibre/maplibre-gl-leaflet@0.0.22/leaflet-maplibre-gl.js"></script>
 <script>
 var FALLBACK=/*__FALLBACK__*/;
 var LIVE="https://raw.githubusercontent.com/__GITHUB_USER__/kogei-koyomi/main/data/events.json";
-var L_=(function(){try{return localStorage.getItem("kk-lang")||"de"}catch(e){return "de"}})();
+var LANGS=["de","en","ja"];
+var L_=(function(){var q=new URLSearchParams(location.search).get("lang");if(LANGS.indexOf(q)>=0)return q;try{var v=localStorage.getItem("kk-lang");if(LANGS.indexOf(v)>=0)return v}catch(e){}return "de"})();
 var I={
- tagline:{de:"Handwerk erleben in Japan. Kuratiert von Craftkai",ja:"日本で工芸を体験する。Craftkai が厳選"},
- hl:{de:"Highlights",ja:"今回のおすすめ"},soon:{de:"Bald",ja:"もうすぐ"},plan:{de:"Jetzt planen",ja:"今から計画"},
- all:{de:"Alle Termine",ja:"すべての予定"},radar:{de:"Termine folgen",ja:"日程発表待ち"},radarS:{de:"wiederkehrend, Datum noch nicht veröffentlicht",ja:"例年開催、今年の日程は未発表"},
- rec:{de:"Regelmäßige Märkte",ja:"定期の市"},why:{de:"Warum hin",ja:"ここが見どころ"},pr:{de:"Praktisch",ja:"行き方・注意"},
- comb:{de:"Kombi-Tipp",ja:"あわせて"},src:{de:"Offizielle Seite",ja:"公式サイト"},wk:{de:"Workshop bei Craftkai",ja:"Craftkai のワークショップ"},
- hands:{de:"Mitmachen",ja:"体験あり"},gem:{de:"Geheimtipp",ja:"穴場"},en:{de:"Englisch",ja:"英語"},
- t_all:{de:"15 Monate",ja:"15か月"},t_4w:{de:"Nächste 4 Wochen",ja:"4週間以内"},craft:{de:"Alle Gewerke",ja:"すべての工芸"},region:{de:"Alle Regionen",ja:"すべての地域"},type:{de:"Alle Arten",ja:"すべての種類"},
- n:{de:" Termine",ja:"件"},tent:{de:"Datum unbestätigt",ja:"日程未確定"},map:{de:"Auf der Karte",ja:"地図で見る"},
- upd:{de:"Aktualisiert",ja:"更新"},det:{de:"Details",ja:"詳細"},next:{de:"nächstes Update",ja:"次回更新"},
- lg_ev:{de:"Termin",ja:"予定"},lg_hl:{de:"Highlight",ja:"おすすめ"},lg_r:{de:"Termin folgt",ja:"日程未発表"},lg_c:{de:"regelmäßig",ja:"定期"}
+ tagline:{de:"Handwerk erleben in Japan. Kuratiert von Craftkai",en:"Experience Japanese crafts in Japan. Curated by Craftkai",ja:"日本で工芸を体験する。Craftkai が厳選"},
+ hl:{de:"Highlights",en:"Highlights",ja:"今回のおすすめ"},soon:{de:"Bald",en:"Coming up",ja:"もうすぐ"},plan:{de:"Jetzt planen",en:"Plan ahead",ja:"今から計画"},
+ all:{de:"Alle Termine",en:"All dates",ja:"すべての予定"},radar:{de:"Termine folgen",en:"Dates to be announced",ja:"日程発表待ち"},radarS:{de:"wiederkehrend, Datum noch nicht veröffentlicht",en:"held every year, date not yet published",ja:"例年開催、今年の日程は未発表"},
+ rec:{de:"Regelmäßige Märkte",en:"Regular markets",ja:"定期の市"},why:{de:"Warum hin",en:"Why go",ja:"ここが見どころ"},pr:{de:"Praktisch",en:"Good to know",ja:"行き方・注意"},
+ comb:{de:"Kombi-Tipp",en:"Combine with",ja:"あわせて"},src:{de:"Offizielle Seite",en:"Official website",ja:"公式サイト"},wk:{de:"Workshop bei Craftkai",en:"Workshop on Craftkai",ja:"Craftkai のワークショップ"},
+ hands:{de:"Mitmachen",en:"Hands-on",ja:"体験あり"},gem:{de:"Geheimtipp",en:"Hidden gem",ja:"穴場"},en:{de:"Englisch",en:"English",ja:"英語"},
+ t_all:{de:"15 Monate",en:"15 months",ja:"15か月"},t_4w:{de:"Nächste 4 Wochen",en:"Next 4 weeks",ja:"4週間以内"},craft:{de:"Alle Gewerke",en:"All crafts",ja:"すべての工芸"},region:{de:"Alle Regionen",en:"All regions",ja:"すべての地域"},type:{de:"Alle Arten",en:"All types",ja:"すべての種類"},
+ n:{de:" Termine",en:" dates",ja:"件"},tent:{de:"Datum unbestätigt",en:"Date unconfirmed",ja:"日程未確定"},map:{de:"Auf der Karte",en:"Show on map",ja:"地図で見る"},
+ upd:{de:"Aktualisiert",en:"Updated",ja:"更新"},det:{de:"Details",en:"Details",ja:"詳細"},next:{de:"nächstes Update",en:"next update",ja:"次回更新"},
+ lg_ev:{de:"Termin",en:"Event",ja:"予定"},lg_hl:{de:"Highlight",en:"Highlight",ja:"おすすめ"},lg_r:{de:"Termin folgt",en:"Date to follow",ja:"日程未発表"},lg_c:{de:"regelmäßig",en:"Regular",ja:"定期"},
+ mapc:{de:"Karte",en:"Map",ja:"地図"},until:{de:"bis ",en:"to ",ja:"〜"}
 };
-var TYPES={pottery_fair:{de:"Keramikmarkt",ja:"陶器市",c:"#c8402f"},open_factory:{de:"Offene Werkstätten",ja:"オープンファクトリー",c:"#2b6cb0"},craft_fair:{de:"Craft-Fair",ja:"クラフトフェア",c:"#2f855a"},market:{de:"Markt",ja:"市",c:"#8a6d3b"},festival:{de:"Fest",ja:"祭り",c:"#b7791f"},ritual:{de:"Ritual",ja:"行事",c:"#6b46c1"},exhibition:{de:"Ausstellung",ja:"展覧会",c:"#4a5568"},department_store:{de:"Kaufhaus",ja:"百貨店催事",c:"#c05621"},trade_fair:{de:"Messe",ja:"見本市",c:"#285e61"},design_week:{de:"Design-Woche",ja:"デザインウィーク",c:"#2c7a7b"},workshop_day:{de:"Mitmachtag",ja:"体験会",c:"#d53f8c"}};
-var CRAFTS={keramik:["Keramik","陶芸"],porzellan:["Porzellan","磁器"],lack:["Lack","漆"],holz:["Holz","木工"],zimmerei:["Zimmerei","大工"],bambus:["Bambus","竹"],klingen:["Klingen","刃物"],metall:["Metall","金工"],textil:["Textil","染織"],papier:["Papier","和紙"],glas:["Glas","ガラス"],puppen:["Puppen","人形"],kalligrafie_werkzeug:["Pinsel und Tusche","筆・墨"],stein:["Stein","石"],leder:["Leder","革"],mingei:["Mingei","民藝"],kogei_kunst:["Kunsthandwerk","工芸"],sonstiges:["Sonstiges","その他"]};
-var REG={hokkaido:["Hokkaidō","北海道"],tohoku:["Tōhoku","東北"],kanto:["Kantō","関東"],chubu:["Chūbu","中部"],kansai:["Kansai","関西"],chugoku:["Chūgoku","中国"],shikoku:["Shikoku","四国"],kyushu:["Kyūshū","九州"],okinawa:["Okinawa","沖縄"]};
+var TYPES={pottery_fair:{de:"Keramikmarkt",en:"Pottery fair",ja:"陶器市",c:"#c8402f"},open_factory:{de:"Offene Werkstätten",en:"Open workshops",ja:"オープンファクトリー",c:"#2b6cb0"},craft_fair:{de:"Craft-Fair",en:"Craft fair",ja:"クラフトフェア",c:"#2f855a"},market:{de:"Markt",en:"Market",ja:"市",c:"#8a6d3b"},festival:{de:"Fest",en:"Festival",ja:"祭り",c:"#b7791f"},ritual:{de:"Ritual",en:"Ritual",ja:"行事",c:"#6b46c1"},exhibition:{de:"Ausstellung",en:"Exhibition",ja:"展覧会",c:"#4a5568"},department_store:{de:"Kaufhaus",en:"Department store",ja:"百貨店催事",c:"#c05621"},trade_fair:{de:"Messe",en:"Trade fair",ja:"見本市",c:"#285e61"},design_week:{de:"Design-Woche",en:"Design week",ja:"デザインウィーク",c:"#2c7a7b"},workshop_day:{de:"Mitmachtag",en:"Hands-on day",ja:"体験会",c:"#d53f8c"}};
+var CRAFTS={keramik:["Keramik","陶芸","Ceramics"],porzellan:["Porzellan","磁器","Porcelain"],lack:["Lack","漆","Lacquer"],holz:["Holz","木工","Wood"],zimmerei:["Zimmerei","大工","Carpentry"],bambus:["Bambus","竹","Bamboo"],klingen:["Klingen","刃物","Blades"],metall:["Metall","金工","Metal"],textil:["Textil","染織","Textiles"],papier:["Papier","和紙","Paper"],glas:["Glas","ガラス","Glass"],puppen:["Puppen","人形","Dolls"],kalligrafie_werkzeug:["Pinsel und Tusche","筆・墨","Brush and ink"],stein:["Stein","石","Stone"],leder:["Leder","革","Leather"],mingei:["Mingei","民藝","Mingei"],kogei_kunst:["Kunsthandwerk","工芸","Fine crafts"],sonstiges:["Sonstiges","その他","Other"]};
+var REG={hokkaido:["Hokkaidō","北海道","Hokkaido"],tohoku:["Tōhoku","東北","Tohoku"],kanto:["Kantō","関東","Kanto"],chubu:["Chūbu","中部","Chubu"],kansai:["Kansai","関西","Kansai"],chugoku:["Chūgoku","中国","Chugoku"],shikoku:["Shikoku","四国","Shikoku"],kyushu:["Kyūshū","九州","Kyushu"],okinawa:["Okinawa","沖縄","Okinawa"]};
 var PREF={hokkaido:["北海道"],tohoku:["青森県","岩手県","宮城県","秋田県","山形県","福島県"],kanto:["茨城県","栃木県","群馬県","埼玉県","千葉県","東京都","神奈川県"],chubu:["新潟県","富山県","石川県","福井県","山梨県","長野県","岐阜県","静岡県","愛知県"],kansai:["三重県","滋賀県","京都府","大阪府","兵庫県","奈良県","和歌山県"],chugoku:["鳥取県","島根県","岡山県","広島県","山口県"],shikoku:["徳島県","香川県","愛媛県","高知県"],kyushu:["福岡県","佐賀県","長崎県","熊本県","大分県","宮崎県","鹿児島県"],okinawa:["沖縄県"]};
 var MON_DE=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
 var WD_DE=["So","Mo","Di","Mi","Do","Fr","Sa"],WD_JA=["日","月","火","水","木","金","土"];
+var MON_EN=["January","February","March","April","May","June","July","August","September","October","November","December"],WD_EN=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+function LI(){return L_==="ja"?1:L_==="en"?2:0}
+function mon(i){return L_==="en"?MON_EN[i]:MON_DE[i]}
+function sd(d){return L_==="ja"?(d.getMonth()+1)+"/"+d.getDate():L_==="en"?d.getDate()+" "+MON_EN[d.getMonth()].slice(0,3):d.getDate()+". "+MON_DE[d.getMonth()].slice(0,3)+"."}
+function mh(m){return L_==="ja"?m.getFullYear()+"年"+(m.getMonth()+1)+"月":mon(m.getMonth())+" "+m.getFullYear()}
 var JP=[[31.0,129.5],[41.6,142.0]];
 var D,F={t:"all",craft:"",region:"",type:"",hands:false,gem:false},map,cluster,markers={};
 function t(o){return o?(o[L_]||o.de||""):""}
@@ -117,10 +127,10 @@ function tx(k){return t(I[k])}
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]})}
 function pd(s){var p=s.split("-").map(Number);return new Date(p[0],p[1]-1,p[2]||1,12)}
 function today(){var q=new URLSearchParams(location.search).get("today");var d=q?pd(q):new Date();d.setHours(12,0,0,0);return d}
-function fmt(d){return L_==="ja"?(d.getMonth()+1)+"月"+d.getDate()+"日("+WD_JA[d.getDay()]+")":WD_DE[d.getDay()]+" "+d.getDate()+". "+MON_DE[d.getMonth()].slice(0,3)+"."}
-function when(e){var s=pd(e.start),en=pd(e.end);var r=fmt(s);if(e.end!==e.start)r+=L_==="ja"?"〜"+fmt(en):" bis "+fmt(en);if(s.getFullYear()!==today().getFullYear()||en.getFullYear()!==s.getFullYear())r+=L_==="ja"?" "+s.getFullYear()+"年":" "+en.getFullYear();return r}
+function fmt(d){return L_==="ja"?(d.getMonth()+1)+"月"+d.getDate()+"日("+WD_JA[d.getDay()]+")":L_==="en"?WD_EN[d.getDay()]+" "+d.getDate()+" "+MON_EN[d.getMonth()].slice(0,3):WD_DE[d.getDay()]+" "+d.getDate()+". "+MON_DE[d.getMonth()].slice(0,3)+"."}
+function when(e){var s=pd(e.start),en=pd(e.end);var r=fmt(s);if(e.end!==e.start)r+=L_==="ja"?"〜"+fmt(en):" "+tx("until")+fmt(en);if(s.getFullYear()!==today().getFullYear()||en.getFullYear()!==s.getFullYear())r+=L_==="ja"?" "+s.getFullYear()+"年":" "+en.getFullYear();return r}
 function regionOf(o){var p=o.prefecture&&o.prefecture.ja;for(var k in PREF)if(PREF[k].indexOf(p)>=0)return k;return ""}
-function crafts(a){return (a||[]).map(function(c){return CRAFTS[c]?CRAFTS[c][L_==="ja"?1:0]:c}).join(", ")}
+function crafts(a){return (a||[]).map(function(c){return CRAFTS[c]?CRAFTS[c][LI()]:c}).join(", ")}
 function tyName(k){return TYPES[k]?TYPES[k][L_]:k}
 function pass(e){
  var td=today(),s=pd(e.start),en=pd(e.end);
@@ -137,9 +147,9 @@ function hlIds(){var keys=Object.keys(D.highlights||{}).sort();var td=today().to
 function byId(id){return (D.events||[]).filter(function(e){return e.id===id})[0]}
 function filters(){
  var td=today(),months=[];for(var i=0;i<15;i++){var m=new Date(td.getFullYear(),td.getMonth()+i,1,12);months.push(m)}
- var h="<select data-f='t'><option value='all'>"+tx("t_all")+"</option><option value='4w'>"+tx("t_4w")+"</option>"+months.map(function(m){var v=m.getFullYear()+"-"+String(m.getMonth()+1).padStart(2,"0");return "<option value='"+v+"'>"+(L_==="ja"?m.getFullYear()+"年"+(m.getMonth()+1)+"月":MON_DE[m.getMonth()]+" "+m.getFullYear())+"</option>"}).join("")+"</select>";
- h+="<select data-f='craft'><option value=''>"+tx("craft")+"</option>"+Object.keys(CRAFTS).map(function(k){return "<option value='"+k+"'>"+CRAFTS[k][L_==="ja"?1:0]+"</option>"}).join("")+"</select>";
- h+="<select data-f='region'><option value=''>"+tx("region")+"</option>"+Object.keys(REG).map(function(k){return "<option value='"+k+"'>"+REG[k][L_==="ja"?1:0]+"</option>"}).join("")+"</select>";
+ var h="<select data-f='t'><option value='all'>"+tx("t_all")+"</option><option value='4w'>"+tx("t_4w")+"</option>"+months.map(function(m){var v=m.getFullYear()+"-"+String(m.getMonth()+1).padStart(2,"0");return "<option value='"+v+"'>"+mh(m)+"</option>"}).join("")+"</select>";
+ h+="<select data-f='craft'><option value=''>"+tx("craft")+"</option>"+Object.keys(CRAFTS).map(function(k){return "<option value='"+k+"'>"+CRAFTS[k][LI()]+"</option>"}).join("")+"</select>";
+ h+="<select data-f='region'><option value=''>"+tx("region")+"</option>"+Object.keys(REG).map(function(k){return "<option value='"+k+"'>"+REG[k][LI()]+"</option>"}).join("")+"</select>";
  h+="<select data-f='type'><option value=''>"+tx("type")+"</option>"+Object.keys(TYPES).map(function(k){return "<option value='"+k+"'>"+TYPES[k][L_]+"</option>"}).join("")+"</select>";
  h+="<button data-b='hands'>"+tx("hands")+"</button><button data-b='gem'>"+tx("gem")+"</button>";
  var el=document.getElementById("filters");el.innerHTML=h;
@@ -149,7 +159,7 @@ function filters(){
 function badges(e){var b="<span class='b' style='border-color:"+(TYPES[e.type]||{}).c+";color:"+(TYPES[e.type]||{}).c+"'>"+tyName(e.type)+"</span>";if(e.hands_on)b+="<span class='b hand'>"+tx("hands")+"</span>";if(e.hidden_gem)b+="<span class='b gem'>"+tx("gem")+"</span>";if(e.date_status!=="confirmed")b+="<span class='b'>"+tx("tent")+"</span>";return b}
 function row(e){
  var s=pd(e.start);
- return "<details class='ev' id='e-"+esc(e.id)+"'><summary><div class='d'>"+(L_==="ja"?(s.getMonth()+1)+"/"+s.getDate():s.getDate()+". "+MON_DE[s.getMonth()].slice(0,3)+".")+"<small>"+(e.end!==e.start?(L_==="ja"?"〜":"bis ")+(L_==="ja"?(pd(e.end).getMonth()+1)+"/"+pd(e.end).getDate():pd(e.end).getDate()+". "+MON_DE[pd(e.end).getMonth()].slice(0,3)+"."):"")+"</small></div>"+
+ return "<details class='ev' id='e-"+esc(e.id)+"'><summary><div class='d'>"+sd(s)+"<small>"+(e.end!==e.start?tx("until")+sd(pd(e.end)):"")+"</small></div>"+
  "<div class='t'><b>"+esc(t(e.title))+"</b><span>"+esc(t(e.city))+" · "+esc(t(e.venue))+" · "+esc(crafts(e.crafts))+"</span></div><div class='badges'>"+badges(e)+"</div></summary>"+
  "<div class='body'><p>"+esc(t(e.summary))+"</p><span class='k'>"+tx("why")+"</span><p>"+esc(t(e.why))+"</p><span class='k'>"+tx("pr")+"</span><p>"+esc(when(e))+(e.time?" · "+esc(t(e.time)):"")+(e.admission?" · "+esc(t(e.admission)):"")+"</p><p>"+esc(t(e.practical))+"</p>"+
  (e.combine?"<span class='k'>"+tx("comb")+"</span><p>"+esc(t(e.combine))+"</p>":"")+
@@ -163,7 +173,7 @@ function drawMap(list,fit){
  (D.recurring||[]).forEach(function(r){if(F.craft&&(r.crafts||[]).indexOf(F.craft)<0)return;cluster.addLayer(L.marker([r.lat,r.lng],{icon:pin("#fff","rec")}).bindPopup(popup(r,"c")))})}
  if(fit){if(pts.length>1)map.fitBounds(pts,{padding:[28,28],maxZoom:F.region?9:7});else if(pts.length===1)map.setView(pts[0],8);else map.fitBounds(JP,{padding:[10,10]})}}
 function render(fitAll){
- document.documentElement.lang=L_;
+ document.documentElement.lang=L_;document.getElementById("map").setAttribute("aria-label",tx("mapc"));
  document.querySelectorAll("[data-i18n]").forEach(function(n){n.textContent=tx(n.dataset.i18n)});
  document.querySelectorAll(".lang button").forEach(function(b){b.classList.toggle("on",b.dataset.l===L_)});
  var list=(D.events||[]).filter(pass).sort(function(a,b){return a.start<b.start?-1:a.start>b.start?1:0});
@@ -173,15 +183,26 @@ function render(fitAll){
  if(hl&&byId(hl.soon)){h="<h2>"+tx("hl")+"</h2><div class='hl'>";[["soon",hl.soon]].concat((hl.plan||[]).map(function(x){return["plan",x]})).forEach(function(p){var e=byId(p[1]);if(!e)return;h+="<div class='card'><span class='tag'>"+tx(p[0])+(e.hidden_gem?" · "+tx("gem"):"")+"</span><h3>"+esc(t(e.title))+"</h3><div class='meta'>"+esc(when(e))+" · "+esc(t(e.city))+" · "+esc(crafts(e.crafts))+"</div><div class='why'>"+esc(t(e.why))+"</div><a href='#e-"+esc(e.id)+"' data-open='"+esc(e.id)+"'>"+tx("det")+"</a></div>"});h+="</div>";if(hl.note)h+="<div class='note'>"+esc(t(hl.note))+"</div>"}
  document.getElementById("hl").innerHTML=h;
  var g={},order=[];list.forEach(function(e){var s=pd(e.start),td=today();var k=s<td?td:s;var key=k.getFullYear()+"-"+String(k.getMonth()+1).padStart(2,"0");if(!g[key]){g[key]=[];order.push(key)}g[key].push(e)});
- order.sort();var L2="<h2>"+tx("all")+"</h2>";order.forEach(function(k){var m=pd(k+"-01");L2+="<div class='month'><h3>"+(L_==="ja"?m.getFullYear()+"年"+(m.getMonth()+1)+"月":MON_DE[m.getMonth()]+" "+m.getFullYear())+"</h3>"+g[k].map(row).join("")+"</div>"});
+ order.sort();var L2="<h2>"+tx("all")+"</h2>";order.forEach(function(k){var m=pd(k+"-01");L2+="<div class='month'><h3>"+mh(m)+"</h3>"+g[k].map(row).join("")+"</div>"});
  document.getElementById("list").innerHTML=L2;
  document.getElementById("radar").innerHTML=(D.radar&&D.radar.length)?"<h2>"+tx("radar")+"<small>"+tx("radarS")+"</small></h2><div class='list2'>"+D.radar.slice().sort(function(a,b){return a.expected_month<b.expected_month?-1:1}).map(function(r){return "<div class='row'><span>"+esc(t(r.typical))+"</span><div><a href='"+esc(r.url)+"' target='_blank' rel='noopener'>"+esc(t(r.title))+"</a> · "+esc(t(r.city))+" · "+esc(crafts(r.crafts))+"</div></div>"}).join("")+"</div>":"";
  document.getElementById("rec").innerHTML=(D.recurring&&D.recurring.length)?"<h2>"+tx("rec")+"</h2><div class='list2'>"+D.recurring.map(function(r){return "<div class='row'><span>"+esc(t(r.rule))+"</span><div><a href='"+esc(r.url)+"' target='_blank' rel='noopener'>"+esc(t(r.title))+"</a> · "+esc(t(r.city))+"</div></div>"}).join("")+"</div>":"";
- var mt=D.meta||{};document.getElementById("foot").innerHTML=esc(t(mt.note))+"<br>"+tx("upd")+": "+esc((mt.updated||"").slice(0,10))+" · "+tx("next")+": "+esc(mt.next_update||"")+" · <a href='https://craftkai.com' target='_blank' rel='noopener'>craftkai.com</a> · Karte © OpenStreetMap"
+ var mt=D.meta||{};document.getElementById("foot").innerHTML=esc(t(mt.note))+"<br>"+tx("upd")+": "+esc((mt.updated||"").slice(0,10))+" · "+tx("next")+": "+esc(mt.next_update||"")+" · <a href='https://craftkai.com' target='_blank' rel='noopener'>craftkai.com</a> · "+tx("mapc")+" © OpenStreetMap, OpenFreeMap"
 }
 document.addEventListener("click",function(ev){var a=ev.target.closest("[data-open]");if(a){var d=document.getElementById("e-"+a.dataset.open);if(d){d.open=true}}var f=ev.target.closest("[data-fly]");if(f){var m=markers[f.dataset.fly];if(m){ev.preventDefault();window.scrollTo({top:0,behavior:"smooth"});cluster.zoomToShowLayer(m,function(){m.openPopup()})}}});
-document.querySelectorAll(".lang button").forEach(function(b){b.onclick=function(){L_=b.dataset.l;try{localStorage.setItem("kk-lang",L_)}catch(e){}filters();render(false)}});
-function start(data){D=data;map=L.map("map",{scrollWheelZoom:false,minZoom:4,zoomSnap:0.25,zoomDelta:0.5}).fitBounds(JP);L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"© OpenStreetMap"}).addTo(map);cluster=L.markerClusterGroup({showCoverageOnHover:false,maxClusterRadius:40});map.addLayer(cluster);filters();render(true)}
+document.querySelectorAll(".lang button").forEach(function(b){b.onclick=function(){L_=b.dataset.l;try{localStorage.setItem("kk-lang",L_)}catch(e){}try{var u=new URL(location.href);u.searchParams.set("lang",L_);history.replaceState(null,"",u)}catch(e){}filters();render(false);setLabels()}});
+var GL=null;
+function labelExpr(){var l=L_;return ["coalesce",["get","name:"+l],["get","name:en"],["get","name_en"],["get","name"]]}
+function setLabels(){if(!GL)return;var m=GL.getMaplibreMap();if(!m||!m.isStyleLoaded())return;m.getStyle().layers.forEach(function(ly){if(ly.type!=="symbol")return;var tf=m.getLayoutProperty(ly.id,"text-field");if(tf&&JSON.stringify(tf).indexOf("name")>=0){try{m.setLayoutProperty(ly.id,"text-field",labelExpr())}catch(e){}}})}
+function baseMap(){
+ var att="© <a href='https://www.openstreetmap.org/copyright' target='_blank' rel='noopener'>OpenStreetMap</a> · <a href='https://openfreemap.org' target='_blank' rel='noopener'>OpenFreeMap</a> · © OpenMapTiles";
+ try{if(!window.maplibregl||!L.maplibreGL||!maplibregl.supported||!maplibregl.supported())throw 0;
+  GL=L.maplibreGL({style:"https://tiles.openfreemap.org/styles/liberty",attribution:att}).addTo(map);
+  var m=GL.getMaplibreMap();m.on("styledata",setLabels);m.on("load",setLabels);
+  m.on("error",function(){});
+ }catch(e){GL=null;L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"© OpenStreetMap"}).addTo(map)}
+}
+function start(data){D=data;map=L.map("map",{scrollWheelZoom:false,minZoom:4,zoomSnap:0.25,zoomDelta:0.5}).fitBounds(JP);baseMap();cluster=L.markerClusterGroup({showCoverageOnHover:false,maxClusterRadius:40});map.addLayer(cluster);filters();render(true)}
 fetch(LIVE,{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(start).catch(function(){start(FALLBACK)});
 </script>
 </body>
