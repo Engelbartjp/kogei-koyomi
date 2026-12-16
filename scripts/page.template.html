@@ -196,7 +196,7 @@ function labelExpr(){var l=L_;return ["coalesce",["get","name:"+l],["get","name:
 function setLabels(){if(!GL)return;var m=GL.getMaplibreMap();if(!m||!m.isStyleLoaded())return;m.getStyle().layers.forEach(function(ly){if(ly.type!=="symbol")return;var tf=m.getLayoutProperty(ly.id,"text-field");if(tf&&JSON.stringify(tf).indexOf("name")>=0){try{m.setLayoutProperty(ly.id,"text-field",labelExpr())}catch(e){}}})}
 function baseMap(){
  var att="© <a href='https://www.openstreetmap.org/copyright' target='_blank' rel='noopener'>OpenStreetMap</a> · <a href='https://openfreemap.org' target='_blank' rel='noopener'>OpenFreeMap</a> · © OpenMapTiles";
- try{if(!window.maplibregl||!L.maplibreGL||!maplibregl.supported||!maplibregl.supported())throw 0;
+ try{var cv=document.createElement("canvas");if(!window.maplibregl||!L.maplibreGL||!(cv.getContext("webgl2")||cv.getContext("webgl")))throw 0;
   GL=L.maplibreGL({style:"https://tiles.openfreemap.org/styles/liberty",attribution:att}).addTo(map);
   var m=GL.getMaplibreMap();m.on("styledata",setLabels);m.on("load",setLabels);
   m.on("error",function(){});
