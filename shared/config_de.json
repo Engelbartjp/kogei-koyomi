@@ -1,0 +1,1482 @@
+{
+ "key": "de",
+ "adapter": "koyomi",
+ "tz": "Europe/Berlin",
+ "updateDays": [
+  2,
+  16
+ ],
+ "overview": "deutschland",
+ "dataUrl": "https://raw.githubusercontent.com/Engelbartjp/koyomi-events/main/data/events.json",
+ "allName": {
+  "de": "Ganz Deutschland",
+  "en": "All of Germany",
+  "ja": "ドイツ全体"
+ },
+ "title": {
+  "de": "Koyomi: Japan-Kalender für Deutschland · Craftkai",
+  "en": "Koyomi: Japan calendar for Germany · Craftkai",
+  "ja": "暦 Koyomi：ドイツの日本カレンダー · Craftkai"
+ },
+ "tagline": {
+  "de": "Japan in Deutschland erleben: Ausstellungen, Feste, Märkte, Konzerte und Messen.",
+  "en": "Experience Japan in Germany: exhibitions, festivals, markets, concerts and trade fairs.",
+  "ja": "ドイツで出会う日本。展覧会、祭り、市、コンサート、見本市。"
+ },
+ "permTitle": {
+  "de": "Immer da: Japan in Deutschland",
+  "en": "Always on: Japan in Germany",
+  "ja": "いつでも行けるドイツの日本"
+ },
+ "permSub": {
+  "de": "Orte, die Du das ganze Jahr besuchen kannst.",
+  "en": "Places you can visit all year round.",
+  "ja": "一年を通して訪ねられる場所。"
+ },
+ "regions": [
+  {
+   "k": "berlin",
+   "city": "Berlin",
+   "name": {
+    "de": "Berlin",
+    "en": "Berlin",
+    "ja": "ベルリン"
+   },
+   "src": {
+    "de": "Grenzen: Geoportal Berlin / ALKIS Berlin Ortsteile. Gewässer: Natural Earth",
+    "en": "Boundaries: Geoportal Berlin / ALKIS Berlin Ortsteile. Waters: Natural Earth",
+    "ja": "境界データ：Geoportal Berlin / ALKIS Berlin Ortsteile。水域：Natural Earth"
+   }
+  },
+  {
+   "k": "hamburg",
+   "city": "Hamburg",
+   "name": {
+    "de": "Hamburg",
+    "en": "Hamburg",
+    "ja": "ハンブルク"
+   },
+   "src": {
+    "de": "Grenzen: © OpenStreetMap-Mitwirkende (ODbL)",
+    "en": "Boundaries: © OpenStreetMap contributors (ODbL)",
+    "ja": "境界データ：© OpenStreetMap contributors (ODbL)"
+   }
+  },
+  {
+   "k": "muenchen",
+   "city": "München",
+   "name": {
+    "de": "München",
+    "en": "Munich",
+    "ja": "ミュンヘン"
+   },
+   "src": {
+    "de": "Grenzen: Landeshauptstadt München, GeodatenService (dl-de/by-2-0)",
+    "en": "Boundaries: City of Munich, GeodatenService (dl-de/by-2-0)",
+    "ja": "境界データ：Landeshauptstadt München, GeodatenService (dl-de/by-2-0)"
+   }
+  },
+  {
+   "k": "duesseldorf",
+   "city": "Düsseldorf",
+   "name": {
+    "de": "Düsseldorf",
+    "en": "Düsseldorf",
+    "ja": "デュッセルドルフ"
+   },
+   "src": {
+    "de": "Grenzen: © OpenStreetMap-Mitwirkende (ODbL)",
+    "en": "Boundaries: © OpenStreetMap contributors (ODbL)",
+    "ja": "境界データ：© OpenStreetMap contributors (ODbL)"
+   }
+  },
+  {
+   "k": "rheinmain",
+   "name": {
+    "de": "Rhein-Main",
+    "en": "Rhine-Main",
+    "ja": "ライン＝マイン"
+   },
+   "src": {
+    "de": "Grenzen: © GeoBasis-DE / BKG 2019 (Daten verändert). Flüsse: Natural Earth",
+    "en": "Boundaries: © GeoBasis-DE / BKG 2019 (data modified). Rivers: Natural Earth",
+    "ja": "境界データ：© GeoBasis-DE / BKG 2019（加工）。河川：Natural Earth"
+   }
+  },
+  {
+   "k": "dresden-leipzig",
+   "name": {
+    "de": "Dresden / Leipzig",
+    "en": "Dresden / Leipzig",
+    "ja": "ドレスデン／ライプツィヒ"
+   },
+   "src": {
+    "de": "Grenzen: © GeoBasis-DE / BKG 2019 (Daten verändert). Flüsse: Natural Earth",
+    "en": "Boundaries: © GeoBasis-DE / BKG 2019 (data modified). Rivers: Natural Earth",
+    "ja": "境界データ：© GeoBasis-DE / BKG 2019（加工）。河川：Natural Earth"
+   }
+  }
+ ],
+ "src": {
+  "de": "Grenzen: © GeoBasis-DE / BKG 2019 (Daten verändert)",
+  "en": "Boundaries: © GeoBasis-DE / BKG 2019 (data modified)",
+  "ja": "境界データ：© GeoBasis-DE / BKG 2019（加工）"
+ },
+ "cats": {
+  "business": {
+   "de": "Messe & Business",
+   "en": "Trade fair & business",
+   "ja": "商談・見本市",
+   "c": "#2e4a74"
+  },
+  "culture": {
+   "de": "Kulturfest",
+   "en": "Cultural festival",
+   "ja": "文化祭",
+   "c": "#2c6462"
+  },
+  "art": {
+   "de": "Ausstellung",
+   "en": "Exhibition",
+   "ja": "展覧会",
+   "c": "#6f522a"
+  },
+  "film": {
+   "de": "Film",
+   "en": "Film",
+   "ja": "映画",
+   "c": "#3f3f46"
+  },
+  "stage": {
+   "de": "Bühne & Musik",
+   "en": "Stage & music",
+   "ja": "舞台・音楽",
+   "c": "#6a3d78"
+  },
+  "pop": {
+   "de": "Popkultur",
+   "en": "Pop culture",
+   "ja": "ポップカルチャー",
+   "c": "#9a5210"
+  },
+  "food": {
+   "de": "Essen & Trinken",
+   "en": "Food & drink",
+   "ja": "食・酒",
+   "c": "#4a6632"
+  },
+  "market": {
+   "de": "Markt & Handwerk",
+   "en": "Markets & crafts",
+   "ja": "市・手仕事",
+   "c": "#7d5c14"
+  },
+  "nature": {
+   "de": "Natur & Jahreszeit",
+   "en": "Nature & seasons",
+   "ja": "花・季節",
+   "c": "#9c4767"
+  },
+  "community": {
+   "de": "Community & Lernen",
+   "en": "Community & learning",
+   "ja": "交流・学び",
+   "c": "#4f5a8c"
+  }
+ },
+ "filters": [
+  "region",
+  "cat",
+  "major"
+ ],
+ "names": {
+  "Sachsen-Anhalt": {
+   "ja": "ザクセン＝アンハルト州",
+   "en": "Saxony-Anhalt"
+  },
+  "Rostock": {
+   "ja": "ロストック"
+  },
+  "Au": {
+   "ja": "アウ"
+  },
+  "Bad Kissingen": {
+   "ja": "バート・キッシンゲン"
+  },
+  "Altstadt": {
+   "ja": "旧市街"
+  },
+  "Stuttgart": {
+   "ja": "シュトゥットガルト"
+  },
+  "Main-Kinzig-Kreis": {
+   "ja": "マイン＝キンツィヒ郡"
+  },
+  "Ludwigsvorstadt-Isarvorstadt": {
+   "ja": "ルートヴィヒスフォアシュタット＝イーザルフォアシュタット"
+  },
+  "Sendling-Westpark": {
+   "ja": "ゼンドリング＝ヴェストパーク"
+  },
+  "Rotherbaum": {
+   "ja": "ローターバウム"
+  },
+  "Münster": {
+   "ja": "ミュンスター"
+  },
+  "Erfurt": {
+   "ja": "エアフルト"
+  },
+  "Ludwigsvorstadt": {
+   "ja": "ルートヴィヒスフォアシュタット"
+  },
+  "Spandau": {
+   "ja": "シュパンダウ区"
+  },
+  "Schwanthalerhöhe": {
+   "ja": "シュヴァンターラーヘーエ"
+  },
+  "Lehel": {
+   "ja": "レーエル"
+  },
+  "Bautzen": {
+   "ja": "バウツェン郡"
+  },
+  "Altona-Altstadt": {
+   "ja": "アルトナ旧市街"
+  },
+  "Stadtbezirk 1": {
+   "ja": "第1区",
+   "en": "District 1"
+  },
+  "Treptow": {
+   "ja": "トレプトウ"
+  },
+  "Grunewald": {
+   "ja": "グルーネヴァルト"
+  },
+  "Kreis Offenbach": {
+   "ja": "オッフェンバッハ郡"
+  },
+  "Bremen": {
+   "ja": "ブレーメン"
+  },
+  "Steglitz": {
+   "ja": "シュテーグリッツ"
+  },
+  "Groitzsch": {
+   "ja": "グロイチュ"
+  },
+  "Berlin": {
+   "ja": "ベルリン"
+  },
+  "Schöneberg": {
+   "ja": "シェーネベルク"
+  },
+  "Untergiesing-Harlaching": {
+   "ja": "ウンターギージング＝ハルラヒング"
+  },
+  "St. Georg": {
+   "ja": "ザンクト・ゲオルク"
+  },
+  "Schleswig-Holstein": {
+   "ja": "シュレースヴィヒ＝ホルシュタイン州"
+  },
+  "Hamburg-Mitte": {
+   "ja": "ハンブルク中央区"
+  },
+  "Derendorf": {
+   "ja": "デーレンドルフ"
+  },
+  "Bonn": {
+   "ja": "ボン"
+  },
+  "Willich": {
+   "ja": "ヴィリッヒ"
+  },
+  "Maxvorstadt": {
+   "ja": "マックスフォアシュタット"
+  },
+  "Isarvorstadt": {
+   "ja": "イーザルフォアシュタット"
+  },
+  "Adlershof": {
+   "ja": "アドラースホーフ"
+  },
+  "Deutschlandweit": {
+   "ja": "ドイツ全国",
+   "en": "Nationwide"
+  },
+  "Unterbilk": {
+   "ja": "ウンタービルク"
+  },
+  "Außenalster": {
+   "ja": "外アルスター湖"
+  },
+  "Hellersdorf": {
+   "ja": "ヘラースドルフ"
+  },
+  "Neustadt": {
+   "ja": "ノイシュタット"
+  },
+  "Milbertshofen-Am Hart": {
+   "ja": "ミルバーツホーフェン"
+  },
+  "München": {
+   "ja": "ミュンヘン",
+   "en": "Munich"
+  },
+  "Lichterfelde": {
+   "ja": "リヒターフェルデ"
+  },
+  "Schwerte": {
+   "ja": "シュヴェルテ"
+  },
+  "Weikersheim": {
+   "ja": "ヴァイカースハイム"
+  },
+  "Kreuzberg": {
+   "ja": "クロイツベルク"
+  },
+  "Tiergarten": {
+   "ja": "ティーアガルテン"
+  },
+  "Neuss": {
+   "ja": "ノイス"
+  },
+  "Main-Taunus-Kreis": {
+   "ja": "マイン＝タウヌス郡"
+  },
+  "Darmstadt-Dieburg": {
+   "ja": "ダルムシュタット＝ディーブルク郡"
+  },
+  "St. Pauli": {
+   "ja": "ザンクト・パウリ"
+  },
+  "Essen": {
+   "ja": "エッセン"
+  },
+  "Wilhelmsburg": {
+   "ja": "ヴィルヘルムスブルク"
+  },
+  "Leverkusen": {
+   "ja": "レーバークーゼン"
+  },
+  "Friedrichshain": {
+   "ja": "フリードリヒスハイン"
+  },
+  "Erzgebirgskreis": {
+   "ja": "エルツ山地郡"
+  },
+  "Tegel": {
+   "ja": "テーゲル"
+  },
+  "Altstadt-Lehel": {
+   "ja": "アルトシュタット＝レーエル"
+  },
+  "Stadtmitte": {
+   "ja": "シュタットミッテ"
+  },
+  "Neukölln": {
+   "ja": "ノイケルン区"
+  },
+  "Mainz-Bingen": {
+   "ja": "マインツ＝ビンゲン郡"
+  },
+  "Weißensee": {
+   "ja": "ヴァイセンゼー"
+  },
+  "Saarland": {
+   "ja": "ザールラント州"
+  },
+  "Jena": {
+   "ja": "イェーナ"
+  },
+  "Flörsheim am Main": {
+   "ja": "フレールスハイム"
+  },
+  "Bogenhausen": {
+   "ja": "ボーゲンハウゼン"
+  },
+  "Osnabrück": {
+   "ja": "オスナブリュック"
+  },
+  "Harburg": {
+   "ja": "ハールブルク区"
+  },
+  "Wiesloch": {
+   "ja": "ヴィースロッホ"
+  },
+  "Eidelstedt": {
+   "ja": "アイデルシュテット"
+  },
+  "HafenCity": {
+   "ja": "ハーフェンシティ"
+  },
+  "Wilmersdorf": {
+   "ja": "ヴィルマースドルフ"
+  },
+  "Pasing-Obermenzing": {
+   "ja": "パージング＝オーバーメンツィング"
+  },
+  "Chemnitz": {
+   "ja": "ケムニッツ"
+  },
+  "Berg am Laim": {
+   "ja": "ベルク・アム・ライム"
+  },
+  "Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln": {
+   "ja": "タールキルヒェン＝ゾルン",
+   "en": "Thalkirchen-Solln",
+   "de": "Thalkirchen-Solln"
+  },
+  "Charlottenburg-Wilmersdorf": {
+   "ja": "シャルロッテンブルク＝ヴィルマースドルフ区"
+  },
+  "Düsseldorf": {
+   "ja": "デュッセルドルフ"
+  },
+  "Stadtbezirk 4": {
+   "ja": "第4区",
+   "en": "District 4"
+  },
+  "Stadtbezirk 2": {
+   "ja": "第2区",
+   "en": "District 2"
+  },
+  "Schwabing-West": {
+   "ja": "シュヴァービング西"
+  },
+  "Stadtbezirk 10": {
+   "ja": "第10区",
+   "en": "District 10"
+  },
+  "Haidhausen": {
+   "ja": "ハイトハウゼン"
+  },
+  "Neuhausen": {
+   "ja": "ノイハウゼン"
+  },
+  "Braunschweig": {
+   "ja": "ブラウンシュヴァイク"
+  },
+  "Vogtlandkreis": {
+   "ja": "フォークトラント郡"
+  },
+  "Sächsische Schweiz-Osterzgebirge": {
+   "ja": "ザクセン・スイス＝東エルツ山地郡"
+  },
+  "Nordsachsen": {
+   "ja": "北ザクセン郡"
+  },
+  "Wedding": {
+   "ja": "ヴェディング"
+  },
+  "Marzahn": {
+   "ja": "マルツァーン"
+  },
+  "Wannsee": {
+   "ja": "ヴァンゼー"
+  },
+  "Görlitz": {
+   "ja": "ゲルリッツ郡"
+  },
+  "Brandenburg": {
+   "ja": "ブランデンブルク州"
+  },
+  "Niedersachsen": {
+   "ja": "ニーダーザクセン州",
+   "en": "Lower Saxony"
+  },
+  "Stadtbezirk 6": {
+   "ja": "第6区",
+   "en": "District 6"
+  },
+  "Bielefeld": {
+   "ja": "ビーレフェルト"
+  },
+  "Pankow": {
+   "ja": "パンコウ区"
+  },
+  "Tempelhof": {
+   "ja": "テンペルホーフ"
+  },
+  "Marzahn-Hellersdorf": {
+   "ja": "マルツァーン＝ヘラースドルフ区"
+  },
+  "Potsdam": {
+   "ja": "ポツダム"
+  },
+  "Flingern Nord": {
+   "ja": "フリンゲルン北"
+  },
+  "Remscheid": {
+   "ja": "レムシャイト"
+  },
+  "Frankfurt am Main": {
+   "ja": "フランクフルト",
+   "en": "Frankfurt",
+   "de": "Frankfurt"
+  },
+  "Hannover": {
+   "ja": "ハノーファー",
+   "en": "Hanover"
+  },
+  "Moosach": {
+   "ja": "モーザッハ"
+  },
+  "Bilk": {
+   "ja": "ビルク"
+  },
+  "Mainz": {
+   "ja": "マインツ"
+  },
+  "Trudering-Riem": {
+   "ja": "トルーデリング＝リーム"
+  },
+  "Landkreis Leipzig": {
+   "ja": "ライプツィヒ郡"
+  },
+  "Altona": {
+   "ja": "アルトナ区"
+  },
+  "Reinickendorf": {
+   "ja": "ライニケンドルフ区"
+  },
+  "Sachsen": {
+   "ja": "ザクセン州",
+   "en": "Saxony"
+  },
+  "Stadtbezirk 5": {
+   "ja": "第5区",
+   "en": "District 5"
+  },
+  "Stadtbezirk 7": {
+   "ja": "第7区",
+   "en": "District 7"
+  },
+  "Winterhude": {
+   "ja": "ヴィンターフーデ"
+  },
+  "Eppendorf": {
+   "ja": "エッペンドルフ"
+  },
+  "Mülheim an der Ruhr": {
+   "ja": "ミュールハイム・アン・デア・ルール"
+  },
+  "Stadtbezirk 9": {
+   "ja": "第9区",
+   "en": "District 9"
+  },
+  "Rheinland-Pfalz": {
+   "ja": "ラインラント＝プファルツ州",
+   "en": "Rhineland-Palatinate"
+  },
+  "Westend": {
+   "ja": "ヴェストエント"
+  },
+  "Obergiesing-Fasangarten": {
+   "ja": "オーバーギージング"
+  },
+  "Prenzlauer Berg": {
+   "ja": "プレンツラウアー・ベルク"
+  },
+  "Stadtbergen": {
+   "ja": "シュタットベルゲン"
+  },
+  "Dahlem": {
+   "ja": "ダーレム"
+  },
+  "Wandsbek": {
+   "ja": "ヴァンツベク区"
+  },
+  "Neuhausen-Nymphenburg": {
+   "ja": "ノイハウゼン＝ニュンフェンブルク"
+  },
+  "Steglitz-Zehlendorf": {
+   "ja": "シュテーグリッツ＝ツェーレンドルフ区"
+  },
+  "Mittelsachsen": {
+   "ja": "中部ザクセン郡"
+  },
+  "Lübeck": {
+   "ja": "リューベック"
+  },
+  "Bahrenfeld": {
+   "ja": "バーレンフェルト"
+  },
+  "Hafen": {
+   "ja": "ハーフェン"
+  },
+  "Oberbilk": {
+   "ja": "オーバービルク"
+  },
+  "Eimsbüttel": {
+   "ja": "アイムスビュッテル区"
+  },
+  "Wetteraukreis": {
+   "ja": "ヴェッテラウ郡"
+  },
+  "Zwickau": {
+   "ja": "ツヴィッカウ郡"
+  },
+  "Au-Haidhausen": {
+   "ja": "アウ＝ハイトハウゼン"
+  },
+  "Köln": {
+   "ja": "ケルン",
+   "en": "Cologne"
+  },
+  "Bayern": {
+   "ja": "バイエルン州",
+   "en": "Bavaria"
+  },
+  "Mitte": {
+   "ja": "ミッテ区"
+  },
+  "Sinsheim": {
+   "ja": "ジンスハイム"
+  },
+  "Mannheim": {
+   "ja": "マンハイム"
+  },
+  "Friedenau": {
+   "ja": "フリーデナウ"
+  },
+  "Schwabing-Freimann": {
+   "ja": "シュヴァービング＝フライマン"
+  },
+  "Saalekreis": {
+   "ja": "ザーレ郡"
+  },
+  "Moabit": {
+   "ja": "モアビット"
+  },
+  "Rheingau-Taunus-Kreis": {
+   "ja": "ラインガウ＝タウヌス郡"
+  },
+  "Saarbrücken": {
+   "ja": "ザールブリュッケン"
+  },
+  "Feldmoching-Hasenbergl": {
+   "ja": "フェルトモヒング"
+  },
+  "Pempelfort": {
+   "ja": "ペンペルフォルト"
+  },
+  "Siegen": {
+   "ja": "ジーゲン"
+  },
+  "Sternschanze": {
+   "ja": "シュテルンシャンツェ"
+  },
+  "Allach-Untermenzing": {
+   "ja": "アラッハ"
+  },
+  "Bochum": {
+   "ja": "ボーフム"
+  },
+  "Golzheim": {
+   "ja": "ゴルツハイム"
+  },
+  "Hochtaunuskreis": {
+   "ja": "ホーホタウヌス郡"
+  },
+  "Baden-Baden": {
+   "ja": "バーデン＝バーデン"
+  },
+  "Märkisches Viertel": {
+   "ja": "メルキッシェス・フィアテル"
+  },
+  "Hamburg": {
+   "ja": "ハンブルク"
+  },
+  "Carlstadt": {
+   "ja": "カールシュタット"
+  },
+  "Sendling": {
+   "ja": "ゼンドリング"
+  },
+  "Niederkassel": {
+   "ja": "ニーダーカッセル"
+  },
+  "Augsburg": {
+   "ja": "アウクスブルク"
+  },
+  "Zehlendorf": {
+   "ja": "ツェーレンドルフ"
+  },
+  "Oberkassel": {
+   "ja": "オーバーカッセル"
+  },
+  "Stadtbezirk 8": {
+   "ja": "第8区",
+   "en": "District 8"
+  },
+  "Lichtenberg": {
+   "ja": "リヒテンベルク区"
+  },
+  "Schwabing": {
+   "ja": "シュヴァービング"
+  },
+  "Mecklenburg-Vorpommern": {
+   "ja": "メクレンブルク＝フォアポンメルン州",
+   "en": "Mecklenburg-Western Pomerania"
+  },
+  "Ramersdorf-Perlach": {
+   "ja": "ラーマースドルフ＝ペルラッハ"
+  },
+  "Bergedorf": {
+   "ja": "ベルゲドルフ区"
+  },
+  "Heerdt": {
+   "ja": "ヘールト"
+  },
+  "Hadern": {
+   "ja": "ハーデルン"
+  },
+  "Karlshorst": {
+   "ja": "カールスホルスト"
+  },
+  "Trier": {
+   "ja": "トリーア"
+  },
+  "Aubing-Lochhausen-Langwied": {
+   "ja": "アウビング"
+  },
+  "Leipzig": {
+   "ja": "ライプツィヒ"
+  },
+  "Köpenick": {
+   "ja": "ケーペニック"
+  },
+  "Darmstadt": {
+   "ja": "ダルムシュタット"
+  },
+  "Tempelhof-Schöneberg": {
+   "ja": "テンペルホーフ＝シェーネベルク区"
+  },
+  "Hamburg-Nord": {
+   "ja": "ハンブルク北区"
+  },
+  "Hessen": {
+   "ja": "ヘッセン州",
+   "en": "Hesse"
+  },
+  "Dortmund": {
+   "ja": "ドルトムント"
+  },
+  "Polling": {
+   "ja": "ポリング"
+  },
+  "Baden-Württemberg": {
+   "ja": "バーデン＝ヴュルテンベルク州"
+  },
+  "Stadtbezirk 3": {
+   "ja": "第3区",
+   "en": "District 3"
+  },
+  "Nürnberg": {
+   "ja": "ニュルンベルク",
+   "en": "Nuremberg"
+  },
+  "Gesundbrunnen": {
+   "ja": "ゲズントブルンネン"
+  },
+  "Meißen": {
+   "ja": "マイセン郡"
+  },
+  "Halle (Saale)": {
+   "ja": "ハレ"
+  },
+  "Friedrichshain-Kreuzberg": {
+   "ja": "フリードリヒスハイン＝クロイツベルク区"
+  },
+  "Kreis Groß-Gerau": {
+   "ja": "グロース＝ゲーラウ郡"
+  },
+  "Hamburg-Altstadt": {
+   "ja": "旧市街"
+  },
+  "Wiesbaden": {
+   "ja": "ヴィースバーデン"
+  },
+  "Offenbach am Main": {
+   "ja": "オッフェンバッハ"
+  },
+  "Stockum": {
+   "ja": "シュトックム"
+  },
+  "Charlottenburg": {
+   "ja": "シャルロッテンブルク"
+  },
+  "Dresden": {
+   "ja": "ドレスデン"
+  },
+  "Hansaviertel": {
+   "ja": "ハンザフィアテル"
+  },
+  "Thüringen": {
+   "ja": "テューリンゲン州",
+   "en": "Thuringia"
+  },
+  "Nordrhein-Westfalen": {
+   "ja": "ノルトライン＝ヴェストファーレン州",
+   "en": "North Rhine-Westphalia"
+  },
+  "Ottensen": {
+   "ja": "オッテンゼン"
+  },
+  "Laim": {
+   "ja": "ライム"
+  },
+  "Fürstenfeldbruck": {
+   "ja": "フュルステンフェルトブルック"
+  },
+  "Treptow-Köpenick": {
+   "ja": "トレプトウ＝ケーペニック区"
+  }
+ },
+ "places": {
+  "Berlin": [
+   13.405,
+   52.52
+  ],
+  "Hamburg": [
+   9.994,
+   53.551
+  ],
+  "München": [
+   11.575,
+   48.137
+  ],
+  "Köln": [
+   6.96,
+   50.938
+  ],
+  "Frankfurt am Main": [
+   8.682,
+   50.11
+  ],
+  "Stuttgart": [
+   9.183,
+   48.776
+  ],
+  "Düsseldorf": [
+   6.773,
+   51.227
+  ],
+  "Leipzig": [
+   12.375,
+   51.34
+  ],
+  "Dortmund": [
+   7.465,
+   51.514
+  ],
+  "Essen": [
+   7.012,
+   51.456
+  ],
+  "Bremen": [
+   8.802,
+   53.079
+  ],
+  "Dresden": [
+   13.738,
+   51.05
+  ],
+  "Hannover": [
+   9.732,
+   52.375
+  ],
+  "Nürnberg": [
+   11.077,
+   49.452
+  ],
+  "Duisburg": [
+   6.763,
+   51.435
+  ],
+  "Bochum": [
+   7.216,
+   51.482
+  ],
+  "Wuppertal": [
+   7.151,
+   51.256
+  ],
+  "Bielefeld": [
+   8.532,
+   52.03
+  ],
+  "Bonn": [
+   7.098,
+   50.737
+  ],
+  "Münster": [
+   7.626,
+   51.961
+  ],
+  "Mannheim": [
+   8.466,
+   49.488
+  ],
+  "Karlsruhe": [
+   8.404,
+   49.007
+  ],
+  "Augsburg": [
+   10.898,
+   48.371
+  ],
+  "Wiesbaden": [
+   8.24,
+   50.078
+  ],
+  "Mönchengladbach": [
+   6.443,
+   51.18
+  ],
+  "Gelsenkirchen": [
+   7.086,
+   51.518
+  ],
+  "Aachen": [
+   6.084,
+   50.776
+  ],
+  "Braunschweig": [
+   10.521,
+   52.269
+  ],
+  "Kiel": [
+   10.123,
+   54.323
+  ],
+  "Chemnitz": [
+   12.921,
+   50.828
+  ],
+  "Halle (Saale)": [
+   11.97,
+   51.483
+  ],
+  "Magdeburg": [
+   11.64,
+   52.131
+  ],
+  "Freiburg im Breisgau": [
+   7.842,
+   47.999
+  ],
+  "Krefeld": [
+   6.585,
+   51.339
+  ],
+  "Mainz": [
+   8.247,
+   49.993
+  ],
+  "Lübeck": [
+   10.687,
+   53.866
+  ],
+  "Erfurt": [
+   11.033,
+   50.979
+  ],
+  "Oberhausen": [
+   6.852,
+   51.47
+  ],
+  "Rostock": [
+   12.099,
+   54.092
+  ],
+  "Kassel": [
+   9.48,
+   51.312
+  ],
+  "Hagen": [
+   7.463,
+   51.367
+  ],
+  "Potsdam": [
+   13.064,
+   52.391
+  ],
+  "Saarbrücken": [
+   6.997,
+   49.24
+  ],
+  "Hamm": [
+   7.818,
+   51.681
+  ],
+  "Ludwigshafen am Rhein": [
+   8.445,
+   49.477
+  ],
+  "Mülheim an der Ruhr": [
+   6.883,
+   51.427
+  ],
+  "Oldenburg": [
+   8.214,
+   53.144
+  ],
+  "Osnabrück": [
+   8.047,
+   52.279
+  ],
+  "Leverkusen": [
+   6.984,
+   51.046
+  ],
+  "Darmstadt": [
+   8.651,
+   49.873
+  ],
+  "Heidelberg": [
+   8.673,
+   49.399
+  ],
+  "Solingen": [
+   7.085,
+   51.171
+  ],
+  "Herne": [
+   7.226,
+   51.538
+  ],
+  "Neuss": [
+   6.692,
+   51.2
+  ],
+  "Regensburg": [
+   12.102,
+   49.013
+  ],
+  "Paderborn": [
+   8.754,
+   51.719
+  ],
+  "Ingolstadt": [
+   11.426,
+   48.766
+  ],
+  "Offenbach am Main": [
+   8.776,
+   50.096
+  ],
+  "Würzburg": [
+   9.953,
+   49.791
+  ],
+  "Fürth": [
+   10.989,
+   49.477
+  ],
+  "Ulm": [
+   9.988,
+   48.401
+  ],
+  "Heilbronn": [
+   9.219,
+   49.142
+  ],
+  "Pforzheim": [
+   8.695,
+   48.892
+  ],
+  "Wolfsburg": [
+   10.787,
+   52.423
+  ],
+  "Göttingen": [
+   9.916,
+   51.541
+  ],
+  "Bottrop": [
+   6.929,
+   51.524
+  ],
+  "Reutlingen": [
+   9.204,
+   48.491
+  ],
+  "Koblenz": [
+   7.589,
+   50.356
+  ],
+  "Bremerhaven": [
+   8.581,
+   53.54
+  ],
+  "Recklinghausen": [
+   7.198,
+   51.614
+  ],
+  "Bergisch Gladbach": [
+   7.133,
+   50.986
+  ],
+  "Erlangen": [
+   11.004,
+   49.59
+  ],
+  "Jena": [
+   11.586,
+   50.927
+  ],
+  "Remscheid": [
+   7.19,
+   51.18
+  ],
+  "Trier": [
+   6.637,
+   49.75
+  ],
+  "Salzgitter": [
+   10.332,
+   52.155
+  ],
+  "Moers": [
+   6.627,
+   51.451
+  ],
+  "Siegen": [
+   8.024,
+   50.875
+  ],
+  "Hildesheim": [
+   9.951,
+   52.15
+  ],
+  "Cottbus": [
+   14.333,
+   51.756
+  ],
+  "Kaiserslautern": [
+   7.769,
+   49.444
+  ],
+  "Gütersloh": [
+   8.378,
+   51.907
+  ],
+  "Schwerin": [
+   11.414,
+   53.629
+  ],
+  "Witten": [
+   7.335,
+   51.444
+  ],
+  "Gera": [
+   12.083,
+   50.881
+  ],
+  "Iserlohn": [
+   7.7,
+   51.376
+  ],
+  "Zwickau": [
+   12.496,
+   50.718
+  ],
+  "Düren": [
+   6.493,
+   50.804
+  ],
+  "Esslingen am Neckar": [
+   9.311,
+   48.74
+  ],
+  "Ratingen": [
+   6.849,
+   51.297
+  ],
+  "Lünen": [
+   7.526,
+   51.616
+  ],
+  "Hanau": [
+   8.917,
+   50.133
+  ],
+  "Flensburg": [
+   9.437,
+   54.794
+  ],
+  "Ludwigsburg": [
+   9.192,
+   48.894
+  ],
+  "Tübingen": [
+   9.057,
+   48.521
+  ],
+  "Konstanz": [
+   9.175,
+   47.66
+  ],
+  "Marburg": [
+   8.771,
+   50.81
+  ],
+  "Bamberg": [
+   10.902,
+   49.898
+  ],
+  "Bayreuth": [
+   11.578,
+   49.946
+  ],
+  "Passau": [
+   13.461,
+   48.575
+  ],
+  "Weimar": [
+   11.329,
+   50.979
+  ],
+  "Lüneburg": [
+   10.414,
+   53.252
+  ],
+  "Celle": [
+   10.081,
+   52.625
+  ],
+  "Baden-Baden": [
+   8.24,
+   48.762
+  ],
+  "Wiesloch": [
+   8.698,
+   49.294
+  ],
+  "Sinsheim": [
+   8.879,
+   49.253
+  ],
+  "Schwerte": [
+   7.565,
+   51.444
+  ],
+  "Willich": [
+   6.549,
+   51.263
+  ],
+  "Bad Kissingen": [
+   10.075,
+   50.199
+  ],
+  "Weikersheim": [
+   9.896,
+   49.479
+  ],
+  "Polling": [
+   11.136,
+   47.811
+  ],
+  "Groitzsch": [
+   12.283,
+   51.155
+  ],
+  "Fürstenfeldbruck": [
+   11.255,
+   48.178
+  ],
+  "Flörsheim am Main": [
+   8.428,
+   50.013
+  ],
+  "Stadtbergen": [
+   10.845,
+   48.364
+  ],
+  "Garmisch-Partenkirchen": [
+   11.096,
+   47.492
+  ],
+  "Rosenheim": [
+   12.122,
+   47.857
+  ],
+  "Kempten (Allgäu)": [
+   10.314,
+   47.727
+  ],
+  "Landshut": [
+   12.152,
+   48.537
+  ],
+  "Freising": [
+   11.749,
+   48.403
+  ],
+  "Erding": [
+   11.907,
+   48.306
+  ],
+  "Dachau": [
+   11.434,
+   48.26
+  ],
+  "Starnberg": [
+   11.341,
+   47.998
+  ],
+  "Meerbusch": [
+   6.692,
+   51.258
+  ],
+  "Hilden": [
+   6.931,
+   51.169
+  ],
+  "Kaarst": [
+   6.617,
+   51.229
+  ],
+  "Mettmann": [
+   6.975,
+   51.25
+  ],
+  "Langenfeld": [
+   6.95,
+   51.108
+  ],
+  "Bad Homburg vor der Höhe": [
+   8.618,
+   50.226
+  ],
+  "Eschborn": [
+   8.57,
+   50.143
+  ],
+  "Oberursel (Taunus)": [
+   8.576,
+   50.203
+  ],
+  "Kronberg im Taunus": [
+   8.509,
+   50.181
+  ],
+  "Bad Soden am Taunus": [
+   8.505,
+   50.143
+  ],
+  "Rüsselsheim am Main": [
+   8.411,
+   49.995
+  ],
+  "Neu-Isenburg": [
+   8.697,
+   50.05
+  ],
+  "Görlitz": [
+   14.987,
+   51.153
+  ],
+  "Bautzen": [
+   14.424,
+   51.181
+  ],
+  "Meißen": [
+   13.474,
+   51.164
+  ],
+  "Freiberg": [
+   13.343,
+   50.912
+  ],
+  "Plauen": [
+   12.137,
+   50.495
+  ],
+  "Stralsund": [
+   13.082,
+   54.309
+  ],
+  "Greifswald": [
+   13.381,
+   54.096
+  ],
+  "Wismar": [
+   11.465,
+   53.893
+  ],
+  "Frankfurt (Oder)": [
+   14.551,
+   52.347
+  ],
+  "Brandenburg an der Havel": [
+   12.532,
+   52.412
+  ],
+  "Halle": [
+   11.97,
+   51.483
+  ],
+  "Freiburg": [
+   7.842,
+   47.999
+  ],
+  "Ludwigshafen": [
+   8.445,
+   49.477
+  ],
+  "Offenbach": [
+   8.776,
+   50.096
+  ],
+  "Frankfurt": [
+   8.682,
+   50.11
+  ],
+  "Neuschwanstein": [
+   10.75,
+   47.558
+  ],
+  "Füssen": [
+   10.7,
+   47.57
+  ],
+  "Hohenschwangau": [
+   10.737,
+   47.556
+  ],
+  "Lindau (Bodensee)": [
+   9.684,
+   47.546
+  ],
+  "Friedrichshafen": [
+   9.479,
+   47.65
+  ],
+  "Bad Nauheim": [
+   8.738,
+   50.364
+  ],
+  "Bad Ems": [
+   7.715,
+   50.335
+  ],
+  "Rothenburg ob der Tauber": [
+   10.179,
+   49.377
+  ],
+  "Quedlinburg": [
+   11.147,
+   51.789
+  ],
+  "Wernigerode": [
+   10.785,
+   51.835
+  ]
+ }
+}

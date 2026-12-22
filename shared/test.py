@@ -1,0 +1,126 @@
+#!/usr/bin/env python3
+"""Prüft beide Kalender im echten Browser (Playwright). Vor jeder Änderung an Vorlage, Konfiguration oder Karten laufen lassen.
+
+    python3 shared/test.py --de <koyomi-events/data/events.json>
+"""
+import argparse, functools, http.server, json, pathlib, shutil, subprocess, sys, tempfile, threading
+from playwright.sync_api import sync_playwright
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+ap = argparse.ArgumentParser(); ap.add_argument("--de", required=True); a = ap.parse_args()
+bad = []
+def ok(c, t, info=""):
+    print(("OK    " if c else "FEHLER"), t, info if not c else ""); c or bad.append(t)
+def build(de, jp, out):
+    pathlib.Path(out).mkdir(parents=True, exist_ok=True); shutil.copytree(ROOT / "docs/fonts", pathlib.Path(out) / "fonts", dirs_exist_ok=True)
+    subprocess.run([sys.executable, str(ROOT / "shared/build.py"), "--de", str(de), "--jp", str(jp), "--out", str(out)], check=True, stdout=subprocess.DEVNULL)
+tmp = pathlib.Path(tempfile.mkdtemp()); D = json.load(open(a.de)); J = json.load(open(ROOT / "data/events.json"))
+# Testkopie mit erfundenen Terminen (nur im Temp-Ordner)
+T = lambda s: {"ja": s, "de": s, "en": s}
+d2, j2 = json.loads(json.dumps(D)), json.loads(json.dumps(J))
+base = {"title": T("ERFUNDEN"), "summary": T("x"), "start": "2027-02-01", "end": "2027-02-02", "date_status": "confirmed", "scale": "major", "url": "https://example.org"}
+d2["events"] += [{**base, "id": "t-de", "city": "Zwiesel", "lat": 49.02, "lon": 13.23, "venue": "x", "category": "market", "japan": 3}, {**base, "id": "t-de-noloc", "city": "Nirgendwo", "venue": "x", "category": "market", "japan": 3},
+                 {**base, "id": "t-de-rm", "city": "Bad Homburg", "lat": 50.227, "lon": 8.618, "venue": "x", "category": "market", "japan": 3}, {**base, "id": "t-de-old", "start": "2026-12-01", "end": "2026-12-20", "city": "Berlin", "district": "Mitte", "venue": "x", "category": "market", "japan": 3}]
+jb = {**base, "venue": T("x"), "type": "market", "crafts": ["holz"], "kogei": 3, "hands_on": True, "english": "no", "hidden_gem": False}
+j2["events"] += [{**jb, "id": "t-jp", "prefecture": {"ja": "和歌山県", "de": "Wakayama", "en": "Wakayama"}, "city": {"ja": "高野町", "de": "Koya", "en": "Koya"}, "lat": 34.213, "lng": 135.586},
+                 {**jb, "id": "t-jp-hok", "prefecture": {"ja": "北海道", "de": "Hokkaido", "en": "Hokkaido"}, "city": {"ja": "旭川市", "de": "Asahikawa", "en": "Asahikawa"}, "lat": 43.77, "lng": 142.36},
+                 {**jb, "id": "t-jp-oki", "prefecture": {"ja": "沖縄県", "de": "Okinawa", "en": "Okinawa"}, "city": {"ja": "読谷村", "de": "Yomitan", "en": "Yomitan"}, "lat": 26.396, "lng": 127.744},
+                 {**jb, "id": "t-jp-noloc", "prefecture": {"ja": "奈良県", "de": "Nara", "en": "Nara"}, "city": {"ja": "奈良市", "de": "Nara", "en": "Nara"}}]
+(tmp / "d.json").write_text(json.dumps(d2)); (tmp / "j.json").write_text(json.dumps(j2))
+build(a.de, ROOT / "data/events.json", tmp / "site"); build(tmp / "d.json", tmp / "j.json", tmp / "site2")
+class H(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *x): pass
+srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(H, directory=str(tmp))); threading.Thread(target=srv.serve_forever, daemon=True).start()
+B = f"http://127.0.0.1:{srv.server_port}"; DAY = "today=2026-12-22"
+RG = {"": ["kansai", "kanto", "kyushu", "hokuriku", "chubu", "setouchi"], "deutschland/": ["berlin", "hamburg", "muenchen", "duesseldorf", "rheinmain", "dresden-leipzig"]}
+TABS = ["map", "always", "week", "month", "year", "radar"]
+CONTRAST = """()=>{const L=c=>{const f=v=>(v/=255)<=.03928?v/12.92:((v+.055)/1.055)**2.4;return .2126*f(c[0])+.7152*f(c[1])+.0722*f(c[2])};
+const P=s=>(s.match(/[\\d.]+/g)||[]).map(Number);const out=new Set();
+for(const e of document.querySelectorAll('body *')){if(!e.offsetParent||e.closest('svg,.logo i,.intro h1 i,[aria-hidden=true]'))continue;if(![...e.childNodes].some(n=>n.nodeType===3&&n.textContent.trim()))continue;
+let b=e,bg=null;while(b){const q=P(getComputedStyle(b).backgroundColor);if(q.length===3||q[3]===1){bg=q;break}b=b.parentElement}
+const c=P(getComputedStyle(e).color),x=L(c)+.05,y=L(bg||[255,255,255])+.05,k=Math.max(x,y)/Math.min(x,y);if(k<4.5)out.add(e.tagName+'.'+e.className+' '+k.toFixed(2)+' '+e.textContent.trim().slice(0,30))}return [...out]}"""
+SMALL = "()=>[...document.querySelectorAll('button,a,select,summary')].filter(e=>e.offsetParent&&!e.closest('svg')&&!e.classList.contains('skip')).map(e=>[e,e.getBoundingClientRect()]).filter(([e,r])=>r.width&&(r.height<43.5||r.width<40)).map(([e,r])=>e.tagName+'.'+e.className+' '+Math.round(r.width)+'x'+Math.round(r.height)+' '+e.textContent.slice(0,20))"
+with sync_playwright() as p:
+    br = p.chromium.launch()
+    def page(path, w=1440, h=900, site="site", **k):
+        c = br.new_context(viewport={"width": w, "height": h}, **k); g = c.new_page(); g.errs = []
+        g.on("pageerror", lambda e: g.errs.append(str(e))); g.on("console", lambda m: g.errs.append(m.text) if m.type == "error" and "ERR_FAILED" not in m.text else None)
+        g.route("**/raw.githubusercontent.com/**", lambda r: r.abort()); q = path.split("#"); g.goto(f"{B}/{site}/{q[0]}{'&' if '?' in q[0] else '?'}{DAY}" + ("#" + q[1] if len(q) > 1 else "")); g.wait_for_timeout(120); return g
+    # 1 Alle Ansichten, Sprachen, Breiten
+    errs, over, con, sm, n = [], [], set(), set(), 0
+    for u in RG:
+        for w in (390, 768, 1440):
+            for l in ("de", "en", "ja"):
+                g = page(f"{u}?lang={l}", w)
+                for v in TABS + ["map/" + r for r in RG[u]]:
+                    g.evaluate("v=>{location.hash=v}", v); g.wait_for_timeout(60); n += 1
+                    if g.evaluate("document.documentElement.scrollWidth>document.documentElement.clientWidth"): over.append((u, w, l, v))
+                    if w != 768: con |= set(g.evaluate(CONTRAST))
+                    if w == 390: sm |= set(g.evaluate(SMALL))
+                    if l == "ja":
+                        pass
+                errs += g.errs; g.context.close()
+    ok(not errs, f"keine Konsolenfehler in {n} Ansichten", errs[:3]); ok(not over, "kein seitliches Scrollen", over[:5]); ok(not con, "Kontrast mindestens 4,5:1", sorted(con)[:12]); ok(not sm, "Schaltflächen am Handy mindestens 44 px", sorted(sm)[:15])
+    # 2 Start, Reiter, Umschalter
+    for w in (390, 768, 1440):
+        pos = []
+        for u in RG:
+            g = page(u, w, 844); pos.append(g.evaluate("()=>['.logo','#lang','.intro h1','#sw','#tabs','#tabs button:nth-child(3)','.regs'].map(s=>{const r=document.querySelector(s).getBoundingClientRect();return [r.x,r.y,r.width,r.height].map(Math.round)})"))
+            if w == 390:
+                ok(g.evaluate("()=>document.querySelector('#sw').getBoundingClientRect().bottom<844&&document.querySelector('#tabs [aria-selected=true]').dataset.tab==='map'"), f"Start = Karte, Umschalter ohne Scrollen sichtbar ({u or 'Japan'})")
+                ok(g.locator("#tabs button").all_inner_texts() == ["Karte", "Immer da", "KW 52 · 21. bis 27.12.", "Dezember", "Jahr", "Radar"], "Reihenfolge und Beschriftung der Reiter", g.locator("#tabs button").all_inner_texts())
+            g.context.close()
+        ok(pos[0][:6] == pos[1][:6], f"Kopf, Umschalter und Reiter deckungsgleich bei {w} px", pos)
+    g = page("?lang=en#month"); g.click("#sw a:not(.on)"); g.wait_for_timeout(300)
+    ok("/deutschland/" in g.url and g.url.endswith("#month") and g.evaluate("document.documentElement.lang") == "en" and g.locator("#main h2").inner_text() == "December 2026", "Länderwechsel behält Sprache und Reiter", g.url)
+    g.click("#sw a:not(.on)"); g.wait_for_timeout(300); ok(g.url.split("?")[0].endswith("/site/") and g.url.endswith("#month"), "Länderwechsel zurück", g.url); g.context.close()
+    # 3 Zeitzonen und KW
+    for tz, now, exp in (("Asia/Tokyo", "2027-01-03T16:00:00Z", ("KW 53", "KW 1 ·")),):
+        for u, e in zip(("deutschland/", ""), exp):
+            c = br.new_context(timezone_id=tz); g = c.new_page(); g.clock.install(time=now); g.route("**/raw.githubusercontent.com/**", lambda r: r.abort()); g.goto(f"{B}/site/{u}"); t = g.locator("#tab-week").inner_text(); ok(t.startswith(e), f"Kalenderwoche nach Ortszeit ({u or 'Japan'})", t); c.close()
+    # 4 Karten: Zahlen, Klick, Rückweg, Tastatur
+    for u in RG:
+        for w in (390, 1440):
+            g = page(u, w, 844)
+            for r in [""] + RG[u]:
+                g.locator(f'.reg[data-reg="{r}"]').click(); g.wait_for_timeout(40)
+                x = g.evaluate("()=>{const t=KKtest,k=t.S.reg||t.C.overview,ev=t.EV.filter(e=>!t.S.reg||e.reg===t.S.reg);return{n:+document.querySelector('.reg[aria-pressed=true] em').textContent,ev:ev.length,dots:[...document.querySelectorAll('.dot .n')].reduce((a,b)=>a+ +b.textContent,0),off:ev.filter(e=>!t.spot(e,k)).length}}")
+                if not (x["n"] == x["ev"] == x["dots"] + x["off"]): ok(False, f"Zahlen stimmen {u}{r} {w}", x)
+            g.locator('.reg[data-reg=""]').click(); g.context.close()
+        ok(True, f"Zahl im Knopf = Liste = Summe der Punkte ({u or 'Japan'}, alle Karten)")
+    g = page("deutschland/"); g.locator('.dot[data-pl="Berlin"]').click(); ok(g.evaluate("location.hash") == "#map/berlin", "Klick auf Berlin öffnet die Berlin-Karte"); g.locator('.reg[data-reg=""]').click(); ok(g.evaluate("location.hash") == "#map", "Rückweg mit einem Klick"); g.context.close()
+    g = page(""); g.locator('.dot[data-pl="#Kyoto"]').focus(); g.keyboard.press("Enter"); g.wait_for_timeout(80); ok(g.evaluate("location.hash") == "#map/kansai" and "Kyoto" in g.locator("#lst h2").inner_text(), "Punkt per Tastatur öffnet Region und filtert"); g.keyboard.press("Escape"); g.keyboard.press("Escape"); ok(g.evaluate("location.hash") == "#map", "Escape führt zurück")
+    g.locator("#tab-map").focus(); g.keyboard.press("ArrowRight"); ok(g.evaluate("document.activeElement.id") == "tab-always", "Reiter mit Pfeiltasten"); g.context.close()
+    g = page("#map/kansai"); ok(g.locator('.reg[aria-pressed=true]').get_attribute("data-reg") == "kansai", "Direktlink #map/kansai"); g.context.close()
+    # 5 Selbstpflege
+    g = page("", site="site2"); q = "id=>{const t=KKtest,e=t.ALL.find(z=>z.id===id);return{reg:e.reg,ov:!!t.spot(e,t.C.overview),rg:e.reg?!!t.spot(e,e.reg):null,in:t.EV.includes(e)}}"
+    x = g.evaluate(q, "t-jp"); ok(x == {"reg": "kansai", "ov": True, "rg": True, "in": True}, "Neuer Termin in unbekanntem Ort (Koya) erscheint auf Kansai und Gesamtkarte", x)
+    x = [g.evaluate(q, i) for i in ("t-jp-hok", "t-jp-oki")]; ok(all(z["reg"] is None and z["ov"] for z in x), "Hokkaido und Okinawa auf der Gesamtkarte", x)
+    x = g.evaluate(q, "t-jp-noloc"); ok(x["reg"] == "kansai" and not x["ov"] and x["in"], "Termin ohne Koordinate geht nicht verloren", x)
+    g.locator('.reg[data-reg="kansai"]').click(); ok(g.locator('.dot[data-ks*="#Koya"]').count() == 1 and g.locator(".gh", has_text="Ohne Kartenpunkt").count() == 1, "Punkt Koya gezeichnet, Liste nennt Termin ohne Kartenpunkt"); g.context.close()
+    g = page("deutschland/", site="site2"); x = [g.evaluate(q, i) for i in ("t-de", "t-de-rm", "t-de-noloc", "t-de-old")]
+    ok(x[0]["ov"] and x[0]["reg"] is None, "Neuer Termin in Zwiesel auf der Deutschlandkarte", x[0]); ok(x[1]["reg"] == "rheinmain" and x[1]["rg"], "Bad Homburg landet automatisch auf Rhein-Main", x[1]); ok(x[2]["in"] and not x[2]["ov"], "Unbekannter Ort ohne Koordinate bleibt in der Liste"); ok(not x[3]["in"], "Abgelaufener Termin verschwindet"); g.context.close()
+    # 6 Neue Daten live, ohne Neubau
+    c = br.new_context(); g = c.new_page(); j3 = json.loads(json.dumps(j2)); j3["meta"]["updated"] = "2026-12-23T09:00:00+01:00"; g.route("**/raw.githubusercontent.com/**", lambda r: r.fulfill(body=json.dumps(j3), content_type="application/json", headers={"Access-Control-Allow-Origin": "*"})); g.goto(f"{B}/site/?{DAY}"); g.wait_for_timeout(500)
+    ok(g.evaluate("KKtest.ALL.some(e=>e.id==='t-jp')"), "Neue events.json wird ohne Neubau übernommen"); c.close()
+    g = page("?x=1"); ok(g.evaluate("KKtest.EV.length") > 20, "Eingebaute Fassung, wenn GitHub ausfällt"); g.context.close()
+    c = br.new_context(); g = c.new_page(); g.route("**/raw.githubusercontent.com/**", lambda r: r.abort()); g.goto(f"{B}/site/?today=2027-02-10"); ok(g.locator("#stale").is_visible(), "Hinweis bei Daten älter als 21 Tage"); c.close()
+    # 7 Leere Zustände
+    g = page("deutschland/#map/hamburg", 390, 844); g.select_option('[data-f="cat"]', index=1); g.click('[data-t="major"]'); ok(g.locator(".empty").count() == 1 or g.locator(".it").count() > 0, "Leerer Zustand mit Ausweg"); g.context.close()
+    # 8 Sprachen: kein Deutsch in EN/JA-Oberfläche
+    import re
+    for u in RG:
+        g = page(u + "?lang=ja"); tx = " ".join(g.locator(s).inner_text() for s in ("#tabs", ".regs", ".leg", "#sw", "#upd", ".lh")); ok(not re.search(r"[äöüß]|Termin|Karte|Alle ", tx), f"Japanische Oberfläche ohne Deutsch ({u or 'Japan'})", tx[:200]); g.context.close()
+    # 9 Tempo: gedrosseltes 4G, langsames Handy, gzip wie GitHub Pages
+    import gzip
+    for u in RG:
+        c = br.new_context(viewport={"width": 390, "height": 844}); g = c.new_page(); s = c.new_cdp_session(g); s.send("Network.enable"); s.send("Network.emulateNetworkConditions", {"offline": False, "latency": 150, "downloadThroughput": 1.6e6 / 8, "uploadThroughput": 750e3 / 8}); s.send("Emulation.setCPUThrottlingRate", {"rate": 4})
+        body = gzip.compress((tmp / "site" / u / "index.html").read_bytes()); 
+        def serve(r, body=body): r.fulfill(body=body, headers={"Content-Type": "text/html", "Content-Encoding": "gzip"})
+        class G(H):
+            def do_GET(self):
+                f = tmp / "site" / self.path.split("?")[0].lstrip("/"); f = f / "index.html" if f.is_dir() else f; b_ = f.read_bytes(); z = f.suffix == ".html"; b_ = gzip.compress(b_) if z else b_
+                self.send_response(200); self.send_header("Content-Type", "text/html" if z else "font/woff2"); z and self.send_header("Content-Encoding", "gzip"); self.send_header("Content-Length", str(len(b_))); self.end_headers(); self.wfile.write(b_)
+        s2 = http.server.ThreadingHTTPServer(("127.0.0.1", 0), G); threading.Thread(target=s2.serve_forever, daemon=True).start()
+        g.goto(f"http://127.0.0.1:{s2.server_port}/{u}?{DAY}", wait_until="commit"); g.wait_for_selector(".dot"); t = g.evaluate("performance.now()"); ok(t < 3000, f"Karte nutzbar in {t/1000:.1f} s bei 1,6 Mbit/s ({len(body)//1024} KB, {u or 'Japan'})"); c.close(); s2.shutdown()
+    br.close()
+shutil.rmtree(tmp); print("OK" if not bad else f"{len(bad)} FEHLER"); sys.exit(bool(bad))

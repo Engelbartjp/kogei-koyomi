@@ -24,6 +24,54 @@
         "de": "Vom Jahreswechsel in den Frühling: das erste Schmieden in Seki am 2. Januar, das Frühlingsfest in Takayama und Handwerk in Hotelzimmern in Kyoto.",
         "en": "From New Year into spring: the first forging in Seki on 2 January, the Takayama spring festival and crafts in hotel rooms in Kyoto."
       }
+    },
+    "2026-12-21": {
+      "picks": [
+        "kitano-shimai-tenjin-2026",
+        "aoyama-the-master-kyoyaki-2026",
+        "imari-candle-christmas-2026"
+      ],
+      "note": {
+        "ja": "年の瀬の市と手仕事。25日は北野天満宮の終い天神。",
+        "de": "Jahresausklang: der letzte Tenjin-Markt in Kyoto am 25., Kyoto-Keramik in Tokyo und Kerzenlicht im Porzellanort Imari.",
+        "en": "Year's end: the last Tenjin market in Kyoto on the 25th, Kyoto ware in Tokyo and candlelight in the porcelain town of Imari."
+      }
+    },
+    "2026-12-28": {
+      "picks": [
+        "seki-uchizome-2027",
+        "takefu-hatsuuchi-2027",
+        "ibaraki-touki-kasama-daigakko-10"
+      ],
+      "note": {
+        "ja": "新年は鍛冶の打ち初めから。関は2日、武生は元日。",
+        "de": "Das neue Jahr beginnt am Amboss: erstes Schmieden in Echizen an Neujahr und in Seki am 2. Januar.",
+        "en": "The new year starts at the anvil: first forging in Echizen on New Year's Day and in Seki on 2 January."
+      }
+    },
+    "2027-01-04": {
+      "picks": [
+        "tokyo-dento-kogeihin-ten-70",
+        "kogeikan-design-chronicle",
+        "takumi-gallery-oshogatsu-2026"
+      ],
+      "note": {
+        "ja": "新宿で東京の伝統工芸品展。金沢の工芸館の展覧会は11日まで。",
+        "de": "In Tokyo zeigen Handwerker der Stadt ihre Arbeit, in Kanazawa endet am 11. Januar die Design-Ausstellung.",
+        "en": "Tokyo's craftspeople show their work, and the design exhibition in Kanazawa ends on 11 January."
+      }
+    },
+    "2027-01-11": {
+      "picks": [
+        "ceramics-japan-gifu-2026",
+        "mingeikan-yanagi-shushu-2027",
+        "takumi-gallery-oshogatsu-2026"
+      ],
+      "note": {
+        "ja": "多治見のセラミックス・ジャパンは17日まで。",
+        "de": "Letzte Tage für die Keramik-Ausstellung in Tajimi (bis 17. Januar), dazu Yanagis Sammlung im Mingeikan.",
+        "en": "Last days of the ceramics exhibition in Tajimi (until 17 January), plus Yanagi's collection at the Mingeikan."
+      }
     }
   },
   "events": [
@@ -5454,7 +5502,12 @@
         "keramik"
       ],
       "url": "https://ja.kyoto.travel/event/single.php?event_id=9231",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-15",
+      "prefecture": {
+        "ja": "京都府",
+        "de": "Kyoto",
+        "en": "Kyoto"
+      }
     },
     {
       "id": "kitano-tenjin-ichi",
@@ -5482,7 +5535,12 @@
         "textil"
       ],
       "url": "https://kitanotenmangu.or.jp/",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-15",
+      "prefecture": {
+        "ja": "京都府",
+        "de": "Kyoto",
+        "en": "Kyoto"
+      }
     },
     {
       "id": "kamigamo-tezukuri-ichi",
@@ -5510,7 +5568,12 @@
         "holz"
       ],
       "url": "https://ja.kyoto.travel/event/single.php?event_id=9217",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-15",
+      "prefecture": {
+        "ja": "京都府",
+        "de": "Kyoto",
+        "en": "Kyoto"
+      }
     },
     {
       "id": "hyakumanben-tezukuri-ichi",
@@ -5537,7 +5600,12 @@
         "keramik"
       ],
       "url": "http://www.tedukuri-ichi.com/",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-15",
+      "prefecture": {
+        "ja": "京都府",
+        "de": "Kyoto",
+        "en": "Kyoto"
+      }
     },
     {
       "id": "umekoji-tezukuri-ichi",
@@ -5563,7 +5631,12 @@
         "kogei_kunst"
       ],
       "url": "https://ja.kyoto.travel/event/single.php?event_id=9249",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-15",
+      "prefecture": {
+        "ja": "京都府",
+        "de": "Kyoto",
+        "en": "Kyoto"
+      }
     },
     {
       "id": "seki-koshiki-tanren",
@@ -5590,7 +5663,12 @@
         "metall"
       ],
       "url": "https://www.kankou-gifu.jp/spot/detail_4962.html",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-15",
+      "prefecture": {
+        "ja": "岐阜県",
+        "de": "Gifu",
+        "en": "Gifu"
+      }
     },
     {
       "id": "oedo-kotto-ichi",
@@ -5618,7 +5696,12 @@
         "textil"
       ],
       "url": "https://www.antique-market.jp/",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-15",
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo",
+        "en": "Tokyo"
+      }
     },
     {
       "id": "zoshigaya-tezukuriichi",
@@ -5647,7 +5730,665 @@
         "kogei_kunst"
       ],
       "url": "https://livejapan.com/ja/in-tokyo/in-pref-tokyo/in-ikebukuro/article-a0000090/",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-15",
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo",
+        "en": "Tokyo"
+      }
+    }
+  ],
+  "permanent": [
+    {
+      "id": "kyoto-museum-crafts",
+      "title": {
+        "ja": "京都伝統産業ミュージアム",
+        "de": "Kyoto Museum of Crafts and Design",
+        "en": "Kyoto Museum of Crafts and Design"
+      },
+      "prefecture": {
+        "ja": "京都府",
+        "de": "Kyoto",
+        "en": "Kyoto"
+      },
+      "city": {
+        "ja": "京都市",
+        "de": "Kyoto",
+        "en": "Kyoto"
+      },
+      "crafts": [
+        "kogei_kunst",
+        "textil",
+        "keramik",
+        "lack"
+      ],
+      "summary": {
+        "ja": "京都の伝統産業74品目を常設展示。日替わりで職人の実演も。",
+        "de": "Dauerausstellung zu 74 traditionellen Gewerken Kyotos. An vielen Tagen führt ein Handwerker seine Arbeit vor, das Gewerk wechselt.",
+        "en": "Permanent display of 74 traditional Kyoto crafts. On many days a craftsperson demonstrates; the craft changes."
+      },
+      "hours": {
+        "ja": "休館日と実演日は公式カレンダーで確認",
+        "de": "Öffnungstage und Vorführungen im Kalender der Website",
+        "en": "See the website calendar for opening days and demonstrations"
+      },
+      "address": "京都市左京区岡崎成勝寺町9-1 みやこめっせ地下1階",
+      "hands_on": false,
+      "url": "https://kmtc.jp/",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "takenaka-carpentry",
+      "title": {
+        "ja": "竹中大工道具館",
+        "de": "Takenaka-Museum für Zimmermannswerkzeug",
+        "en": "Takenaka Carpentry Tools Museum"
+      },
+      "prefecture": {
+        "ja": "兵庫県",
+        "de": "Hyogo",
+        "en": "Hyogo"
+      },
+      "city": {
+        "ja": "神戸市",
+        "de": "Kobe",
+        "en": "Kobe"
+      },
+      "crafts": [
+        "zimmerei",
+        "holz"
+      ],
+      "summary": {
+        "ja": "日本で唯一の大工道具の博物館。木工室のワークショップも。新神戸駅から徒歩約3分。",
+        "de": "Japans einziges Museum für Zimmermannswerkzeug, mit Workshops in der eigenen Holzwerkstatt. Drei Minuten zu Fuß vom Bahnhof Shin-Kobe.",
+        "en": "Japan's only museum of carpentry tools, with workshops in its own woodworking room. Three minutes on foot from Shin-Kobe Station."
+      },
+      "hours": {
+        "ja": "9:30〜16:30、月曜休館。2026年12月26日〜2027年1月4日休館",
+        "de": "9:30 bis 16:30 Uhr, montags geschlossen. Vom 26.12.2026 bis 4.1.2027 geschlossen",
+        "en": "9:30 to 16:30, closed Mondays. Closed 26 Dec 2026 to 4 Jan 2027"
+      },
+      "address": "神戸市中央区熊内町7-5-1",
+      "hands_on": true,
+      "url": "https://www.dougukan.jp/information",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "shigaraki-togei-no-mori",
+      "title": {
+        "ja": "滋賀県立陶芸の森",
+        "de": "Keramikpark Shigaraki",
+        "en": "Shigaraki Ceramic Cultural Park"
+      },
+      "prefecture": {
+        "ja": "滋賀県",
+        "de": "Shiga",
+        "en": "Shiga"
+      },
+      "city": {
+        "ja": "甲賀市信楽",
+        "de": "Shigaraki",
+        "en": "Shigaraki"
+      },
+      "crafts": [
+        "keramik"
+      ],
+      "summary": {
+        "ja": "やきものの里・信楽にある公園。野外作品、陶芸館、産業展示館、アーティストの制作拠点。",
+        "de": "Park im Töpferort Shigaraki mit Skulpturen im Freien, Keramikmuseum, Verkaufsausstellung und Ateliers für Gastkünstler.",
+        "en": "Park in the pottery town of Shigaraki with outdoor works, a ceramics museum, an industry hall and artist studios."
+      },
+      "hours": {
+        "ja": "9:30〜17:00、月曜休園。入園無料。陶芸館は有料、冬季休館あり",
+        "de": "9:30 bis 17 Uhr, montags geschlossen. Park kostenlos, das Museum kostet Eintritt und hat Winterpause",
+        "en": "9:30 to 17:00, closed Mondays. Park free; museum charges admission and closes in winter"
+      },
+      "address": "滋賀県甲賀市信楽町勅旨2188-7",
+      "hands_on": false,
+      "url": "https://www.sccp.jp/guide/open-hour/",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "sakai-denshokan",
+      "title": {
+        "ja": "堺伝匠館",
+        "de": "Sakai Denshokan: Messer und Handwerk",
+        "en": "Sakai Denshokan: knives and crafts"
+      },
+      "prefecture": {
+        "ja": "大阪府",
+        "de": "Osaka",
+        "en": "Osaka"
+      },
+      "city": {
+        "ja": "堺市",
+        "de": "Sakai",
+        "en": "Sakai"
+      },
+      "crafts": [
+        "klingen",
+        "textil"
+      ],
+      "summary": {
+        "ja": "堺の包丁、注染手ぬぐい、線香、手すき昆布などを一堂に。",
+        "de": "Messer aus Sakai in großer Auswahl, dazu gefärbte Tenugui-Tücher, Räucherstäbchen und weitere Handwerksprodukte der Stadt.",
+        "en": "A wide choice of Sakai knives, plus dyed tenugui cloths, incense and other local crafts."
+      },
+      "hours": {
+        "ja": "10:00〜17:00、第3火曜休館。入館無料",
+        "de": "10 bis 17 Uhr, am dritten Dienstag geschlossen. Eintritt frei",
+        "en": "10:00 to 17:00, closed on the third Tuesday. Free admission"
+      },
+      "address": "堺市堺区材木町西1-1-30",
+      "hands_on": false,
+      "url": "https://www.sakaidensan.jp/",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "nihon-mingeikan",
+      "title": {
+        "ja": "日本民藝館",
+        "de": "Japanisches Volkskunstmuseum Mingeikan",
+        "en": "The Japan Folk Crafts Museum (Mingeikan)"
+      },
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo",
+        "en": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都目黒区",
+        "de": "Tokyo, Meguro",
+        "en": "Tokyo, Meguro"
+      },
+      "crafts": [
+        "mingei",
+        "keramik",
+        "textil"
+      ],
+      "summary": {
+        "ja": "柳宗悦が始めた民藝運動の本拠。各地の手仕事を企画展で紹介。",
+        "de": "Das Stammhaus der Mingei-Bewegung von Yanagi Soetsu. Wechselnde Ausstellungen zeigen Alltagshandwerk aus allen Regionen.",
+        "en": "The home of Yanagi Soetsu's mingei movement. Changing exhibitions show everyday craft from every region."
+      },
+      "hours": {
+        "ja": "10:00〜17:00、月曜休館。展示替え期間は休館",
+        "de": "10 bis 17 Uhr, montags geschlossen. Zwischen den Ausstellungen geschlossen",
+        "en": "10:00 to 17:00, closed Mondays and between exhibitions"
+      },
+      "address": "東京都目黒区駒場4-3-33",
+      "hands_on": false,
+      "url": "https://mingeikan.or.jp/information/admission/",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "aoyama-square",
+      "title": {
+        "ja": "伝統工芸 青山スクエア",
+        "de": "Traditional Crafts Aoyama Square",
+        "en": "Japan Traditional Crafts Aoyama Square"
+      },
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo",
+        "en": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都港区",
+        "de": "Tokyo, Minato",
+        "en": "Tokyo, Minato"
+      },
+      "crafts": [
+        "kogei_kunst",
+        "keramik",
+        "lack",
+        "textil",
+        "holz"
+      ],
+      "summary": {
+        "ja": "国指定の伝統的工芸品約130品目を展示販売。職人の実演や体験も。",
+        "de": "Schauraum und Laden für rund 130 staatlich anerkannte Handwerke. Oft führen Handwerker ihre Arbeit vor, zeitweise mit Mitmachangebot.",
+        "en": "Gallery and shop for about 130 state-recognised crafts, often with demonstrations and sometimes hands-on sessions."
+      },
+      "hours": {
+        "ja": "11:00〜19:00、年末年始を除き無休",
+        "de": "11 bis 19 Uhr, täglich außer über Neujahr",
+        "en": "11:00 to 19:00, daily except over New Year"
+      },
+      "address": "東京都港区赤坂8-1-22 1F",
+      "hands_on": true,
+      "url": "https://kougeihin.jp/aoyama/",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "mashiko-museum",
+      "title": {
+        "ja": "益子陶芸美術館",
+        "de": "Keramikmuseum Mashiko",
+        "en": "Mashiko Museum of Ceramic Art"
+      },
+      "prefecture": {
+        "ja": "栃木県",
+        "de": "Tochigi",
+        "en": "Tochigi"
+      },
+      "city": {
+        "ja": "益子町",
+        "de": "Mashiko",
+        "en": "Mashiko"
+      },
+      "crafts": [
+        "keramik",
+        "mingei"
+      ],
+      "summary": {
+        "ja": "益子焼と旧濱田庄司邸。やきものの町歩きの出発点に。",
+        "de": "Mashiko-Keramik und das frühere Wohnhaus von Hamada Shoji. Guter Startpunkt für einen Rundgang durch den Töpferort.",
+        "en": "Mashiko ware and the former home of Hamada Shoji. A good starting point for exploring the pottery town."
+      },
+      "hours": {
+        "ja": "9:30〜17:00（12月〜1月は16:30まで）、月曜休館。展示替え休館あり",
+        "de": "9:30 bis 17 Uhr (Dezember und Januar bis 16:30 Uhr), montags geschlossen, zeitweise Umbaupausen",
+        "en": "9:30 to 17:00 (until 16:30 in Dec and Jan), closed Mondays and during changeovers"
+      },
+      "address": "栃木県芳賀郡益子町",
+      "hands_on": false,
+      "url": "https://www.mashiko-museum.jp/information/",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "kyushu-ceramic-museum",
+      "title": {
+        "ja": "佐賀県立九州陶磁文化館",
+        "de": "Keramikmuseum Kyushu in Arita",
+        "en": "The Kyushu Ceramic Museum"
+      },
+      "prefecture": {
+        "ja": "佐賀県",
+        "de": "Saga",
+        "en": "Saga"
+      },
+      "city": {
+        "ja": "有田町",
+        "de": "Arita",
+        "en": "Arita"
+      },
+      "crafts": [
+        "porzellan",
+        "keramik"
+      ],
+      "summary": {
+        "ja": "有田焼をはじめ九州各地の陶磁器を古陶磁から現代まで無料で常設展示。",
+        "de": "Porzellan aus Arita und Keramik aus ganz Kyushu, von der Edo-Zeit bis heute. Die Dauerausstellung ist kostenlos.",
+        "en": "Arita porcelain and ceramics from all over Kyushu, from the Edo period to today. The permanent display is free."
+      },
+      "hours": {
+        "ja": "9:00〜17:00、月曜休館。12月29日〜1月3日休館",
+        "de": "9 bis 17 Uhr, montags geschlossen, 29.12. bis 3.1. geschlossen",
+        "en": "9:00 to 17:00, closed Mondays and 29 Dec to 3 Jan"
+      },
+      "address": "佐賀県西松浦郡有田町戸杓乙3100-1",
+      "hands_on": false,
+      "url": "https://saga-museum.jp/ceramic/information/",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "hakata-kogeikan",
+      "title": {
+        "ja": "はかた伝統工芸館",
+        "de": "Haus des Hakata-Handwerks",
+        "en": "Hakata Traditional Craft Center"
+      },
+      "prefecture": {
+        "ja": "福岡県",
+        "de": "Fukuoka",
+        "en": "Fukuoka"
+      },
+      "city": {
+        "ja": "福岡市",
+        "de": "Fukuoka",
+        "en": "Fukuoka"
+      },
+      "crafts": [
+        "textil",
+        "puppen"
+      ],
+      "summary": {
+        "ja": "博多織や博多人形などを紹介。作家展や体験教室（有料）も。",
+        "de": "Hakata-Weberei, Hakata-Puppen und weiteres Handwerk der Stadt, dazu wechselnde Werkschauen und kostenpflichtige Kurse. Nahe Bahnhof Hakata.",
+        "en": "Hakata weaving, Hakata dolls and other local crafts, with changing shows and paid classes. Near Hakata Station."
+      },
+      "hours": {
+        "ja": "10:00〜18:00、水曜休館。12月29日〜1月3日休館。入館無料",
+        "de": "10 bis 18 Uhr, mittwochs und 29.12. bis 3.1. geschlossen. Eintritt frei",
+        "en": "10:00 to 18:00, closed Wednesdays and 29 Dec to 3 Jan. Free admission"
+      },
+      "address": "福岡市博多区博多駅前1-23-2 1階",
+      "hands_on": true,
+      "url": "https://hakata-dentou-kougeikan.jp/guide/",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "national-crafts-museum",
+      "title": {
+        "ja": "国立工芸館",
+        "de": "Nationales Kunsthandwerksmuseum",
+        "en": "National Crafts Museum"
+      },
+      "prefecture": {
+        "ja": "石川県",
+        "de": "Ishikawa",
+        "en": "Ishikawa"
+      },
+      "city": {
+        "ja": "金沢市",
+        "de": "Kanazawa",
+        "en": "Kanazawa"
+      },
+      "crafts": [
+        "kogei_kunst",
+        "keramik",
+        "lack",
+        "metall"
+      ],
+      "summary": {
+        "ja": "工芸とデザインを専門とする国立美術館。明治期の歴史的建物を移築活用。",
+        "de": "Das staatliche Museum für Kunsthandwerk und Design, in versetzten Gebäuden der Meiji-Zeit nahe dem Garten Kenrokuen.",
+        "en": "The national museum for craft and design, in relocated Meiji-era buildings near Kenrokuen garden."
+      },
+      "hours": {
+        "ja": "9:30〜17:30、月曜休館。展示替え期間・年末年始休館",
+        "de": "9:30 bis 17:30 Uhr, montags geschlossen, ebenso zwischen Ausstellungen und über Neujahr",
+        "en": "9:30 to 17:30, closed Mondays, between exhibitions and over New Year"
+      },
+      "address": "石川県金沢市出羽町3-2",
+      "hands_on": false,
+      "url": "https://www.momat.go.jp/craft-museum/access",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "echizen-washi",
+      "title": {
+        "ja": "越前和紙の里",
+        "de": "Papierdorf Echizen",
+        "en": "Echizen Washi Village"
+      },
+      "prefecture": {
+        "ja": "福井県",
+        "de": "Fukui",
+        "en": "Fukui"
+      },
+      "city": {
+        "ja": "越前市",
+        "de": "Echizen",
+        "en": "Echizen"
+      },
+      "crafts": [
+        "papier"
+      ],
+      "summary": {
+        "ja": "職人の紙漉き見学、紙漉き体験、紙の文化博物館。",
+        "de": "Handwerkern beim Papierschöpfen zusehen, selbst einen Bogen schöpfen und im Papiermuseum die Geschichte dazu sehen.",
+        "en": "Watch papermakers at work, make a sheet yourself and see the history in the paper museum."
+      },
+      "hours": {
+        "ja": "9:30〜17:00、火曜休館。年末年始休館",
+        "de": "9:30 bis 17 Uhr, dienstags und über Neujahr geschlossen",
+        "en": "9:30 to 17:00, closed Tuesdays and over New Year"
+      },
+      "address": "福井県越前市新在家町11-12",
+      "hands_on": true,
+      "url": "https://www.echizenwashi.jp/paper-and-culture-museum/",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "suwada-open-factory",
+      "title": {
+        "ja": "SUWADA OPEN FACTORY（諏訪田製作所）",
+        "de": "Suwada Open Factory",
+        "en": "Suwada Open Factory"
+      },
+      "prefecture": {
+        "ja": "新潟県",
+        "de": "Niigata",
+        "en": "Niigata"
+      },
+      "city": {
+        "ja": "三条市",
+        "de": "Sanjo",
+        "en": "Sanjo"
+      },
+      "crafts": [
+        "klingen",
+        "metall"
+      ],
+      "summary": {
+        "ja": "爪切りで知られる刃物工場を予約なしで見学できる。",
+        "de": "Offene Fabrik des Nagelzangen-Herstellers Suwada. Du siehst den Schmieden ohne Anmeldung bei der Arbeit zu.",
+        "en": "The open factory of nail-nipper maker Suwada. Watch the smiths at work, no booking needed."
+      },
+      "hours": {
+        "ja": "見学は火〜土曜、祝日・年末年始休業。事前に公式サイトで確認",
+        "de": "Besichtigung Dienstag bis Samstag, nicht an Feiertagen und über Neujahr. Vorher auf der Website prüfen",
+        "en": "Factory view Tuesday to Saturday, not on public holidays or over New Year. Check the website first"
+      },
+      "address": "新潟県三条市",
+      "hands_on": false,
+      "url": "https://suwada.co.jp/about_ja/factory",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "inax-live-museum",
+      "title": {
+        "ja": "INAXライブミュージアム",
+        "de": "INAX Live Museum",
+        "en": "INAX Live Museum"
+      },
+      "prefecture": {
+        "ja": "愛知県",
+        "de": "Aichi",
+        "en": "Aichi"
+      },
+      "city": {
+        "ja": "常滑市",
+        "de": "Tokoname",
+        "en": "Tokoname"
+      },
+      "crafts": [
+        "keramik"
+      ],
+      "summary": {
+        "ja": "やきものの町・常滑で、窯のある資料館と世界のタイル博物館、タイルや土の体験教室。",
+        "de": "In der Töpferstadt Tokoname: altes Ofengebäude, Museum der Fliesen aus aller Welt und Kurse mit Ton und Fliesen.",
+        "en": "In the pottery town of Tokoname: a historic kiln building, a museum of world tiles and classes with clay and tiles."
+      },
+      "hours": {
+        "ja": "10:00〜17:00、水曜休館。2026年12月26日〜2027年1月4日休館。一般1,000円",
+        "de": "10 bis 17 Uhr, mittwochs geschlossen. Vom 26.12.2026 bis 4.1.2027 geschlossen. 1.000 Yen",
+        "en": "10:00 to 17:00, closed Wednesdays. Closed 26 Dec 2026 to 4 Jan 2027. 1,000 yen"
+      },
+      "address": "愛知県常滑市",
+      "hands_on": true,
+      "url": "https://livingculture.lixil.com/ilm/guide/",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "mosaic-tile-museum",
+      "title": {
+        "ja": "多治見市モザイクタイルミュージアム",
+        "de": "Mosaikfliesen-Museum Tajimi",
+        "en": "Mosaic Tile Museum Tajimi"
+      },
+      "prefecture": {
+        "ja": "岐阜県",
+        "de": "Gifu",
+        "en": "Gifu"
+      },
+      "city": {
+        "ja": "多治見市",
+        "de": "Tajimi",
+        "en": "Tajimi"
+      },
+      "crafts": [
+        "keramik"
+      ],
+      "summary": {
+        "ja": "モザイクタイル発祥の地・笠原にある、粘土山のような建物の博物館。",
+        "de": "Museum in Form eines Tonhügels, am Ursprungsort der glasierten Mosaikfliese. Mit über 10.000 Objekten.",
+        "en": "A museum shaped like a clay hill in the birthplace of glazed mosaic tile, with over 10,000 items."
+      },
+      "hours": {
+        "ja": "9:00〜17:00、月曜休館。12月28日〜1月4日休館。500円",
+        "de": "9 bis 17 Uhr, montags und 28.12. bis 4.1. geschlossen. 500 Yen",
+        "en": "9:00 to 17:00, closed Mondays and 28 Dec to 4 Jan. 500 yen"
+      },
+      "address": "岐阜県多治見市笠原町2082-5",
+      "hands_on": false,
+      "url": "https://www.mosaictile-museum.jp/guidance/",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "modern-ceramic-art-gifu",
+      "title": {
+        "ja": "岐阜県現代陶芸美術館",
+        "de": "Museum für moderne Keramik Gifu",
+        "en": "Museum of Modern Ceramic Art, Gifu"
+      },
+      "prefecture": {
+        "ja": "岐阜県",
+        "de": "Gifu",
+        "en": "Gifu"
+      },
+      "city": {
+        "ja": "多治見市",
+        "de": "Tajimi",
+        "en": "Tajimi"
+      },
+      "crafts": [
+        "keramik",
+        "kogei_kunst"
+      ],
+      "summary": {
+        "ja": "国内外の近現代陶芸を収集・展示。セラミックパークMINO内。",
+        "de": "Moderne und zeitgenössische Keramik aus Japan und der Welt, im Ceramics Park Mino.",
+        "en": "Modern and contemporary ceramics from Japan and abroad, in Ceramics Park Mino."
+      },
+      "hours": {
+        "ja": "10:00〜18:00、月曜休館。年末年始休館。コレクション展370円",
+        "de": "10 bis 18 Uhr, montags und über Neujahr geschlossen. Sammlung 370 Yen",
+        "en": "10:00 to 18:00, closed Mondays and over New Year. Collection 370 yen"
+      },
+      "address": "岐阜県多治見市東町4-2-5",
+      "hands_on": false,
+      "url": "https://www.cpm-gifu.jp/museum/access-facillity/visit",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "kurashiki-mingeikan",
+      "title": {
+        "ja": "倉敷民藝館",
+        "de": "Volkskunstmuseum Kurashiki",
+        "en": "Kurashiki Museum of Folkcraft"
+      },
+      "prefecture": {
+        "ja": "岡山県",
+        "de": "Okayama",
+        "en": "Okayama"
+      },
+      "city": {
+        "ja": "倉敷市",
+        "de": "Kurashiki",
+        "en": "Kurashiki"
+      },
+      "crafts": [
+        "mingei",
+        "keramik",
+        "glas"
+      ],
+      "summary": {
+        "ja": "日本で2番目の民藝館。約600点を部屋ごとのテーマで展示。",
+        "de": "Das zweitälteste Mingei-Museum Japans mit rund 600 Stücken, nach Räumen thematisch geordnet.",
+        "en": "Japan's second mingei museum, with around 600 pieces arranged by theme, room by room."
+      },
+      "hours": {
+        "ja": "10:00〜17:00、月曜休館。2027年1月25日〜29日冬季休館",
+        "de": "10 bis 17 Uhr, montags geschlossen. Winterpause 25. bis 29.1.2027",
+        "en": "10:00 to 17:00, closed Mondays. Winter break 25 to 29 Jan 2027"
+      },
+      "address": "岡山県倉敷市中央1-4-11",
+      "hands_on": false,
+      "url": "https://kurashiki-mingeikan.com/",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "fude-no-sato",
+      "title": {
+        "ja": "筆の里工房",
+        "de": "Pinselmuseum Fude-no-Sato Kobo",
+        "en": "Fude-no-Sato Kobo brush museum"
+      },
+      "prefecture": {
+        "ja": "広島県",
+        "de": "Hiroshima",
+        "en": "Hiroshima"
+      },
+      "city": {
+        "ja": "熊野町",
+        "de": "Kumano",
+        "en": "Kumano"
+      },
+      "crafts": [
+        "kalligrafie_werkzeug"
+      ],
+      "summary": {
+        "ja": "熊野筆の町の博物館。墨をすって筆を使う体験も。",
+        "de": "Museum in der Pinselstadt Kumano. Wer möchte, reibt selbst Tusche an und probiert die Pinsel aus.",
+        "en": "Museum in the brush-making town of Kumano. You can grind ink and try the brushes yourself."
+      },
+      "hours": {
+        "ja": "9:30〜17:00、月曜休館。年末年始休館。常設400円",
+        "de": "9:30 bis 17 Uhr, montags und über Neujahr geschlossen. Dauerausstellung 400 Yen",
+        "en": "9:30 to 17:00, closed Mondays and over New Year. Permanent display 400 yen"
+      },
+      "address": "広島県安芸郡熊野町中溝5-17-1",
+      "hands_on": true,
+      "url": "https://fude.or.jp/jp/guide/admission/",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "tobe-densan",
+      "title": {
+        "ja": "砥部焼伝統産業会館",
+        "de": "Haus der Tobe-Keramik",
+        "en": "Tobe Ware Traditional Industry Hall"
+      },
+      "prefecture": {
+        "ja": "愛媛県",
+        "de": "Ehime",
+        "en": "Ehime"
+      },
+      "city": {
+        "ja": "砥部町",
+        "de": "Tobe",
+        "en": "Tobe"
+      },
+      "crafts": [
+        "porzellan"
+      ],
+      "summary": {
+        "ja": "約250年続く砥部焼の歴史と作品を紹介。",
+        "de": "Geschichte und Stücke der Tobe-Keramik, die hier seit rund 250 Jahren entsteht.",
+        "en": "The history and works of Tobe ware, made here for around 250 years."
+      },
+      "hours": {
+        "ja": "9:00〜17:00、月曜休館。12月29日〜1月1日休館",
+        "de": "9 bis 17 Uhr, montags und 29.12. bis 1.1. geschlossen",
+        "en": "9:00 to 17:00, closed Mondays and 29 Dec to 1 Jan"
+      },
+      "address": "愛媛県伊予郡砥部町大南335",
+      "hands_on": false,
+      "url": "https://www.town.tobe.ehime.jp/soshikikarasagasu/shoukoukannkouka/kankou/9/552.html",
+      "last_checked": "2026-12-22"
     }
   ]
 }

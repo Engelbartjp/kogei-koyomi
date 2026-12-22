@@ -1,0 +1,515 @@
+{
+ "key": "jp",
+ "adapter": "kogei",
+ "tz": "Asia/Tokyo",
+ "updateDays": [
+  1,
+  15
+ ],
+ "overview": "japan",
+ "dataUrl": "https://raw.githubusercontent.com/Engelbartjp/kogei-koyomi/main/data/events.json",
+ "allName": {
+  "de": "Ganz Japan",
+  "en": "All of Japan",
+  "ja": "日本全体"
+ },
+ "title": {
+  "de": "Koyomi: Handwerkskalender für Japan · Craftkai",
+  "en": "Koyomi: craft calendar for Japan · Craftkai",
+  "ja": "暦 Koyomi：日本の工芸カレンダー · Craftkai"
+ },
+ "tagline": {
+  "de": "Handwerk in Japan erleben: Keramikmärkte, offene Werkstätten, Feste und Ausstellungen.",
+  "en": "Experience craft in Japan: pottery fairs, open workshops, festivals and exhibitions.",
+  "ja": "日本の手仕事に出会う。陶器市、オープンファクトリー、祭り、展覧会。"
+ },
+ "permTitle": {
+  "de": "Immer da: Handwerk in Japan",
+  "en": "Always on: craft in Japan",
+  "ja": "いつでも出会える日本の手仕事"
+ },
+ "permSub": {
+  "de": "Museen, offene Werkstätten und regelmäßige Märkte, die in jede Reise passen.",
+  "en": "Museums, open workshops and regular markets that fit any trip.",
+  "ja": "旅にいつでも組み込める、美術館、工房、定例の市。"
+ },
+ "regions": [
+  {
+   "k": "kansai",
+   "name": {
+    "de": "Kyoto & Osaka",
+    "en": "Kyoto & Osaka",
+    "ja": "京都・大阪"
+   },
+   "sub": {
+    "de": "Kansai",
+    "en": "Kansai",
+    "ja": "関西"
+   }
+  },
+  {
+   "k": "kanto",
+   "name": {
+    "de": "Tokyo",
+    "en": "Tokyo",
+    "ja": "東京"
+   },
+   "sub": {
+    "de": "Kanto",
+    "en": "Kanto",
+    "ja": "関東"
+   }
+  },
+  {
+   "k": "kyushu",
+   "name": {
+    "de": "Kyushu",
+    "en": "Kyushu",
+    "ja": "九州"
+   }
+  },
+  {
+   "k": "hokuriku",
+   "name": {
+    "de": "Kanazawa",
+    "en": "Kanazawa",
+    "ja": "金沢"
+   },
+   "sub": {
+    "de": "Hokuriku",
+    "en": "Hokuriku",
+    "ja": "北陸"
+   }
+  },
+  {
+   "k": "chubu",
+   "name": {
+    "de": "Nagoya & Alpen",
+    "en": "Nagoya & Alps",
+    "ja": "名古屋・アルプス"
+   },
+   "sub": {
+    "de": "Chubu",
+    "en": "Chubu",
+    "ja": "中部"
+   }
+  },
+  {
+   "k": "setouchi",
+   "name": {
+    "de": "Hiroshima & Setouchi",
+    "en": "Hiroshima & Setouchi",
+    "ja": "広島・瀬戸内"
+   }
+  }
+ ],
+ "src": {
+  "de": "Grenzen: 国土数値情報 (Verwaltungsgrenzen, MLIT Japan), bearbeitet von SmartNews MRI. See: Natural Earth",
+  "en": "Boundaries: 国土数値情報 (administrative areas, MLIT Japan), processed by SmartNews MRI. Lake: Natural Earth",
+  "ja": "境界データ：「国土数値情報（行政区域データ）」（国土交通省）をスマートニュース メディア研究所が加工。湖：Natural Earth"
+ },
+ "cats": {
+  "pottery_fair": {
+   "de": "Keramikmarkt",
+   "en": "Pottery fair",
+   "ja": "陶器市",
+   "c": "#8d4a3a"
+  },
+  "open_factory": {
+   "de": "Offene Werkstätten",
+   "en": "Open workshops",
+   "ja": "オープンファクトリー",
+   "c": "#2b5c94"
+  },
+  "craft_fair": {
+   "de": "Handwerksmarkt",
+   "en": "Craft fair",
+   "ja": "クラフトフェア",
+   "c": "#2c6b47"
+  },
+  "market": {
+   "de": "Markt",
+   "en": "Market",
+   "ja": "市",
+   "c": "#75591f"
+  },
+  "festival": {
+   "de": "Fest",
+   "en": "Festival",
+   "ja": "祭り",
+   "c": "#8d5a10"
+  },
+  "ritual": {
+   "de": "Ritual",
+   "en": "Ritual",
+   "ja": "行事",
+   "c": "#5f43a8"
+  },
+  "exhibition": {
+   "de": "Ausstellung",
+   "en": "Exhibition",
+   "ja": "展覧会",
+   "c": "#4a5568"
+  },
+  "department_store": {
+   "de": "Kaufhaus",
+   "en": "Department store",
+   "ja": "百貨店催事",
+   "c": "#a34a1b"
+  },
+  "trade_fair": {
+   "de": "Messe",
+   "en": "Trade fair",
+   "ja": "見本市",
+   "c": "#285e61"
+  },
+  "design_week": {
+   "de": "Design-Woche",
+   "en": "Design week",
+   "ja": "デザインウィーク",
+   "c": "#256567"
+  },
+  "workshop_day": {
+   "de": "Mitmachtag",
+   "en": "Hands-on day",
+   "ja": "体験会",
+   "c": "#a83268"
+  }
+ },
+ "crafts": {
+  "keramik": {
+   "de": "Keramik",
+   "en": "Ceramics",
+   "ja": "陶芸"
+  },
+  "porzellan": {
+   "de": "Porzellan",
+   "en": "Porcelain",
+   "ja": "磁器"
+  },
+  "lack": {
+   "de": "Lack",
+   "en": "Lacquer",
+   "ja": "漆"
+  },
+  "holz": {
+   "de": "Holz",
+   "en": "Wood",
+   "ja": "木工"
+  },
+  "zimmerei": {
+   "de": "Zimmerei",
+   "en": "Carpentry",
+   "ja": "大工"
+  },
+  "bambus": {
+   "de": "Bambus",
+   "en": "Bamboo",
+   "ja": "竹"
+  },
+  "klingen": {
+   "de": "Klingen",
+   "en": "Blades",
+   "ja": "刃物"
+  },
+  "metall": {
+   "de": "Metall",
+   "en": "Metal",
+   "ja": "金工"
+  },
+  "textil": {
+   "de": "Textil",
+   "en": "Textiles",
+   "ja": "染織"
+  },
+  "papier": {
+   "de": "Papier",
+   "en": "Paper",
+   "ja": "和紙"
+  },
+  "glas": {
+   "de": "Glas",
+   "en": "Glass",
+   "ja": "ガラス"
+  },
+  "puppen": {
+   "de": "Puppen",
+   "en": "Dolls",
+   "ja": "人形"
+  },
+  "kalligrafie_werkzeug": {
+   "de": "Pinsel und Tusche",
+   "en": "Brush and ink",
+   "ja": "筆・墨"
+  },
+  "stein": {
+   "de": "Stein",
+   "en": "Stone",
+   "ja": "石"
+  },
+  "leder": {
+   "de": "Leder",
+   "en": "Leather",
+   "ja": "革"
+  },
+  "mingei": {
+   "de": "Mingei",
+   "en": "Mingei",
+   "ja": "民藝"
+  },
+  "kogei_kunst": {
+   "de": "Kunsthandwerk",
+   "en": "Fine crafts",
+   "ja": "工芸"
+  },
+  "sonstiges": {
+   "de": "Sonstiges",
+   "en": "Other",
+   "ja": "その他"
+  }
+ },
+ "filters": [
+  "region",
+  "craft",
+  "hands",
+  "gem"
+ ],
+ "names": {
+  "北海道": {
+   "de": "Hokkaido",
+   "en": "Hokkaido",
+   "ja": "北海道"
+  },
+  "青森県": {
+   "de": "Aomori",
+   "en": "Aomori",
+   "ja": "青森県"
+  },
+  "岩手県": {
+   "de": "Iwate",
+   "en": "Iwate",
+   "ja": "岩手県"
+  },
+  "宮城県": {
+   "de": "Miyagi",
+   "en": "Miyagi",
+   "ja": "宮城県"
+  },
+  "秋田県": {
+   "de": "Akita",
+   "en": "Akita",
+   "ja": "秋田県"
+  },
+  "山形県": {
+   "de": "Yamagata",
+   "en": "Yamagata",
+   "ja": "山形県"
+  },
+  "福島県": {
+   "de": "Fukushima",
+   "en": "Fukushima",
+   "ja": "福島県"
+  },
+  "茨城県": {
+   "de": "Ibaraki",
+   "en": "Ibaraki",
+   "ja": "茨城県"
+  },
+  "栃木県": {
+   "de": "Tochigi",
+   "en": "Tochigi",
+   "ja": "栃木県"
+  },
+  "群馬県": {
+   "de": "Gunma",
+   "en": "Gunma",
+   "ja": "群馬県"
+  },
+  "埼玉県": {
+   "de": "Saitama",
+   "en": "Saitama",
+   "ja": "埼玉県"
+  },
+  "千葉県": {
+   "de": "Chiba",
+   "en": "Chiba",
+   "ja": "千葉県"
+  },
+  "東京都": {
+   "de": "Tokyo",
+   "en": "Tokyo",
+   "ja": "東京都"
+  },
+  "神奈川県": {
+   "de": "Kanagawa",
+   "en": "Kanagawa",
+   "ja": "神奈川県"
+  },
+  "新潟県": {
+   "de": "Niigata",
+   "en": "Niigata",
+   "ja": "新潟県"
+  },
+  "富山県": {
+   "de": "Toyama",
+   "en": "Toyama",
+   "ja": "富山県"
+  },
+  "石川県": {
+   "de": "Ishikawa",
+   "en": "Ishikawa",
+   "ja": "石川県"
+  },
+  "福井県": {
+   "de": "Fukui",
+   "en": "Fukui",
+   "ja": "福井県"
+  },
+  "山梨県": {
+   "de": "Yamanashi",
+   "en": "Yamanashi",
+   "ja": "山梨県"
+  },
+  "長野県": {
+   "de": "Nagano",
+   "en": "Nagano",
+   "ja": "長野県"
+  },
+  "岐阜県": {
+   "de": "Gifu",
+   "en": "Gifu",
+   "ja": "岐阜県"
+  },
+  "静岡県": {
+   "de": "Shizuoka",
+   "en": "Shizuoka",
+   "ja": "静岡県"
+  },
+  "愛知県": {
+   "de": "Aichi",
+   "en": "Aichi",
+   "ja": "愛知県"
+  },
+  "三重県": {
+   "de": "Mie",
+   "en": "Mie",
+   "ja": "三重県"
+  },
+  "滋賀県": {
+   "de": "Shiga",
+   "en": "Shiga",
+   "ja": "滋賀県"
+  },
+  "京都府": {
+   "de": "Kyoto",
+   "en": "Kyoto",
+   "ja": "京都府"
+  },
+  "大阪府": {
+   "de": "Osaka",
+   "en": "Osaka",
+   "ja": "大阪府"
+  },
+  "兵庫県": {
+   "de": "Hyogo",
+   "en": "Hyogo",
+   "ja": "兵庫県"
+  },
+  "奈良県": {
+   "de": "Nara",
+   "en": "Nara",
+   "ja": "奈良県"
+  },
+  "和歌山県": {
+   "de": "Wakayama",
+   "en": "Wakayama",
+   "ja": "和歌山県"
+  },
+  "鳥取県": {
+   "de": "Tottori",
+   "en": "Tottori",
+   "ja": "鳥取県"
+  },
+  "島根県": {
+   "de": "Shimane",
+   "en": "Shimane",
+   "ja": "島根県"
+  },
+  "岡山県": {
+   "de": "Okayama",
+   "en": "Okayama",
+   "ja": "岡山県"
+  },
+  "広島県": {
+   "de": "Hiroshima",
+   "en": "Hiroshima",
+   "ja": "広島県"
+  },
+  "山口県": {
+   "de": "Yamaguchi",
+   "en": "Yamaguchi",
+   "ja": "山口県"
+  },
+  "徳島県": {
+   "de": "Tokushima",
+   "en": "Tokushima",
+   "ja": "徳島県"
+  },
+  "香川県": {
+   "de": "Kagawa",
+   "en": "Kagawa",
+   "ja": "香川県"
+  },
+  "愛媛県": {
+   "de": "Ehime",
+   "en": "Ehime",
+   "ja": "愛媛県"
+  },
+  "高知県": {
+   "de": "Kochi",
+   "en": "Kochi",
+   "ja": "高知県"
+  },
+  "福岡県": {
+   "de": "Fukuoka",
+   "en": "Fukuoka",
+   "ja": "福岡県"
+  },
+  "佐賀県": {
+   "de": "Saga",
+   "en": "Saga",
+   "ja": "佐賀県"
+  },
+  "長崎県": {
+   "de": "Nagasaki",
+   "en": "Nagasaki",
+   "ja": "長崎県"
+  },
+  "熊本県": {
+   "de": "Kumamoto",
+   "en": "Kumamoto",
+   "ja": "熊本県"
+  },
+  "大分県": {
+   "de": "Oita",
+   "en": "Oita",
+   "ja": "大分県"
+  },
+  "宮崎県": {
+   "de": "Miyazaki",
+   "en": "Miyazaki",
+   "ja": "宮崎県"
+  },
+  "鹿児島県": {
+   "de": "Kagoshima",
+   "en": "Kagoshima",
+   "ja": "鹿児島県"
+  },
+  "沖縄県": {
+   "de": "Okinawa",
+   "en": "Okinawa",
+   "ja": "沖縄県"
+  }
+ },
+ "places": {}
+}
