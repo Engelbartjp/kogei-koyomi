@@ -2,6 +2,15 @@
  "stand": "b6f1b05ceb4cf45afe68693615c121a14dce6428",
  "eintraege": [
   {
+   "zeit": "2026-12-23T00:50",
+   "wer": "Claude",
+   "grund": "Gesamtliste mit Quellen und Meldeformular für Besucher",
+   "seite": [
+    "Neue Seite „Termin melden“, verlinkt unter „Termin fehlt?“",
+    "Straßenkarte: 125 Adressen in Deutschland jetzt genau verortet"
+   ]
+  },
+  {
    "zeit": "2026-12-23T00:26",
    "wer": "Claude",
    "grund": "Beschluss der Redaktion (Kalenderbauer, UX, Redakteur, Marketing)",

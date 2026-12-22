@@ -2,6 +2,13 @@
 
 Automatisch erzeugt von scripts/protokoll.py, neueste zuerst. Nicht von Hand ändern.
 
+## 2026-12-23 00:50 · Claude
+
+Gesamtliste mit Quellen und Meldeformular für Besucher
+
+- Seite: Neue Seite „Termin melden“, verlinkt unter „Termin fehlt?“
+- Seite: Straßenkarte: 125 Adressen in Deutschland jetzt genau verortet
+
 ## 2026-12-23 00:26 · Claude
 
 Beschluss der Redaktion (Kalenderbauer, UX, Redakteur, Marketing)

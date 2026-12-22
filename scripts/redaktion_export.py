@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Schreibt die zwei Dateien, die die Redaktionsseite für dieses Land anzeigt: python3 scripts/redaktion_export.py <Zielordner>"""
-import json, pathlib, sys
+"""Schreibt die drei Dateien, die die Redaktionsseite für dieses Land anzeigt: python3 scripts/redaktion_export.py <Zielordner>"""
+import csv, json, pathlib, sys
 R = pathlib.Path(__file__).resolve().parent.parent; Z = pathlib.Path(sys.argv[1]); Z.mkdir(parents=True, exist_ok=True); L = "de" if (R / "data/geo").exists() else "jp"
 J = lambda f: json.loads((R / "data" / f).read_text(encoding="utf-8")); g = lambda v: (v.get("de") or v.get("en") or v.get("ja") or "") if isinstance(v, dict) else (v or "")
 D, S, P = J("events.json"), J("redaktion.json"), J("aenderungen.json"); T = []
@@ -11,3 +11,5 @@ for e in D.get("radar", []): z(e, "radar")
 (Z / f"termine_{L}.json").write_text("[\n" + ",\n".join(json.dumps(t, ensure_ascii=False) for t in T) + "\n]\n", encoding="utf-8")
 E_ = [{**e, **{k: [{**v, "titel": g(v.get("titel"))} for v in e[k]] for k in ("neu", "verschoben", "abgesagt", "geaendert", "entfernt") if k in e}} for e in P["eintraege"][:60]]
 (Z / f"protokoll_{L}.json").write_text("[\n" + ",\n".join(json.dumps(e, ensure_ascii=False) for e in E_) + "\n]\n", encoding="utf-8"); print(L, len(T), "Einträge,", len(E_), "Protokolle")
+L_ = list(csv.reader((R / "data/alle_termine.csv").open(encoding="utf-8", newline="")))
+(Z / f"liste_{L}.json").write_text("[\n" + ",\n".join(json.dumps(z, ensure_ascii=False) for z in L_) + "\n]\n", encoding="utf-8"); print(L, len(L_) - 1, "in der Terminliste")

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prüft Straßenkarte und „Was ist neu“ im echten Browser, ohne Internet (Kartenbilder sind gesperrt, die Orte müssen trotzdem erscheinen).
+"""Prüft Straßenkarte, „Was ist neu“ und „Termin melden“ im echten Browser, ohne Internet (Kartenbilder sind gesperrt, die Orte müssen trotzdem erscheinen).
 
     python3 shared/test_seiten.py --de <Ordner koyomi-events> [--bilder <Ordner>]
 """
@@ -27,6 +27,8 @@ with sync_playwright() as p:
                 if a.bilder and l == "de": g.screenshot(path=f"{a.bilder}/sk-{land}-{w}-ort.png")
                 g.goto(f"{B}neu/?land={land}&lang={l}"); g.wait_for_selector("#o li"); ok(g.evaluate("document.documentElement.scrollWidth<=innerWidth"), f"{land} {l} {w}: Was ist neu, {g.locator('#o li').count()} Einträge")
                 if a.bilder and l == "de": g.screenshot(path=f"{a.bilder}/neu-{land}-{w}.png")
+                g.goto(f"{B}melden/?land={land}&lang={l}"); g.click("#f .p"); leer = g.locator("#err").is_visible(); [g.fill("#" + k, v) for k, v in dict(titel="Test", beginn="2027-05-01", stadt="Kassel", link="https://example.org/a").items()]; g.click("#f .p"); g.wait_for_timeout(150)
+                ok(leer and "https://example.org/a" in g.input_value("#tx") and g.evaluate("document.documentElement.scrollWidth<=innerWidth"), f"{land} {l} {w}: Termin melden")
                 ok(not er, "keine Skriptfehler", er); c.close()
     PNG = __import__("base64").b64decode("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mN88eLFfwAJcAPYbcVgfwAAAABJRU5ErkJggg==")
     for land in ("de", "jp"):   # Ersatzkarte ohne WebGL

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="de" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Termin melden · Craftkai Kalender</title>
+<meta name="description" content="Fehlt ein Termin im Craftkai-Kalender? Hier kannst Du ihn melden.">
+<style>
+@font-face{font-family:"Fraunces";font-weight:100 900;font-display:swap;src:url(../fonts/fraunces-latin-wght-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter Tight";font-weight:400;font-display:swap;src:url(../fonts/inter-tight-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter Tight";font-weight:600;font-display:swap;src:url(../fonts/inter-tight-latin-600-normal.woff2) format("woff2")}
+:root{--paper:#dfd9cf;--card:#f3eee5;--ink:#1f1b18;--ink2:#514e47;--line:#b7aea2;--edge:#857b6e;--shu:#8d4a3a;--shu2:#733a2d;--soft:#eadbd1;--gold2:#7f4d20;--serif:"Fraunces","Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;--sans:"Inter Tight","Noto Sans JP","Hiragino Sans","Yu Gothic",system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.5 var(--sans);-webkit-font-smoothing:antialiased}h1,h2,h3,p{margin:0}button,select{font:inherit;color:inherit;cursor:pointer}a{color:inherit;text-underline-offset:3px}[hidden]{display:none!important}
+.btn,select{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--edge);background:var(--card);text-decoration:none;border-radius:0}.btn:hover{background:var(--soft)}:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.top{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line)}.top h1{font:400 24px/1.2 var(--serif);margin-right:auto}.seg{display:flex}.seg button{min-height:44px;min-width:44px;padding:0 13px;border:1px solid var(--edge);background:var(--card)}.seg button+button{border-left:0}.seg [aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}.seg.c [aria-pressed=true]{background:var(--shu);border-color:var(--shu)}
+.w{max-width:820px;margin:0 auto;padding:22px 16px 50px}.w>p{color:var(--ink2);margin-bottom:18px}h2{font:400 22px/1.3 var(--serif);margin:26px 0 8px}ul{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line)}li{padding:12px 16px;border-top:1px solid #d6cec1}li:first-child{border:0}li a{font-weight:600}li small{display:block;font-size:14px;color:var(--ink2)}.k{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;margin-right:8px;background:var(--soft);color:var(--shu2)}.k.x{background:var(--shu);color:#fff}.m{margin-top:16px}
+.f{display:grid;gap:16px;background:var(--card);border:1px solid var(--line);padding:20px 18px}.f label,.f fieldset{display:grid;gap:5px;font-weight:600;border:0;margin:0;padding:0;min-width:0}.f i{font-style:normal;font-weight:400;color:var(--ink2);font-size:14px}.f input,.f textarea{width:100%;min-width:0;min-height:46px;padding:10px 12px;border:1px solid var(--edge);background:#fff;font:400 16px/1.4 var(--sans);color:inherit;border-radius:0}.f textarea{min-height:100px;resize:vertical}.z{display:grid;grid-template-columns:1fr 1fr;gap:14px}.z label{align-content:end}.f .btn{justify-content:center}.p{background:var(--shu);border-color:var(--shu);color:#fff;font-weight:600}.p:hover{background:var(--shu2)}.e{color:#8a1f11;font-weight:600}.f [aria-invalid=true]{border:2px solid #8a1f11}.d{background:var(--card);border:1px solid var(--line);padding:18px;margin-top:16px}.d h2{margin:0 0 6px}.d p{margin:0 0 12px}.d textarea{width:100%;min-height:220px;padding:12px;border:1px solid var(--edge);background:#fff;font:400 15px/1.5 var(--sans);color:inherit}.d .r{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}.sm{font-size:14px;color:var(--ink2)}
+@media(max-width:520px){.z{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top"><a class="btn" id="back"></a><h1 id="ti"></h1><div class="seg" id="lang"></div></header>
+<div class="w"><p id="in"></p><form class="f" id="f" novalidate></form><section class="d" id="d" tabindex="-1" hidden></section></div>
+<script>
+(function(){"use strict";
+var Q=new URLSearchParams(location.search),LI={de:0,en:1,ja:2},L=LI[Q.get("lang")]!=null?Q.get("lang"):"de",K=Q.get("land")==="jp"?"jp":"de",AN="support@craftkai.com",V={},$=function(i){return document.getElementById(i);};
+var X={ti:["Termin melden","Suggest an event","催しを知らせる"],back:["← Zum Kalender","← To the calendar","← カレンダーへ"],
+intro:["Fehlt eine Veranstaltung mit Japanbezug? Trag sie hier ein. Wir prüfen jede Meldung, bevor sie im Kalender erscheint.","Is an event missing? Enter it here. We check every suggestion before it appears in the calendar.","掲載されていない催しがあれば、お知らせください。確認のうえ、カレンダーに掲載します。"],
+land:["Wo findet sie statt?","Where does it take place?","開催国"],de:["Deutschland","Germany","ドイツ"],jp:["Japan","Japan","日本"],
+titel:["Titel","Title","催しの名称"],beginn:["Beginn","Start","開始日"],ende:["Ende","End","終了日"],endeH:["leer lassen, wenn es nur ein Tag ist","leave empty for a single day","1日のみの場合は空欄"],stadt:["Stadt","City","市区町村"],ort:["Ort und Adresse","Venue and address","会場・住所"],
+link:["Offizielle Seite","Official website","公式ページ"],linkH:["Seite des Veranstalters, Hauses oder Instagram-Beitrag","Page of the organiser or venue, or an Instagram post","主催者・会場のページ、またはInstagramの投稿"],text:["Worum geht es?","What is it about?","内容"],opt:["freiwillig","optional","任意"],
+send:["Meldung per E-Mail senden","Send by email","メールで送信"],how:["Dein E-Mail-Programm öffnet sich mit dem fertigen Text. Hier wird nichts gespeichert.","Your email app opens with the finished text. Nothing is stored here.","入力内容が入ったメールが開きます。このページには何も保存されません。"],
+miss:["Bitte fülle Titel, Beginn, Stadt und offizielle Seite aus.","Please fill in title, start, city and official website.","名称・開始日・市区町村・公式ページを入力してください。"],badL:["Der Link muss mit https:// beginnen.","The link must start with https://.","リンクは https:// で始めてください。"],badD:["Das Ende liegt vor dem Beginn.","The end is before the start.","終了日が開始日より前になっています。"],
+done:["Fast fertig: jetzt noch die E-Mail abschicken","Almost done: now send the email","あと一歩です。メールを送信してください"],alt:["Hat sich kein E-Mail-Programm geöffnet? Kopiere den Text und schicke ihn an","No email app opened? Copy the text and send it to","メールが開かない場合は、次の宛先に本文をコピーして送ってください："],copy:["Text kopieren","Copy text","本文をコピー"],copied:["Kopiert","Copied","コピーしました"],again:["E-Mail noch einmal öffnen","Open the email again","メールをもう一度開く"],sub:["Termin für den Kalender","Event for the calendar","カレンダー掲載の催し"]};
+var x=function(k){return X[k][LI[L]];},esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c];});},FE=["titel","beginn","ende","stadt","ort","link","text"];
+function feld(k,a,h){var n='id="'+k+'" name="'+k+'"';return"<label>"+x(k)+(h?" <i>"+h+"</i>":"")+(k==="text"?"<textarea "+n+' maxlength="600">'+esc(V[k])+"</textarea>":"<input "+n+" "+a+' value="'+esc(V[k])+'">')+"</label>";}
+function show(){document.documentElement.lang=L;document.title=x("ti")+" · Craftkai";$("ti").textContent=x("ti");$("in").textContent=x("intro");$("back").textContent=x("back");$("back").href=(K==="de"?"../deutschland/":"../")+"?lang="+L;
+ $("lang").innerHTML=[["de","DE"],["en","EN"],["ja","日本語"]].map(function(q){return'<button data-l="'+q[0]+'" aria-pressed="'+(L===q[0])+'">'+q[1]+"</button>";}).join("");
+ $("f").innerHTML='<fieldset><span id="ll">'+x("land")+'</span><div class="seg c" role="group" aria-labelledby="ll">'+["de","jp"].map(function(k){return'<button type="button" data-k="'+k+'" aria-pressed="'+(K===k)+'">'+x(k)+"</button>";}).join("")+"</div></fieldset>"+feld("titel",'maxlength="160" required')+'<div class="z">'+feld("beginn",'type="date" required')+feld("ende",'type="date"',x("endeH"))+'</div><div class="z">'+feld("stadt",'maxlength="80" required')+feld("ort",'maxlength="160"',x("opt"))+"</div>"+feld("link",'type="url" inputmode="url" placeholder="https://" maxlength="400" required',x("linkH"))+feld("text","",x("opt"))+'<p class="e" id="err" role="alert" hidden></p><button class="btn p">'+x("send")+'</button><p class="sm">'+x("how")+"</p>";$("d").hidden=true;}
+function merk(){FE.forEach(function(k){if($(k))V[k]=$(k).value.trim();});}
+function text(){return[["land",x(K)]].concat(FE.map(function(k){return[k,(V[k]||"").replace(/\s*\n\s*/g," ")];})).filter(function(z){return z[1];}).map(function(z){return(z[0]==="land"?["Land","Country","国"][LI[L]]:x(z[0]))+": "+z[1];}).join("\n");}
+function mail(){location.href="mailto:"+AN+"?subject="+encodeURIComponent(x("sub")+": "+V.titel)+"&body="+encodeURIComponent(text().replace(/\n/g,"\r\n"));}
+$("f").addEventListener("submit",function(ev){ev.preventDefault();merk();var b=[],m="";["titel","beginn","stadt","link"].forEach(function(k){if(!V[k])b.push(k);});if(b.length)m=x("miss");else if(!/^https?:\/\/[^\s.]+\.\S+/.test(V.link)){b=["link"];m=x("badL");}else if(V.ende&&V.ende<V.beginn){b=["ende"];m=x("badD");}
+ FE.forEach(function(k){$(k).setAttribute("aria-invalid",b.indexOf(k)>=0);});$("err").hidden=!m;$("err").textContent=m;if(m){$(b[0]).focus();return;}
+ $("d").innerHTML="<h2>"+x("done")+"</h2><p>"+x("alt")+" <b>"+AN+'</b></p><textarea readonly id="tx" aria-label="'+x("copy")+'">'+esc(text())+'</textarea><div class="r"><button class="btn" id="co">'+x("copy")+'</button><button class="btn" id="ag">'+x("again")+"</button></div>";$("d").hidden=false;$("d").focus();mail();});
+document.addEventListener("click",function(ev){var b=ev.target.closest("button");if(!b)return;if(b.id==="co"){$("tx").select();var f=function(){b.textContent=x("copied");};if(navigator.clipboard)navigator.clipboard.writeText($("tx").value).then(f,function(){document.execCommand("copy");f();});else{document.execCommand("copy");f();}return;}if(b.id==="ag"){mail();return;}
+ if(b.dataset.k||b.dataset.l){merk();if(b.dataset.k)K=b.dataset.k;else L=b.dataset.l;Q.set("land",K);Q.set("lang",L);try{history.replaceState(null,"",location.pathname+"?"+Q);}catch(e){}show();}});show();
+})();
+</script>
+</body>
+</html>
