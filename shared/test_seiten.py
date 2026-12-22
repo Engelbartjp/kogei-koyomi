@@ -28,6 +28,10 @@ with sync_playwright() as p:
                 g.goto(f"{B}neu/?land={land}&lang={l}"); g.wait_for_selector("#o li"); ok(g.evaluate("document.documentElement.scrollWidth<=innerWidth"), f"{land} {l} {w}: Was ist neu, {g.locator('#o li').count()} Einträge")
                 if a.bilder and l == "de": g.screenshot(path=f"{a.bilder}/neu-{land}-{w}.png")
                 ok(not er, "keine Skriptfehler", er); c.close()
+    PNG = __import__("base64").b64decode("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mN88eLFfwAJcAPYbcVgfwAAAABJRU5ErkJggg==")
+    for land in ("de", "jp"):   # Ersatzkarte ohne WebGL
+        c = br.new_context(viewport={"width": 1280, "height": 800}); g = c.new_page(); er = []; g.on("pageerror", lambda e: er.append(str(e))); c.route("**/raw.githubusercontent.com/**", raw); c.route("**/tile.openstreetmap.org/**", lambda r: r.fulfill(body=PNG, content_type="image/png"))
+        g.goto(f"{B}strassenkarte/?land={land}&ok=1&einfach=1&today=2026-12-23"); g.wait_for_selector(".pin"); n = g.locator(".pin").count(); g.locator(".pl").nth(3).click(); g.wait_for_timeout(500); ok(n > 8 and g.locator(".maplibregl-popup-content h2").count() == 1 and not er, f"{land}: Ersatzkarte ohne Grafikbeschleunigung, {n} Punkte", er); c.close()
     c = br.new_context(viewport={"width": 390, "height": 844}); g = c.new_page(); c.route("**/raw.githubusercontent.com/**", raw); hit = []; c.route("**/tiles.openfreemap.org/**", lambda r: (hit.append(1), r.abort())); g.goto(B + "strassenkarte/?land=de"); g.wait_for_selector(".pl"); g.wait_for_timeout(500); ok(g.locator("#gate").is_visible() and not hit, "Direktaufruf lädt nichts von Dritten vor dem Klick")
     g.click("#go"); g.wait_for_selector(".pin"); g.wait_for_timeout(800); ok(g.locator("#err").is_visible() and g.locator(".pin").count() > 0, "Kartendienst weg: Hinweis erscheint, Orte bleiben"); br.close()
 print("OK" if not bad else f"{len(bad)} FEHLER"); sys.exit(bool(bad))
