@@ -51,7 +51,7 @@ with sync_playwright() as p:
         for w in (390, 768, 1440):
             for l in ("de", "en", "ja"):
                 g = page(f"{u}?lang={l}", w)
-                for v in TABS + ["map/" + r for r in RG[u]]:
+                for v in TABS + ["saved"] + ["map/" + r for r in RG[u]]:
                     g.evaluate("v=>{location.hash=v}", v); g.wait_for_timeout(60); n += 1
                     if g.evaluate("document.documentElement.scrollWidth>document.documentElement.clientWidth"): over.append((u, w, l, v))
                     if w != 768: con |= set(g.evaluate(CONTRAST))
@@ -119,6 +119,21 @@ with sync_playwright() as p:
     c = br.new_context(); g = c.new_page(); g.route("**/raw.githubusercontent.com/**", lambda r: r.abort()); g.goto(f"{B}/site/?today=2027-02-10"); ok(g.locator("#stale").is_visible(), "Hinweis bei Daten älter als 21 Tage"); c.close()
     g = page("deutschland/#map/duesseldorf"); z = g.evaluate("[...document.querySelectorAll('[data-rpl]')].map(e=>e.dataset.rpl)") if g.locator("[data-rpl]").count() else g.evaluate("KKtest.EV.filter(e=>e.reg==='rheinruhr').map(e=>e.city)")
     ok(g.locator('[data-reg="rheinruhr"][aria-pressed="true"]').count() == 1, "Alter Link Düsseldorf öffnet Rhein-Ruhr"); ok({"Düsseldorf", "Köln", "Remscheid", "Essen", "Dortmund", "Neuss"} <= set(z), "Rhein-Ruhr zeigt alle gewünschten Städte", z); g.context.close()
+    # 6b Bald zuerst, Zeitraum, Merkliste, Kalenderdatei, Newsletter
+    for u in RG:
+        g = page(u, 390, 844); q = "()=>{const t=KKtest,ids=[...document.querySelectorAll('#lst [data-row]')].map(e=>t.ALL.find(z=>z.id===e.dataset.row)).filter(Boolean);return ids.slice(0,5).map(e=>e.start)}"
+        x = g.evaluate(q); ok(all("2026-12-22" <= z <= "2027-01-21" for z in x) and x == sorted(x), f"Liste beginnt mit den nächsten Terminen ({u or 'Japan'})", x)
+        n0 = int(g.locator(".reg em").first.inner_text()); g.click('[data-wh="30"]'); n1 = int(g.locator(".reg em").first.inner_text()); z = g.evaluate("[...document.querySelectorAll('.dot .n')].reduce((a,b)=>a+ +b.textContent,0)")
+        ok(0 < z <= n1 < n0 and g.locator("#lst .lh p").inner_text().startswith(str(n1)), "Zeitraum 30 Tage: Karte, Knopf und Liste zählen gleich", (n0, n1, z)); g.click('[data-wh="all"]')
+        ok(g.locator(".jump").inner_text().split(": ")[1].split()[0] == g.locator("#lst .lh p").inner_text().split()[0], "Knopf und Liste nennen dieselbe Zahl"); ok(g.locator(".cta").count() == 1 and "craftkai.com" in g.locator(".cta a").get_attribute("href"), "Newsletter-Hinweis genau einmal"); g.context.close()
+    g = page("", 390, 844, accept_downloads=True); i = g.locator("#lst [data-row]").first.get_attribute("data-row"); g.locator("#lst .sv").first.click(); ok(g.locator("#mk em").inner_text() == "1", "Merken zählt hoch")
+    g.goto(f"{B}/site/deutschland/?{DAY}"); g.wait_for_timeout(150); k = g.locator("#lst [data-row]").first.get_attribute("data-row"); g.locator("#lst .sv").first.click(); g.click("#mk"); g.wait_for_timeout(80)
+    ok(g.locator(".svi").count() == 2 and g.evaluate("location.hash") == "#saved", "Merkliste zeigt Deutschland und Japan zusammen, auch nach Neuladen", g.locator(".svi").count())
+    with g.expect_download() as dl: g.click('[data-a="icsall"]')
+    c = pathlib.Path(dl.value.path()).read_bytes().decode(); pathlib.Path("/tmp/test.ics").write_text(c, newline=""); L = c.split("\r\n"); ok(c.count("BEGIN:VEVENT") == 2 and all(len(z.encode()) <= 75 for z in L) and "\n" not in c.replace("\r\n", ""), "Kalenderdatei mit zwei Terminen, Zeilen gültig", max(len(z.encode()) for z in L))
+    g.locator("[data-rm]").first.click(); g.locator("[data-rm]").first.click(); ok(g.locator(".svi").count() == 0 and g.locator("#mk em").count() == 0, "Entfernen leert die Liste"); ok(not g.errs, "Merkliste ohne Fehler", g.errs)
+    g.goto("about:blank"); g.goto(f"{B}/site/deutschland/?{DAY}#e/{k}"); g.wait_for_timeout(400); ok(g.locator(f'[data-row="{k}"].open').count() == 1 and g.evaluate("k=>{const r=document.querySelector(`[data-row='${k}']`).getBoundingClientRect();return r.top<innerHeight&&r.bottom>0}", k), "Geteilter Link öffnet den Termin"); g.context.close()
+    c = br.new_context(); g = c.new_page(); er = []; g.on("pageerror", lambda e: er.append(str(e))); g.add_init_script("Object.defineProperty(window,'localStorage',{get(){throw new Error('zu')}})"); g.route("**/raw.githubusercontent.com/**", lambda r: r.abort()); g.goto(f"{B}/site/?{DAY}"); g.locator("#lst .sv").first.click(); ok(g.locator("#toast").is_visible() and not er, "Gesperrter Browserspeicher: Hinweis statt Fehler", er); c.close()
     # 7 Leere Zustände
     g = page("deutschland/#map/hamburg", 390, 844); g.select_option('[data-f="cat"]', index=1); g.click('[data-t="major"]'); ok(g.locator(".empty").count() == 1 or g.locator(".it").count() > 0, "Leerer Zustand mit Ausweg"); g.context.close()
     # 8 Sprachen: kein Deutsch in EN/JA-Oberfläche
