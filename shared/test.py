@@ -123,8 +123,8 @@ with sync_playwright() as p:
     for u in RG:
         g = page(u, 390, 844); q = "()=>{const t=KKtest,ids=[...document.querySelectorAll('#lst [data-row]')].map(e=>t.ALL.find(z=>z.id===e.dataset.row)).filter(Boolean);return ids.slice(0,5).map(e=>e.start)}"
         x = g.evaluate(q); ok(all("2026-12-22" <= z <= "2027-01-21" for z in x) and x == sorted(x), f"Liste beginnt mit den nächsten Terminen ({u or 'Japan'})", x)
-        n0 = int(g.locator(".reg em").first.inner_text()); g.click('[data-wh="30"]'); n1 = int(g.locator(".reg em").first.inner_text()); z = g.evaluate("[...document.querySelectorAll('.dot .n')].reduce((a,b)=>a+ +b.textContent,0)")
-        ok(0 < z <= n1 < n0 and g.locator("#lst .lh p").inner_text().startswith(str(n1)), "Zeitraum 30 Tage: Karte, Knopf und Liste zählen gleich", (n0, n1, z)); g.click('[data-wh="all"]')
+        n0 = int(g.locator(".reg em").first.inner_text()); g.select_option("#wh", "30"); n1 = int(g.locator(".reg em").first.inner_text()); z = g.evaluate("[...document.querySelectorAll('.dot .n')].reduce((a,b)=>a+ +b.textContent,0)")
+        ok(0 < z <= n1 < n0 and g.locator("#lst .lh p").inner_text().startswith(str(n1)), "Zeitraum 30 Tage: Karte, Knopf und Liste zählen gleich", (n0, n1, z)); g.select_option("#wh", "all")
         ok(g.locator(".jump").inner_text().split(": ")[1].split()[0] == g.locator("#lst .lh p").inner_text().split()[0], "Knopf und Liste nennen dieselbe Zahl"); ok(g.locator(".cta").count() == 1 and "craftkai.com" in g.locator(".cta a").get_attribute("href"), "Newsletter-Hinweis genau einmal"); g.context.close()
     g = page("", 390, 844, accept_downloads=True); i = g.locator("#lst [data-row]").first.get_attribute("data-row"); g.locator("#lst .sv").first.click(); ok(g.locator("#mk em").inner_text() == "1", "Merken zählt hoch")
     g.goto(f"{B}/site/deutschland/?{DAY}"); g.wait_for_timeout(150); k = g.locator("#lst [data-row]").first.get_attribute("data-row"); g.locator("#lst .sv").first.click(); g.click("#mk"); g.wait_for_timeout(80)
