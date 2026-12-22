@@ -224,5 +224,18 @@ def main():
     print("OK")
 
 
+def redaktion_und_protokoll():
+    """Eingriffe der Redaktion angewendet und jede Änderung dokumentiert? (scripts/redaktion.py, scripts/protokoll.py)"""
+    import pathlib, subprocess, sys as _s
+    q = pathlib.Path(__file__).resolve().parent; bad = 0
+    for f in ("redaktion.py", "protokoll.py"):
+        r = subprocess.run([_s.executable, str(q / f), "--pruefen"], capture_output=True, text=True)
+        if r.returncode: print(r.stdout.strip() or r.stderr.strip()); bad += 1
+    return bad
+
+
 if __name__ == "__main__":
+    if redaktion_und_protokoll():
+        print("FEHLER: Redaktion oder Protokoll")
+        sys.exit(1)
     main()

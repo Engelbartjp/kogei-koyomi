@@ -82,16 +82,16 @@ with sync_playwright() as p:
         for w in (390, 1440):
             g = page(u, w, 844)
             for r in [""] + RG[u]:
-                g.evaluate("v=>{location.hash=v}", "#map" + ("/" + r if r else "")); g.wait_for_timeout(40)
-                x = g.evaluate("()=>{const t=KKtest,k=t.S.reg||t.C.overview,ev=t.MEV.filter(e=>!t.S.reg||e.reg===t.S.reg);return{n:+document.querySelector('#lst .lh p').textContent.match(/\\d+/)[0],ev:ev.length,dots:[...document.querySelectorAll('.dot .n')].reduce((a,b)=>a+ +b.textContent,0),off:ev.filter(e=>!t.spot(e,k)).length}}")
+                g.evaluate("v=>{location.hash=v}", "#map" + ("/" + r if r else "") + "/zeit/all"); g.wait_for_timeout(40)
+                x = g.evaluate("()=>{const t=KKtest,k=t.S.reg||t.C.overview,ev=t.MEV.filter(e=>!e.x&&(!t.S.reg||e.reg===t.S.reg));return{n:+document.querySelector('#lst .lh p').textContent.match(/\\d+/)[0],ev:ev.length,dots:[...document.querySelectorAll('.dot:not(.ex) .n')].reduce((a,b)=>a+ +b.textContent,0),off:ev.filter(e=>!t.spot(e,k)).length}}")
                 if not (x["n"] == x["ev"] == x["dots"] + x["off"]): ok(False, f"Zahlen stimmen {u}{r} {w}", x)
             g.context.close()
         ok(True, f"Zahl im Knopf = Liste = Summe der Punkte ({u or 'Japan'}, alle Karten)")
-    g = page("deutschland/"); g.locator('.dot[data-pl="Berlin"]').click(); ok(g.evaluate("location.hash") == "#map/berlin", "Klick auf Berlin öffnet die Berlin-Karte"); g.click('[data-a="back"]'); ok(g.evaluate("location.hash") == "#map", "Rückweg mit einem Klick"); g.context.close()
-    g = page(""); g.locator('.dot[data-pl="#Kyoto"]').focus(); g.keyboard.press("Enter"); g.wait_for_timeout(80); ok(g.evaluate("location.hash") == "#map/kansai" and "Kansai" not in g.locator("#lst p").first.inner_text() and g.evaluate("KKtest.S.sel===null"), "Punkt per Tastatur öffnet die ganze Region"); g.keyboard.press("Escape"); ok(g.evaluate("location.hash") == "#map", "Escape führt zurück")
+    g = page("deutschland/"); g.locator('.dot[data-pl="Berlin"]').click(); ok(g.evaluate("location.hash.replace(/\\/zeit\\/\\w+/,'')") == "#map/berlin", "Klick auf Berlin öffnet die Berlin-Karte"); g.click('[data-a="back"]'); ok(g.evaluate("location.hash.replace(/\\/zeit\\/\\w+/,'')") == "#map", "Rückweg mit einem Klick"); g.context.close()
+    g = page(""); g.locator('.dot[data-pl="#Kyoto"]').focus(); g.keyboard.press("Enter"); g.wait_for_timeout(80); ok(g.evaluate("location.hash.replace(/\\/zeit\\/\\w+/,'')") == "#map/kansai" and "Kansai" not in g.locator("#lst p").first.inner_text() and g.evaluate("KKtest.S.sel===null"), "Punkt per Tastatur öffnet die ganze Region"); g.keyboard.press("Escape"); ok(g.evaluate("location.hash.replace(/\\/zeit\\/\\w+/,'')") == "#map", "Escape führt zurück")
     g.locator("#tab-map").focus(); g.keyboard.press("ArrowRight"); ok(g.evaluate("document.activeElement.id") == "tab-always", "Reiter mit Pfeiltasten"); g.context.close()
     g = page("#map/kansai"); ok(g.evaluate("KKtest.S.reg") == "kansai", "Direktlink #map/kansai"); g.context.close()
-    g = page("", 390, 844); g.evaluate("location.hash='#map/kansai'"); g.wait_for_timeout(80); g.click("#tab-week"); g.go_back(); g.wait_for_timeout(100); ok(g.evaluate("location.hash==='#map/kansai'&&KKtest.S.reg==='kansai'"), "Zurück-Taste führt eine Ansicht zurück"); g.context.close()
+    g = page("", 390, 844); g.evaluate("location.hash='#map/kansai'"); g.wait_for_timeout(80); g.click("#tab-week"); g.go_back(); g.wait_for_timeout(100); ok(g.evaluate("location.hash.startsWith('#map/kansai')&&KKtest.S.reg==='kansai'"), "Zurück-Taste führt eine Ansicht zurück"); g.context.close()
     g = page("#map", 390, 844); g.wait_for_timeout(300); ok(g.evaluate("scrollY") == 0, "#map öffnet oben"); g.context.close()
     for w in (390, 768, 1440):
         g = page("", w); ok(g.evaluate("()=>{const a=[...document.querySelectorAll('#sitenav a')].map(e=>e.getBoundingClientRect());return a.every((r,i)=>!i||r.x>=a[i-1].right)&&[...document.querySelectorAll('#sitenav a')].every(e=>e.scrollWidth<=e.clientWidth+1)}"), f"Navigation ohne Überlappung bei {w} px"); g.context.close()
@@ -100,7 +100,7 @@ with sync_playwright() as p:
         for w in (390, 1440):
             g = page(u, w, 900)
             for r in [""] + RG[u]:
-                g.evaluate("v=>{location.hash=v}", "#map" + ("/" + r if r else "")); g.wait_for_timeout(40)
+                g.evaluate("v=>{location.hash=v}", "#map" + ("/" + r if r else "") + "/zeit/all"); g.wait_for_timeout(40)
                 miss += [(u, w, r, z) for z in g.evaluate("()=>{const t=[...document.querySelectorAll('.lb')].map(e=>e.textContent);return [...document.querySelectorAll('.dot')].filter(d=>+d.querySelector('.n').textContent>2||d.querySelector('.star')).map(d=>d.getAttribute('aria-label')).filter(a=>!t.some(l=>a.startsWith(l.replace(/ \\+\\d+$/,''))))}")]
             g.context.close()
     ok(not miss, "Jeder Ort mit 3 oder mehr Terminen oder Großereignis ist beschriftet", miss)
@@ -123,12 +123,12 @@ with sync_playwright() as p:
     for u in RG:
         g = page(u, 390, 844); q = "()=>{const t=KKtest,ids=[...document.querySelectorAll('#lst [data-row]')].map(e=>t.ALL.find(z=>z.id===e.dataset.row)).filter(Boolean);return ids.slice(0,5).map(e=>e.start)}"
         x = g.evaluate(q); ok(all("2026-12-22" <= z <= "2027-01-21" for z in x) and x == sorted(x), f"Liste beginnt mit den nächsten Terminen ({u or 'Japan'})", x)
-        n0 = int(re.search(r"\d+", g.locator("#lst .lh p").inner_text())[0]); g.select_option("#wh", "30"); n1 = int(re.search(r"\d+", g.locator("#lst .lh p").inner_text())[0]); z = g.evaluate("[...document.querySelectorAll('.dot .n')].reduce((a,b)=>a+ +b.textContent,0)")
+        g.select_option("#wh", "all"); n0 = int(re.search(r"\d+", g.locator("#lst .lh p").inner_text())[0]); g.select_option("#wh", "30"); n1 = int(re.search(r"\d+", g.locator("#lst .lh p").inner_text())[0]); z = g.evaluate("[...document.querySelectorAll('.dot:not(.ex) .n')].reduce((a,b)=>a+ +b.textContent,0)")
         ok(0 < z <= n1 < n0 and g.locator("#lst .lh p").inner_text().startswith(str(n1)), "Zeitraum 30 Tage: Karte, Knopf und Liste zählen gleich", (n0, n1, z)); g.select_option("#wh", "all")
-        ok(g.locator(".jump").inner_text().split(": ")[1].split()[0] == g.locator("#lst .lh p").inner_text().split()[0], "Knopf und Liste nennen dieselbe Zahl"); ok(g.locator(".cta").count() == 1 and "craftkai.com" in g.locator(".cta a").get_attribute("href"), "Newsletter-Hinweis genau einmal"); g.context.close()
+        ok(g.locator(".jump").inner_text().split(": ")[-1].split()[0] == g.locator("#lst .lh p").inner_text().split()[0], "Knopf und Liste nennen dieselbe Zahl"); ok(g.locator(".cta").count() == 1 and "craftkai.com" in g.locator(".cta a").get_attribute("href"), "Newsletter-Hinweis genau einmal"); g.context.close()
     g = page("", 390, 844, accept_downloads=True); i = g.locator("#lst [data-row]").first.get_attribute("data-row"); g.locator("#lst .sv").first.click(); ok(g.locator("#mk em").inner_text() == "1", "Merken zählt hoch")
     g.goto(f"{B}/site/deutschland/?{DAY}"); g.wait_for_timeout(150); k = g.locator("#lst [data-row]").first.get_attribute("data-row"); g.locator("#lst .sv").first.click(); g.click("#mk"); g.wait_for_timeout(80)
-    ok(g.locator(".svi").count() == 2 and g.evaluate("location.hash") == "#saved", "Merkliste zeigt Deutschland und Japan zusammen, auch nach Neuladen", g.locator(".svi").count())
+    ok(g.locator(".svi").count() == 2 and g.evaluate("location.hash.replace(/\\/zeit\\/\\w+/,'')") == "#saved", "Merkliste zeigt Deutschland und Japan zusammen, auch nach Neuladen", g.locator(".svi").count())
     with g.expect_download() as dl: g.click('[data-a="icsall"]')
     c = pathlib.Path(dl.value.path()).read_bytes().decode(); pathlib.Path("/tmp/test.ics").write_text(c, newline=""); L = c.split("\r\n"); ok(c.count("BEGIN:VEVENT") == 2 and all(len(z.encode()) <= 75 for z in L) and "\n" not in c.replace("\r\n", ""), "Kalenderdatei mit zwei Terminen, Zeilen gültig", max(len(z.encode()) for z in L))
     g.locator("[data-rm]").first.click(); g.locator("[data-rm]").first.click(); ok(g.locator(".svi").count() == 0 and g.locator("#mk em").count() == 0, "Entfernen leert die Liste"); ok(not g.errs, "Merkliste ohne Fehler", g.errs)
@@ -140,7 +140,7 @@ with sync_playwright() as p:
             for r0 in RG[u]:
                 g = page(u, w, 900); z = g.evaluate("k=>{const d=[...document.querySelectorAll('.dot')].find(d=>d.dataset.ks.split('|').some(q=>KKtest.MEV.some(e=>{const s=KKtest.spot(e,KKtest.C.overview);return e.reg===k&&s&&s.key===q})));if(!d)return null;d.scrollIntoView({block:'center'});const b=d.querySelector('.m').getBoundingClientRect();return [b.x+b.width/2,b.y+b.height/2]}", r0)
                 if z: g.mouse.click(z[0], z[1]); g.wait_for_timeout(60)
-                if g.evaluate("location.hash") != "#map/" + r0: miss.append((u, w, r0, g.evaluate("location.hash")))
+                if g.evaluate("location.hash.replace(/\\/zeit\\/\\w+/,'')") != "#map/" + r0: miss.append((u, w, r0, g.evaluate("location.hash")))
                 g.context.close()
     ok(not miss, "Jede Regionalkarte ist mit einem Tipp auf die Gesamtkarte erreichbar", miss)
     g = page("deutschland/"); g.locator('.ar[data-ar="Bayern"]').dispatch_event("click"); g.wait_for_timeout(60); ok("Bayern" in g.locator(".where").inner_text() and g.evaluate("KKtest.S.reg===null"), "Bundesland filtert die Liste"); g.click('[data-a="back"]'); ok(g.locator(".hint").count() == 1, "Rückweg vom Bundesland")
@@ -148,6 +148,16 @@ with sync_playwright() as p:
     g.locator('.ar[data-ar="Bayern"]').dispatch_event("click"); u0 = g.url; g.locator('.dot[data-ks*="München"]').first.focus(); g.keyboard.press("Enter"); g.wait_for_timeout(80); x = g.locator('[data-a="back"]').inner_text(); g.click('[data-a="back"]'); ok("Bayern" in x and "Bayern" in g.locator(".where").inner_text(), "Bayern, München, zurück führt nach Bayern", x)
     g.goto("about:blank"); g.goto(u0); g.wait_for_timeout(150); ok("Bayern" in g.locator(".where").inner_text(), "Link auf ein Bundesland öffnet es"); g.context.close()
     g = page("deutschland/", 390, 844); g.locator('.ar[data-ar="Hessen"]').dispatch_event("click"); ok(g.evaluate("KKtest.S.reg===null&&KKtest.S.sel.a==='Hessen'"), "Fläche filtert immer das Bundesland"); g.click(".jump"); g.wait_for_timeout(700); z = g.evaluate("()=>[document.querySelector('.mapbar').getBoundingClientRect(),document.querySelector('#lst').getBoundingClientRect()].map(r=>[Math.round(r.top),Math.round(r.bottom)])"); ok(z[0][0] == 0 and z[1][0] >= z[0][1] - 2, "Kopfzeile bleibt über der Liste stehen und verdeckt nichts", z); g.context.close()
+    # 6c Ortsnamen antippbar, Zeitraum in der Adresse, Straßenkarte, Gruppen
+    for u in RG:
+        g = page(u, 390, 844); n = g.locator(".lt").count(); miss = 0
+        for i in range(n):
+            g.goto("about:blank"); g.goto(f"{B}/site/{u}?{DAY}"); g.wait_for_timeout(60); z = g.locator(".lt").nth(i).evaluate("e=>{e.scrollIntoView({block:'center'});const r=e.getBoundingClientRect(),x=r.x+r.width/2,y=r.y+r.height/2,t=document.elementFromPoint(x,y);return[x,y,e.dataset.pl,(t.closest('[data-pl]')||{dataset:{}}).dataset.pl]}")
+            miss += z[2] != z[3]
+        ok(n > 8 and miss <= 1, f"Ortsnamen sind antippbar ({u or 'Japan'}, {n} Namen)", miss)
+        ok(g.locator(".osm a.btn").get_attribute("href").startswith(("../" if u else "") + "strassenkarte/?land=" + ("de" if u else "jp")), "Link zur Straßenkarte"); g.context.close()
+    g = page("deutschland/", 390, 844); g.select_option("#wh", "90"); u0 = g.url; g.goto("about:blank"); g.goto(u0); g.wait_for_timeout(120); ok("/zeit/90" in u0 and g.evaluate("KKtest.S.when") == "90", "Zeitraum steht in der Adresse", u0)
+    k = g.locator("#lst .it").count(); g.locator("[data-grp]").first.click(); ok(g.locator("#lst .it").count() > k, "Gruppe lässt sich ganz aufklappen"); g.context.close()
     # 7 Leere Zustände
     g = page("deutschland/#map/hamburg", 390, 844); g.select_option('[data-f="cat"]', index=1); g.click('[data-t="major"]'); ok(g.locator(".empty").count() == 1 or g.locator(".it").count() > 0, "Leerer Zustand mit Ausweg"); g.context.close()
     # 8 Sprachen: kein Deutsch in EN/JA-Oberfläche

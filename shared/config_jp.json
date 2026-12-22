@@ -109,9 +109,9 @@
   }
  ],
  "src": {
-  "de": "Grenzen: 国土数値情報 (Verwaltungsgrenzen, MLIT Japan), bearbeitet von SmartNews MRI. See: Natural Earth",
-  "en": "Boundaries: 国土数値情報 (administrative areas, MLIT Japan), processed by SmartNews MRI. Lake: Natural Earth",
-  "ja": "境界データ：「国土数値情報（行政区域データ）」（国土交通省）をスマートニュース メディア研究所が加工。湖：Natural Earth"
+  "de": "Grenzen: 国土数値情報 (Verwaltungsgrenzen, MLIT Japan), bearbeitet von SmartNews MRI. Gewässer: Natural Earth",
+  "en": "Boundaries: 国土数値情報 (administrative areas, MLIT Japan), processed by SmartNews MRI. Waters: Natural Earth",
+  "ja": "境界データ：「国土数値情報（行政区域データ）」（国土交通省）をスマートニュース メディア研究所が加工。水域：Natural Earth"
  },
  "cats": {
   "pottery_fair": {
@@ -518,8 +518,9 @@
  },
  "places": {},
  "tapHint": {
-  "de": "Tippe auf einen Ort.",
-  "en": "Tap a place.",
-  "ja": "地名を押してください。"
- }
+  "de": "Zahl = Termine. Tippe auf Punkt oder Namen.",
+  "en": "Number = events. Tap a dot or a name.",
+  "ja": "数字＝件数。点か地名を押してください。"
+ },
+ "startWhen": "90"
 }

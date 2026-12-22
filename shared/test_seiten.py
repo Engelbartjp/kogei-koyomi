@@ -1,0 +1,33 @@
+#!/usr/bin/env python3
+"""Prüft Straßenkarte und „Was ist neu“ im echten Browser, ohne Internet (Kartenbilder sind gesperrt, die Orte müssen trotzdem erscheinen).
+
+    python3 shared/test_seiten.py --de <Ordner koyomi-events> [--bilder <Ordner>]
+"""
+import argparse, functools, http.server, json, pathlib, sys, threading
+from playwright.sync_api import sync_playwright
+ROOT = pathlib.Path(__file__).resolve().parent.parent; ap = argparse.ArgumentParser(); ap.add_argument("--de", required=True); ap.add_argument("--bilder"); a = ap.parse_args(); bad = []
+def ok(c, t, i=""): print("OK    " if c else "FEHLER", t, "" if c else i); c or bad.append(t)
+class H(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *x): pass
+srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(H, directory=str(ROOT / "docs"))); threading.Thread(target=srv.serve_forever, daemon=True).start(); B = f"http://127.0.0.1:{srv.server_port}/"
+def raw(r):
+    u = r.request.url.split("?")[0]; p = (pathlib.Path(a.de) if "koyomi-events" in u else ROOT) / u.split("/main/")[1]; r.fulfill(body=p.read_text(encoding="utf-8"), content_type="application/json", headers={"Access-Control-Allow-Origin": "*"})
+STIL = json.dumps({"version": 8, "sources": {}, "layers": [{"id": "b", "type": "background", "paint": {"background-color": "#e9e2d6"}}]})
+with sync_playwright() as p:
+    br = p.chromium.launch(args=["--use-gl=swiftshader", "--enable-webgl", "--ignore-gpu-blocklist"])
+    for w in (390, 1280):
+        for land in ("de", "jp"):
+            for l in ("de", "en", "ja"):
+                c = br.new_context(viewport={"width": w, "height": 844}); g = c.new_page(); er = []; g.on("pageerror", lambda e: er.append(str(e))); c.route("**/raw.githubusercontent.com/**", raw); c.route("**/tiles.openfreemap.org/**", lambda r: r.fulfill(body=STIL, content_type="application/json", headers={"Access-Control-Allow-Origin": "*"}))
+                g.goto(f"{B}strassenkarte/?land={land}&lang={l}&ok=1&today=2026-12-23"); g.wait_for_selector(".pin", timeout=15000); n = g.evaluate("KK.P.length"); ev = g.evaluate("KK.P.reduce((s,o)=>s+o.ev.length,0)+KK.OFF.length")
+                D = json.loads(((pathlib.Path(a.de) if land == "de" else ROOT) / "data/events.json").read_text()); soll = sum(1 for e in D["events"] if e["end"] >= "2026-12-23" and e.get("status") != "cancelled")
+                ok(ev == soll and g.locator(".pl").count() == n, f"{land} {l} {w}: alle {soll} Termine auf Karte oder in der Liste, {n} Orte", (ev, soll))
+                if a.bilder and l == "de": g.screenshot(path=f"{a.bilder}/sk-{land}-{w}.png")
+                g.locator(".pl").nth(3).click(); g.wait_for_timeout(400); ok(g.locator(".maplibregl-popup h2").count() == 1 and g.evaluate("document.documentElement.scrollWidth<=innerWidth"), f"{land} {l} {w}: Ort öffnet sich, kein Querscrollen")
+                if a.bilder and l == "de": g.screenshot(path=f"{a.bilder}/sk-{land}-{w}-ort.png")
+                g.goto(f"{B}neu/?land={land}&lang={l}"); g.wait_for_selector("#o li"); ok(g.evaluate("document.documentElement.scrollWidth<=innerWidth"), f"{land} {l} {w}: Was ist neu, {g.locator('#o li').count()} Einträge")
+                if a.bilder and l == "de": g.screenshot(path=f"{a.bilder}/neu-{land}-{w}.png")
+                ok(not er, "keine Skriptfehler", er); c.close()
+    c = br.new_context(viewport={"width": 390, "height": 844}); g = c.new_page(); c.route("**/raw.githubusercontent.com/**", raw); hit = []; c.route("**/tiles.openfreemap.org/**", lambda r: (hit.append(1), r.abort())); g.goto(B + "strassenkarte/?land=de"); g.wait_for_selector(".pl"); g.wait_for_timeout(500); ok(g.locator("#gate").is_visible() and not hit, "Direktaufruf lädt nichts von Dritten vor dem Klick")
+    g.click("#go"); g.wait_for_selector(".pin"); g.wait_for_timeout(800); ok(g.locator("#err").is_visible() and g.locator(".pin").count() > 0, "Kartendienst weg: Hinweis erscheint, Orte bleiben"); br.close()
+print("OK" if not bad else f"{len(bad)} FEHLER"); sys.exit(bool(bad))

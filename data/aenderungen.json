@@ -1,0 +1,1243 @@
+{
+ "stand": "b6f1b05ceb4cf45afe68693615c121a14dce6428",
+ "eintraege": [
+  {
+   "zeit": "2026-12-23T00:26",
+   "wer": "Claude",
+   "grund": "Beschluss der Redaktion (Kalenderbauer, UX, Redakteur, Marketing)",
+   "seite": [
+    "Karte startet mit dem, was bald ist: Deutschland 30 Tage, Japan 3 Monate",
+    "Zahlen zählen nur noch Termine, Erwartetes steht extra",
+    "Ortsnamen auf der Karte sind antippbar",
+    "Liste zeigt je Gruppe zuerst 8 Termine",
+    "Neu: Straßenkarte mit allen Orten auf Basis von OpenStreetMap",
+    "Neu: Seite Was ist neu",
+    "Region teilen, Vorschaubilder für geteilte Links"
+   ]
+  },
+  {
+   "zeit": "2026-12-23T00:03",
+   "wer": "Agent",
+   "grund": "Radar aufgeräumt: fünf Regeln, bestätigte Termine in den Kalender",
+   "radar": {
+    "neu": 0,
+    "weg": 14
+   },
+   "seite": [
+    "Radar aufgeräumt: fünf Regeln, bestätigte Termine in den Kalender"
+   ]
+  },
+  {
+   "zeit": "2026-12-22T23:50",
+   "wer": "Claude",
+   "grund": "",
+   "seite": [
+    "Karte statt Regionsknöpfe: Rückweg, Bundesland in der Adresse, feste Kopfzeile"
+   ]
+  },
+  {
+   "zeit": "2026-12-22T23:27",
+   "wer": "Claude",
+   "grund": "",
+   "seite": [
+    "Kopfleiste: Regionen und Zeitraum in einer Zeile, Fokusrahmen nur bei Tastatur"
+   ]
+  },
+  {
+   "zeit": "2026-12-22T15:09",
+   "wer": "Claude",
+   "grund": "",
+   "seite": [
+    "Bald zuerst, Zeitraumfilter, Merkliste mit Kalenderdatei und Teilen, Newsletter-Hinweis"
+   ]
+  },
+  {
+   "zeit": "2026-12-22T14:35",
+   "wer": "Claude",
+   "grund": "",
+   "seite": [
+    "Deutschland: Region Rhein-Ruhr statt Düsseldorf (Düsseldorf, Köln, Essen, Dortmund, Neuss, Remscheid und Umland)"
+   ]
+  },
+  {
+   "zeit": "2026-12-22T14:04",
+   "wer": "Agent",
+   "grund": "KŌGEI-KOYOMI 2026-12-22: Zweiter Lauf, 5 vorläufige Termine bestätigt, Aizu-Kerzenfest, Bizen-Museum und Upopoy neu, 6 Radar-Einträge für Tohoku, Okinawa und Setouchi",
+   "neu": [
+    {
+     "id": "upopoy-themen-ausstellung-11",
+     "titel": {
+      "ja": "第11回テーマ展示「収蔵資料展」(仮)(国立アイヌ民族博物館)",
+      "de": "Ainu-Sammlung: 11. Themenausstellung im Nationalen Ainu-Museum (Arbeitstitel)",
+      "en": "Ainu collection: 11th theme exhibition at the National Ainu Museum (working title)"
+     },
+     "start": "2026-12-12",
+     "ende": "2027-02-14",
+     "ort": "Shiraoi",
+     "url": "https://ainu-upopoy.go.jp/wp/wp-content/uploads/2026/07/2026schedule-260704.pdf"
+    },
+    {
+     "id": "bizen-kaneshige-toyo-2027",
+     "titel": {
+      "ja": "金重陶陽展 生誕130年・没後60年記念(備前市美術館)",
+      "de": "Kaneshige Tōyō: Bizen-Keramik des ersten lebenden Nationalschatzes",
+      "en": "Kaneshige Toyo: Bizen ware by its first Living National Treasure"
+     },
+     "start": "2027-01-05",
+     "ende": "2027-05-09",
+     "ort": "Bizen",
+     "url": "https://www.okayama-kanko.jp/event/detail_1003118.html"
+    },
+    {
+     "id": "aizu-erosoku-matsuri-2027",
+     "titel": {
+      "ja": "会津絵ろうそくまつり ゆきほたる 2027",
+      "de": "Fest der bemalten Kerzen in Aizu-Wakamatsu",
+      "en": "Aizu painted candle festival"
+     },
+     "start": "2027-02-12",
+     "ende": "2027-02-13",
+     "ort": "Aizu-Wakamatsu",
+     "url": "https://www.aizukanko.com/event/83"
+    }
+   ],
+   "geaendert": [
+    {
+     "id": "mingeikan-yanagi-shushu-2027",
+     "titel": {
+      "ja": "創設90年記念 柳宗悦・蒐集物語(日本民藝館)",
+      "de": "Soetsu Yanagi und seine Sammlung: 90 Jahre Mingeikan",
+      "en": "Soetsu Yanagi and his collection: 90 years of the Mingeikan"
+     },
+     "start": "2027-01-06",
+     "ende": "2027-03-10",
+     "ort": "Tokyo, Meguro",
+     "url": "https://mingeikan.or.jp/schedule/2026-2027/",
+     "details": [
+      {
+       "feld": "Quelle",
+       "alt": "https://mingeikan.or.jp/special/?lang=en",
+       "neu": "https://mingeikan.or.jp/schedule/2026-2027/"
+      }
+     ]
+    },
+    {
+     "id": "haibara-sano-2027",
+     "titel": {
+      "ja": "榛原(はいばら)の藝術とデザイン 和紙がおりなす日本の美(佐野美術館)",
+      "de": "Haibara: Kunst und Design aus Washi-Papier",
+      "en": "Haibara: art and design in washi paper"
+     },
+     "start": "2027-01-08",
+     "ende": "2027-04-04",
+     "ort": "Mishima",
+     "url": "https://sanobi.or.jp/exhibition/haibara_2026/",
+     "details": [
+      {
+       "feld": "Status",
+       "alt": "tentative",
+       "neu": "confirmed"
+      },
+      {
+       "feld": "Uhrzeit",
+       "alt": "",
+       "neu": "10 bis 17 Uhr, Einlass bis 16:30"
+      },
+      {
+       "feld": "Preis",
+       "alt": "",
+       "neu": "1.400 Yen"
+      },
+      {
+       "feld": "Quelle",
+       "alt": "https://www.tokyoartbeat.com/events/eventCategoryId/7sZvS1ULT01iKZiN1aMCfx",
+       "neu": "https://sanobi.or.jp/exhibition/haibara_2026/"
+      }
+     ]
+    },
+    {
+     "id": "sendai-shokuninten-2027",
+     "titel": {
+      "ja": "第30回 全国職人技展(仙台三越)",
+      "de": "30. Ausstellung japanischer Handwerkskunst im Mitsukoshi Sendai",
+      "en": "30th national artisan crafts fair, Mitsukoshi Sendai"
+     },
+     "start": "2027-01-13",
+     "ende": "2027-01-18",
+     "ort": "Sendai",
+     "url": "https://www.mitsukoshi.mistore.jp/sendai/shops/other/other_shopnews/kougei/exhibition-of-artisan-crafts.html",
+     "details": [
+      {
+       "feld": "Status",
+       "alt": "tentative",
+       "neu": "confirmed"
+      },
+      {
+       "feld": "Quelle",
+       "alt": "http://futakataya.com/event/2027/",
+       "neu": "https://www.mitsukoshi.mistore.jp/sendai/shops/other/other_shopnews/kougei/exhibition-of-artisan-crafts.html"
+      },
+      {
+       "feld": "Titel",
+       "alt": "Handwerker aus ganz Japan im Mitsukoshi Sendai",
+       "neu": "30. Ausstellung japanischer Handwerkskunst im Mitsukoshi Sendai"
+      }
+     ]
+    },
+    {
+     "id": "seto-toso-matsuri-2027",
+     "titel": {
+      "ja": "せと陶祖まつり",
+      "de": "Fest des Töpferahnen in Seto",
+      "en": "Seto festival of the founding potter"
+     },
+     "start": "2027-04-17",
+     "ende": "2027-04-18",
+     "ort": "Seto",
+     "url": "https://www.seto-marutto.info/event-post/setotousomatsuri2027/",
+     "details": [
+      {
+       "feld": "Status",
+       "alt": "tentative",
+       "neu": "confirmed"
+      }
+     ]
+    },
+    {
+     "id": "field-of-craft-kurashiki-2027",
+     "titel": {
+      "ja": "フィールドオブクラフト倉敷2027",
+      "de": "Field of Craft Kurashiki",
+      "en": "Field of Craft Kurashiki"
+     },
+     "start": "2027-05-15",
+     "ende": "2027-05-16",
+     "ort": "Kurashiki",
+     "url": "https://field-of-craft.com/foc2027/10839/",
+     "details": [
+      {
+       "feld": "Status",
+       "alt": "tentative",
+       "neu": "confirmed"
+      },
+      {
+       "feld": "Uhrzeit",
+       "alt": "10 bis 17 Uhr, Sonntag bis 16:30 Uhr",
+       "neu": "10 bis 17 Uhr, am 16. Mai bis 16:30"
+      }
+     ]
+    },
+    {
+     "id": "setomono-matsuri-2027",
+     "titel": {
+      "ja": "せともの祭",
+      "de": "Setomono-Fest Seto",
+      "en": "Seto Setomono festival"
+     },
+     "start": "2027-09-11",
+     "ende": "2027-09-12",
+     "ort": "Seto",
+     "url": "https://www.seto-marutto.info/event-post/setomonomatsuri2027/",
+     "details": [
+      {
+       "feld": "Status",
+       "alt": "tentative",
+       "neu": "confirmed"
+      },
+      {
+       "feld": "Quelle",
+       "alt": "https://aichinow.pref.aichi.jp/tw/spots/detail/65/",
+       "neu": "https://www.seto-marutto.info/event-post/setomonomatsuri2027/"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "neu": 6,
+    "weg": 0
+   }
+  },
+  {
+   "zeit": "2026-12-22T13:57",
+   "wer": "Claude",
+   "grund": "",
+   "seite": [
+    "Zeile Stand und Hinweis auf alte Daten folgen den Live-Daten"
+   ]
+  },
+  {
+   "zeit": "2026-12-22T13:54",
+   "wer": "Agent",
+   "grund": "KŌGEI-KOYOMI 2026-12-22: 39 Termine nachgeprüft, Kagawa-Station des Dento Kogeiten und Ishikawa im Wako neu, Großer Keramikmarkt bestätigt, Empfehlungen bis 18.1.",
+   "neu": [
+    {
+     "id": "dento-kogeiten-73-kagawa",
+     "titel": {
+      "ja": "第73回日本伝統工芸展 香川展",
+      "de": "73. Japanische Kunsthandwerksausstellung, Station Takamatsu",
+      "en": "73rd Japan Traditional Kogei Exhibition, Takamatsu stop"
+     },
+     "start": "2027-01-02",
+     "ende": "2027-01-17",
+     "ort": "Takamatsu",
+     "url": "https://www.nihonkogeikai.or.jp/exhibition/honten/73/?tab=info"
+    },
+    {
+     "id": "wako-ishikawa-kogei-2027",
+     "titel": {
+      "ja": "第3回 いしかわの工芸 風土に育まれた技と美(銀座・和光)",
+      "de": "Kunsthandwerk aus Ishikawa im Wako, Ginza",
+      "en": "Crafts of Ishikawa at Wako, Ginza"
+     },
+     "start": "2027-01-14",
+     "ende": "2027-01-24",
+     "ort": "Tokyo, Chuo",
+     "url": "https://koubo.jp/press-release/prtimes/c25779_r374"
+    }
+   ],
+   "geaendert": [
+    {
+     "id": "daitoukiichi-oyama-2027",
+     "titel": {
+      "ja": "全国大陶器市(小山)",
+      "de": "Großer Keramikmarkt Oyama",
+      "en": "Great pottery market Oyama"
+     },
+     "start": "2027-01-09",
+     "ende": "2027-01-17",
+     "ort": "Oyama",
+     "url": "https://dai-toukiichi.com/event/2027oyama",
+     "details": [
+      {
+       "feld": "Status",
+       "alt": "tentative",
+       "neu": "confirmed"
+      }
+     ]
+    },
+    {
+     "id": "daitoukiichi-ecopa-2027",
+     "titel": {
+      "ja": "全国大陶器市(エコパ)",
+      "de": "Großer Keramikmarkt Fukuroi",
+      "en": "Great pottery market Fukuroi"
+     },
+     "start": "2027-01-23",
+     "ende": "2027-01-31",
+     "ort": "Fukuroi",
+     "url": "https://dai-toukiichi.com/event/2027ecopa",
+     "details": [
+      {
+       "feld": "Status",
+       "alt": "tentative",
+       "neu": "confirmed"
+      },
+      {
+       "feld": "Uhrzeit",
+       "alt": "9:30 bis 17 Uhr, am letzten Tag bis 16 Uhr",
+       "neu": ""
+      }
+     ]
+    },
+    {
+     "id": "daitoukiichi-omiya-2027",
+     "titel": {
+      "ja": "全国大陶器市(大宮第二公園)",
+      "de": "Großer Keramikmarkt Omiya",
+      "en": "Great pottery market Omiya"
+     },
+     "start": "2027-02-05",
+     "ende": "2027-02-19",
+     "ort": "Saitama",
+     "url": "https://dai-toukiichi.com/event/2027omiya",
+     "details": [
+      {
+       "feld": "Status",
+       "alt": "tentative",
+       "neu": "confirmed"
+      },
+      {
+       "feld": "Uhrzeit",
+       "alt": "9:30 bis 17 Uhr, am letzten Tag bis 16 Uhr",
+       "neu": ""
+      }
+     ]
+    },
+    {
+     "id": "utsuwa-kurashi-tokyo-2027",
+     "titel": {
+      "ja": "器と暮らし市 in 東京",
+      "de": "Markt für Keramik und Wohnen, Tachikawa",
+      "en": "Pottery and living market, Tachikawa"
+     },
+     "start": "2027-02-27",
+     "ende": "2027-02-28",
+     "ort": "Tokyo, Tachikawa",
+     "url": "https://utsuwatokurashi.jp/tokyo/",
+     "details": [
+      {
+       "feld": "Status",
+       "alt": "tentative",
+       "neu": "confirmed"
+      }
+     ]
+    },
+    {
+     "id": "yomitan-yachimun-ichi-2027",
+     "titel": {
+      "ja": "第34回 読谷やちむん市",
+      "de": "Yachimun-Markt Yomitan",
+      "en": "Yomitan Yachimun market"
+     },
+     "start": "2027-02-27",
+     "ende": "2027-02-28",
+     "ort": "Yomitan",
+     "url": "https://www.okinawastory.jp/event/600023133",
+     "details": [
+      {
+       "feld": "Status",
+       "alt": "tentative",
+       "neu": "confirmed"
+      },
+      {
+       "feld": "Ort",
+       "alt": "Yomitan",
+       "neu": "Platz vor dem Bauernmarkt JA Yunta"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "neu": 2,
+    "weg": 0
+   }
+  },
+  {
+   "zeit": "2026-12-22T10:56",
+   "wer": "Agent",
+   "grund": "Japan: 61 weitere Termine, Radar auf der Karte, Instagram-Regel",
+   "neu": [
+    {
+     "id": "tobu-shokuninten-25",
+     "titel": {
+      "ja": "第25回 日本の職人展(池袋東武)",
+      "de": "25. Ausstellung japanischer Handwerker bei Tobu Ikebukuro",
+      "en": "25th Japanese craftspeople fair at Tobu Ikebukuro"
+     },
+     "start": "2026-12-17",
+     "ende": "2027-01-05",
+     "ort": "Tokyo, Toshima",
+     "url": "https://www.tobu-dept.jp/ikebukuro/event/detail/9408"
+    },
+    {
+     "id": "kasama-irodori-hatsugamaichi-2027",
+     "titel": {
+      "ja": "彩初窯市(笠間)",
+      "de": "Neujahrs-Keramikmarkt Kasama",
+      "en": "Kasama New Year pottery market"
+     },
+     "start": "2027-01-02",
+     "ende": "2027-01-05",
+     "ort": "Kasama",
+     "url": "https://tabi-mag.jp/kasama-irodori/",
+     "aus_radar": true
+    },
+    {
+     "id": "haibara-sano-2027",
+     "titel": {
+      "ja": "榛原のデザイン 和紙がおりなす日本の美(佐野美術館)",
+      "de": "Haibara: Kunst und Design aus Washi-Papier",
+      "en": "Haibara: art and design in washi paper"
+     },
+     "start": "2027-01-08",
+     "ende": "2027-04-04",
+     "ort": "Mishima",
+     "url": "https://www.tokyoartbeat.com/events/eventCategoryId/7sZvS1ULT01iKZiN1aMCfx"
+    },
+    {
+     "id": "daitoukiichi-oyama-2027",
+     "titel": {
+      "ja": "全国大陶器市(小山)",
+      "de": "Großer Keramikmarkt Oyama",
+      "en": "Great pottery market Oyama"
+     },
+     "start": "2027-01-09",
+     "ende": "2027-01-17",
+     "ort": "Oyama",
+     "url": "https://dai-toukiichi.com/event/2027oyama"
+    },
+    {
+     "id": "ishikawa-jitsuen-2027",
+     "titel": {
+      "ja": "伝統工芸士の実演(いしかわ生活工芸ミュージアム)",
+      "de": "Handwerker bei der Arbeit: Kunsthandwerksmuseum Kanazawa",
+      "en": "Craftspeople at work: Ishikawa craft museum, Kanazawa"
+     },
+     "start": "2027-01-09",
+     "ende": "2027-02-28",
+     "ort": "Kanazawa",
+     "url": "http://www.ishikawa-densankan.jp/demonstration/"
+    },
+    {
+     "id": "nooog-ceramic-season-2027",
+     "titel": {
+      "ja": "CERAMIC SEASON 2027(Gallery NOOOG)",
+      "de": "Ceramic Season: vier Töpfer in Torigoe",
+      "en": "Ceramic Season: four potters in Torigoe"
+     },
+     "start": "2027-01-09",
+     "ende": "2027-02-28",
+     "ort": "Tokyo, Taito",
+     "url": "https://topics.smt.docomo.ne.jp/article/eventbank/region/eventbank-10659241"
+    },
+    {
+     "id": "sendai-shokuninten-2027",
+     "titel": {
+      "ja": "全国職人技展(仙台三越)",
+      "de": "Handwerker aus ganz Japan im Mitsukoshi Sendai",
+      "en": "Craftspeople from all over Japan at Mitsukoshi Sendai"
+     },
+     "start": "2027-01-13",
+     "ende": "2027-01-18",
+     "ort": "Sendai",
+     "url": "http://futakataya.com/event/2027/"
+    },
+    {
+     "id": "aoyama-kanto-kogeishikai-2027",
+     "titel": {
+      "ja": "関東伝統工芸士会作品コンクール",
+      "de": "Wettbewerb der Handwerksmeister aus Kanto",
+      "en": "Kanto master craftspeople's competition"
+     },
+     "start": "2027-01-15",
+     "ende": "2027-01-21",
+     "ort": "Tokyo, Minato",
+     "url": "https://kougeihin.jp/event/20270108-3/"
+    },
+    {
+     "id": "tableware-festival-2027",
+     "titel": {
+      "ja": "テーブルウェア・フェスティバル2027",
+      "de": "Tableware Festival Tokyo",
+      "en": "Tableware Festival Tokyo"
+     },
+     "start": "2027-01-15",
+     "ende": "2027-01-23",
+     "ort": "Tokyo, Bunkyo",
+     "url": "https://www.event-td.com/tableware/"
+    },
+    {
+     "id": "creators-market-55",
+     "titel": {
+      "ja": "クリエーターズマーケット vol.55",
+      "de": "Creators Market Nagoya",
+      "en": "Creators Market Nagoya"
+     },
+     "start": "2027-01-16",
+     "ende": "2027-01-17",
+     "ort": "Nagoya",
+     "url": "https://shop.jyuzan.jp/tokiichi"
+    },
+    {
+     "id": "zoshigaya-fuyu-toukiichi-2027",
+     "titel": {
+      "ja": "ふゆの陶器市 2027(雑司ヶ谷)",
+      "de": "Winter-Keramikmarkt Zoshigaya",
+      "en": "Zoshigaya winter pottery market"
+     },
+     "start": "2027-01-16",
+     "ende": "2027-01-17",
+     "ort": "Tokyo, Toshima",
+     "url": "https://shop.jyuzan.jp/tokiichi"
+    },
+    {
+     "id": "daitoukiichi-ecopa-2027",
+     "titel": {
+      "ja": "全国大陶器市(エコパ)",
+      "de": "Großer Keramikmarkt Fukuroi",
+      "en": "Great pottery market Fukuroi"
+     },
+     "start": "2027-01-23",
+     "ende": "2027-01-31",
+     "ort": "Fukuroi",
+     "url": "https://dai-toukiichi.com/event/2027ecopa"
+    },
+    {
+     "id": "aoyama-owari-butsugu-2027",
+     "titel": {
+      "ja": "尾張仏具 錺アクセサリー 和悠庵",
+      "de": "Owari-Altarmetall als Schmuck: Wayuan",
+      "en": "Owari altar metalwork as jewellery: Wayuan"
+     },
+     "start": "2027-01-29",
+     "ende": "2027-02-04",
+     "ort": "Tokyo, Minato",
+     "url": "https://kougeihin.jp/event/20270129/"
+    },
+    {
+     "id": "aoyama-akazu-umemura-2027",
+     "titel": {
+      "ja": "赤津焼 梅村晴峰・弄月 親子展",
+      "de": "Akazu-Keramik: Vater und Sohn Umemura",
+      "en": "Akazu ware: Umemura family exhibition"
+     },
+     "start": "2027-02-05",
+     "ende": "2027-02-11",
+     "ort": "Tokyo, Minato",
+     "url": "https://kougeihin.jp/event/20270205-2/"
+    },
+    {
+     "id": "daitoukiichi-omiya-2027",
+     "titel": {
+      "ja": "全国大陶器市(大宮第二公園)",
+      "de": "Großer Keramikmarkt Omiya",
+      "en": "Great pottery market Omiya"
+     },
+     "start": "2027-02-05",
+     "ende": "2027-02-19",
+     "ort": "Saitama",
+     "url": "https://dai-toukiichi.com/event/2027omiya"
+    },
+    {
+     "id": "aoyama-kasama-sannogama-2027",
+     "titel": {
+      "ja": "笠間焼 山王窯 里山からの器だより",
+      "de": "Kasama-Keramik aus dem Sanno-Ofen",
+      "en": "Kasama ware from the Sanno kiln"
+     },
+     "start": "2027-02-19",
+     "ende": "2027-02-25",
+     "ort": "Tokyo, Minato",
+     "url": "https://kougeihin.jp/event/20270219-2/"
+    },
+    {
+     "id": "aoyama-mino-kato-2027",
+     "titel": {
+      "ja": "美濃焼 加藤音 家族の器",
+      "de": "Mino-Keramik für den Familientisch",
+      "en": "Mino ware for the family table"
+     },
+     "start": "2027-02-26",
+     "ende": "2027-03-04",
+     "ort": "Tokyo, Minato",
+     "url": "https://kougeihin.jp/event/20270226/"
+    },
+    {
+     "id": "utsuwa-kurashi-tokyo-2027",
+     "titel": {
+      "ja": "器と暮らし市 in 東京",
+      "de": "Markt für Keramik und Wohnen, Tachikawa",
+      "en": "Pottery and living market, Tachikawa"
+     },
+     "start": "2027-02-27",
+     "ende": "2027-02-28",
+     "ort": "Tokyo, Tachikawa",
+     "url": "https://utsuwatokurashi.jp/tokyo/"
+    },
+    {
+     "id": "yomitan-yachimun-ichi-2027",
+     "titel": {
+      "ja": "読谷やちむん市",
+      "de": "Yachimun-Markt Yomitan",
+      "en": "Yomitan Yachimun market"
+     },
+     "start": "2027-02-27",
+     "ende": "2027-02-28",
+     "ort": "Yomitan",
+     "url": "https://www.okinawastory.jp/event/600023133",
+     "aus_radar": true
+    },
+    {
+     "id": "aoyama-bizen-kogeishi-2027",
+     "titel": {
+      "ja": "備前焼伝統工芸士会 作品展",
+      "de": "Bizen-Keramik der Handwerksmeister",
+      "en": "Bizen ware by certified masters"
+     },
+     "start": "2027-03-05",
+     "ende": "2027-03-18",
+     "ort": "Tokyo, Minato",
+     "url": "https://kougeihin.jp/event/20270305/"
+    },
+    {
+     "id": "aoyama-ise-katagami-2027",
+     "titel": {
+      "ja": "匠の伊勢形紙展",
+      "de": "Ise-Katagami: Meister der Färbeschablonen",
+      "en": "Ise katagami: masters of dyeing stencils"
+     },
+     "start": "2027-03-05",
+     "ende": "2027-03-11",
+     "ort": "Tokyo, Minato",
+     "url": "https://kougeihin.jp/event/20270305-2/"
+    },
+    {
+     "id": "aoyama-nagiso-rokuro-2027",
+     "titel": {
+      "ja": "南木曽ろくろ細工展",
+      "de": "Holzdrechslerei aus Nagiso",
+      "en": "Woodturning from Nagiso"
+     },
+     "start": "2027-03-12",
+     "ende": "2027-03-18",
+     "ort": "Tokyo, Minato",
+     "url": "https://kougeihin.jp/event/20270312/"
+    },
+    {
+     "id": "ceramic-valley-craft-camp-2027",
+     "titel": {
+      "ja": "CERAMIC VALLEY CRAFT CAMP 美濃'27",
+      "de": "Ceramic Valley Craft Camp Mino",
+      "en": "Ceramic Valley Craft Camp Mino"
+     },
+     "start": "2027-03-13",
+     "ende": "2027-03-14",
+     "ort": "Tajimi",
+     "url": "https://ccc-mino.com/"
+    },
+    {
+     "id": "aoyama-imari-arita-2027",
+     "titel": {
+      "ja": "伊万里・有田焼 伝統工芸職人展",
+      "de": "Imari und Arita: Porzellan der Handwerksmeister",
+      "en": "Imari and Arita porcelain by master craftspeople"
+     },
+     "start": "2027-03-19",
+     "ende": "2027-04-01",
+     "ort": "Tokyo, Minato",
+     "url": "https://kougeihin.jp/event/20270319/"
+    },
+    {
+     "id": "aoyama-sanshu-onigawara-2027",
+     "titel": {
+      "ja": "三州鬼瓦 梶川賢司「守護鬼瓦・飾り瓦展」",
+      "de": "Onigawara: Dachgeister von Kajikawa Kenji",
+      "en": "Onigawara roof guardians by Kajikawa Kenji"
+     },
+     "start": "2027-03-19",
+     "ende": "2027-03-25",
+     "ort": "Tokyo, Minato",
+     "url": "https://kougeihin.jp/event/20270319-2/"
+    },
+    {
+     "id": "tojiki-fair-fukuoka-27",
+     "titel": {
+      "ja": "第27回 全国陶磁器フェア in 福岡",
+      "de": "27. Keramikmesse Fukuoka",
+      "en": "27th Fukuoka ceramics fair"
+     },
+     "start": "2027-03-19",
+     "ende": "2027-03-23",
+     "ort": "Fukuoka",
+     "url": "https://tojikifair.jp/"
+    },
+    {
+     "id": "aoyama-bizen-yokoyama-2027",
+     "titel": {
+      "ja": "備前焼 横山伸一 作陶展",
+      "de": "Bizen-Keramik von Yokoyama Shinichi",
+      "en": "Bizen ware by Yokoyama Shinichi"
+     },
+     "start": "2027-03-26",
+     "ende": "2027-04-01",
+     "ort": "Tokyo, Minato",
+     "url": "https://kougeihin.jp/event/20270326/"
+    },
+    {
+     "id": "ashikaga-craft-fair-3",
+     "titel": {
+      "ja": "第3回 毛の国 足利クラフトフェア",
+      "de": "Craft Fair Ashikaga im Kurita-Museum",
+      "en": "Ashikaga craft fair at the Kurita Museum"
+     },
+     "start": "2027-04-03",
+     "ende": "2027-04-04",
+     "ort": "Ashikaga",
+     "url": "https://ashikaga-crafts.com/"
+    },
+    {
+     "id": "shizuoka-tezukuriichi-2027",
+     "titel": {
+      "ja": "ARTS&CRAFT静岡手創り市",
+      "de": "Arts and Craft Shizuoka",
+      "en": "Arts and Craft Shizuoka"
+     },
+     "start": "2027-04-10",
+     "ende": "2027-04-11",
+     "ort": "Shizuoka",
+     "url": "http://www.shizuoka-tezukuriichi.com/",
+     "aus_radar": true
+    },
+    {
+     "id": "seto-toso-matsuri-2027",
+     "titel": {
+      "ja": "せと陶祖まつり",
+      "de": "Fest des Töpferahnen in Seto",
+      "en": "Seto festival of the founding potter"
+     },
+     "start": "2027-04-17",
+     "ende": "2027-04-18",
+     "ort": "Seto",
+     "url": "https://www.seto-marutto.info/event-post/setotousomatsuri2027/"
+    },
+    {
+     "id": "aozora-craft-mito-2027",
+     "titel": {
+      "ja": "あおぞらクラフトいち Spring",
+      "de": "Kunsthandwerk unter freiem Himmel, Mito",
+      "en": "Open-air craft market, Mito"
+     },
+     "start": "2027-04-24",
+     "ende": "2027-04-25",
+     "ort": "Mito",
+     "url": "https://www.aozora-craft-ichi.com/"
+    },
+    {
+     "id": "arita-toukiichi-2027",
+     "titel": {
+      "ja": "有田陶器市",
+      "de": "Keramikmarkt Arita",
+      "en": "Arita pottery fair"
+     },
+     "start": "2027-04-29",
+     "ende": "2027-05-05",
+     "ort": "Arita",
+     "url": "https://www.arita-toukiichi.or.jp/",
+     "aus_radar": true
+    },
+    {
+     "id": "hasami-toukimatsuri-2027",
+     "titel": {
+      "ja": "波佐見陶器まつり",
+      "de": "Keramikfest Hasami",
+      "en": "Hasami pottery festival"
+     },
+     "start": "2027-04-29",
+     "ende": "2027-05-05",
+     "ort": "Hasami",
+     "url": "https://hasamitoukimatsuri.com/",
+     "aus_radar": true
+    },
+    {
+     "id": "karatsu-yakimon-2027",
+     "titel": {
+      "ja": "唐津やきもん祭り",
+      "de": "Karatsu-Keramikfest",
+      "en": "Karatsu pottery festival"
+     },
+     "start": "2027-04-29",
+     "ende": "2027-05-05",
+     "ort": "Karatsu",
+     "url": "https://karatsu-yakimon.com/",
+     "aus_radar": true
+    },
+    {
+     "id": "kasama-himatsuri-2027",
+     "titel": {
+      "ja": "笠間の陶炎祭(ひまつり)",
+      "de": "Himatsuri Kasama",
+      "en": "Kasama Himatsuri"
+     },
+     "start": "2027-04-29",
+     "ende": "2027-05-05",
+     "ort": "Kasama",
+     "url": "https://www.himatsuri.net/",
+     "aus_radar": true
+    },
+    {
+     "id": "mashiko-haru-toukiichi-2027",
+     "titel": {
+      "ja": "益子春の陶器市",
+      "de": "Frühjahrs-Keramikmarkt Mashiko",
+      "en": "Mashiko spring pottery fair"
+     },
+     "start": "2027-04-29",
+     "ende": "2027-05-05",
+     "ort": "Mashiko",
+     "url": "https://toukiichi.mashiko-db.net/",
+     "aus_radar": true
+    },
+    {
+     "id": "hagi-yaki-matsuri-2027",
+     "titel": {
+      "ja": "萩焼まつり",
+      "de": "Hagi-yaki-Fest",
+      "en": "Hagi ware festival"
+     },
+     "start": "2027-05-01",
+     "ende": "2027-05-05",
+     "ort": "Hagi",
+     "url": "https://hagicci.or.jp/hagiyakimaturi/",
+     "aus_radar": true
+    },
+    {
+     "id": "mikawachi-hamazen-2027",
+     "titel": {
+      "ja": "三川内焼 はまぜん祭り",
+      "de": "Hamazen-Fest Mikawachi",
+      "en": "Mikawachi Hamazen festival"
+     },
+     "start": "2027-05-01",
+     "ende": "2027-05-05",
+     "ort": "Sasebo",
+     "url": "https://www.mikawachiware.or.jp/join/hamazen/"
+    },
+    {
+     "id": "shigaraki-2027",
+     "titel": {
+      "ja": "信楽の陶器市(駅前陶器市・セラミック・アート・マーケット)",
+      "de": "Keramikmärkte Shigaraki",
+      "en": "Shigaraki pottery markets"
+     },
+     "start": "2027-05-02",
+     "ende": "2027-05-05",
+     "ort": "Shigaraki",
+     "url": "https://www.shigaraki-sakkaichi.com/",
+     "aus_radar": true
+    },
+    {
+     "id": "echizen-kami-matsuri-2027",
+     "titel": {
+      "ja": "岡太神社・大瀧神社 春の例大祭(紙の神様)",
+      "de": "Frühlingsfest der Papiergöttin, Echizen",
+      "en": "Spring festival of the paper goddess, Echizen"
+     },
+     "start": "2027-05-03",
+     "ende": "2027-05-05",
+     "ort": "Echizen",
+     "url": "https://fuku-e.com/lsc/upfile/spot/0000/1048/1048_1_file.pdf",
+     "aus_radar": true
+    },
+    {
+     "id": "kutani-chawan-matsuri-2027",
+     "titel": {
+      "ja": "九谷茶碗まつり",
+      "de": "Kutani-Schalenfest",
+      "en": "Kutani bowl festival"
+     },
+     "start": "2027-05-03",
+     "ende": "2027-05-05",
+     "ort": "Nomi",
+     "url": "https://kutani-shoukumi.or.jp/festival/",
+     "aus_radar": true
+    },
+    {
+     "id": "toki-minoyaki-matsuri-2027",
+     "titel": {
+      "ja": "土岐美濃焼まつり",
+      "de": "Mino-yaki-Fest Toki",
+      "en": "Toki Mino ware festival"
+     },
+     "start": "2027-05-03",
+     "ende": "2027-05-05",
+     "ort": "Toki",
+     "url": "https://www.toki-minoyaki.jp/",
+     "aus_radar": true
+    },
+    {
+     "id": "akazu-kamanosato-2027",
+     "titel": {
+      "ja": "赤津窯の里めぐり",
+      "de": "Rundgang durch das Töpferdorf Akazu",
+      "en": "Akazu kiln village walk"
+     },
+     "start": "2027-05-08",
+     "ende": "2027-05-09",
+     "ort": "Seto",
+     "url": "https://akazuyaki.wixsite.com/seto/general-8"
+    },
+    {
+     "id": "field-of-craft-kurashiki-2027",
+     "titel": {
+      "ja": "フィールドオブクラフト倉敷2027",
+      "de": "Field of Craft Kurashiki",
+      "en": "Field of Craft Kurashiki"
+     },
+     "start": "2027-05-15",
+     "ende": "2027-05-16",
+     "ort": "Kurashiki",
+     "url": "https://field-of-craft.com/foc2027/10839/"
+    },
+    {
+     "id": "yokkaichi-banko-2027",
+     "titel": {
+      "ja": "四日市ばんこ焼陶器まつり",
+      "de": "Banko-Keramikfest Yokkaichi",
+      "en": "Yokkaichi Banko ware festival"
+     },
+     "start": "2027-05-15",
+     "ende": "2027-05-16",
+     "ort": "Yokkaichi",
+     "url": "http://bankonosato.jp/wp/matsuri-2/"
+    },
+    {
+     "id": "sanjo-craft-fair-18",
+     "titel": {
+      "ja": "第18回 三条クラフトフェア",
+      "de": "18. Craft Fair Sanjo",
+      "en": "18th Sanjo craft fair"
+     },
+     "start": "2027-05-22",
+     "ende": "2027-05-23",
+     "ort": "Sanjo",
+     "url": "https://sanjocraft.com/"
+    },
+    {
+     "id": "utsuwa-fair-himeji-2027",
+     "titel": {
+      "ja": "全国くらしの器フェア in 姫路",
+      "de": "Geschirrmesse Himeji",
+      "en": "Himeji tableware fair"
+     },
+     "start": "2027-06-03",
+     "ende": "2027-06-07",
+     "ort": "Himeji",
+     "url": "https://yokakikaku.com/himeji/outline/"
+    },
+    {
+     "id": "niwanowa-2027",
+     "titel": {
+      "ja": "にわのわ アート&クラフトフェア・チバ",
+      "de": "Niwanowa Art and Craft Fair, Sakura",
+      "en": "Niwanowa Art and Craft Fair, Sakura"
+     },
+     "start": "2027-06-05",
+     "ende": "2027-06-06",
+     "ort": "Sakura",
+     "url": "https://niwanowa.info/",
+     "aus_radar": true
+    },
+    {
+     "id": "yokohama-handmade-marche-2027",
+     "titel": {
+      "ja": "ヨコハマハンドメイドマルシェ2027",
+      "de": "Handmade Marche Yokohama",
+      "en": "Yokohama Handmade Marche"
+     },
+     "start": "2027-06-26",
+     "ende": "2027-06-27",
+     "ort": "Yokohama",
+     "url": "https://handmade-marche.jp/"
+    },
+    {
+     "id": "yakimono-fair-miyagi-2027",
+     "titel": {
+      "ja": "全国やきものフェア in みやぎ",
+      "de": "Keramikmesse Miyagi",
+      "en": "Miyagi ceramics fair"
+     },
+     "start": "2027-07-15",
+     "ende": "2027-07-19",
+     "ort": "Sendai",
+     "url": "https://yakimono.miyagi.jp/"
+    },
+    {
+     "id": "hirosaki-neputa-2027",
+     "titel": {
+      "ja": "弘前ねぷたまつり",
+      "de": "Neputa Hirosaki",
+      "en": "Hirosaki Neputa"
+     },
+     "start": "2027-08-01",
+     "ende": "2027-08-07",
+     "ort": "Hirosaki",
+     "url": "https://prtimes.jp/main/html/rd/p/000000002.000183298.html",
+     "aus_radar": true
+    },
+    {
+     "id": "gojo-wakamiya-toukisai-2027",
+     "titel": {
+      "ja": "五条若宮陶器祭",
+      "de": "Keramikfest Gojo-Wakamiya",
+      "en": "Gojo-Wakamiya pottery festival"
+     },
+     "start": "2027-08-07",
+     "ende": "2027-08-10",
+     "ort": "Kyoto",
+     "url": "https://ja.kyoto.travel/event/single.php?event_id=3407",
+     "aus_radar": true
+    },
+    {
+     "id": "gojozaka-touki-matsuri-2027",
+     "titel": {
+      "ja": "京都五条坂陶器まつり",
+      "de": "Keramikfest Gojozaka in Kyoto",
+      "en": "Gojozaka pottery festival, Kyoto"
+     },
+     "start": "2027-08-07",
+     "ende": "2027-08-10",
+     "ort": "Kyoto",
+     "url": "https://www.toukimaturi.gr.jp/"
+    },
+    {
+     "id": "kakunodate-matsuri-2027",
+     "titel": {
+      "ja": "角館のお祭り",
+      "de": "Fest von Kakunodate",
+      "en": "Kakunodate festival"
+     },
+     "start": "2027-09-07",
+     "ende": "2027-09-09",
+     "ort": "Semboku",
+     "url": "https://tazawako-kakunodate.com/events/18589/",
+     "aus_radar": true
+    },
+    {
+     "id": "setomono-matsuri-2027",
+     "titel": {
+      "ja": "せともの祭",
+      "de": "Setomono-Fest Seto",
+      "en": "Seto Setomono festival"
+     },
+     "start": "2027-09-11",
+     "ende": "2027-09-12",
+     "ort": "Seto",
+     "url": "https://aichinow.pref.aichi.jp/tw/spots/detail/65/",
+     "aus_radar": true
+    },
+    {
+     "id": "mino-intl-ceramics-2027",
+     "titel": {
+      "ja": "第14回 国際陶磁器展 美濃",
+      "de": "14. Internationale Keramikausstellung Mino",
+      "en": "14th International Ceramics Competition Mino"
+     },
+     "start": "2027-10-08",
+     "ende": "2027-11-07",
+     "ort": "Tajimi",
+     "url": "https://www.icfmino.com/en/festival-en",
+     "aus_radar": true
+    },
+    {
+     "id": "hokyoji-ningyo-kuyo-2027",
+     "titel": {
+      "ja": "人形供養祭(宝鏡寺・人形寺)",
+      "de": "Puppengedenken im Puppentempel Hokyoji",
+      "en": "Doll memorial at the doll temple Hokyoji"
+     },
+     "start": "2027-10-14",
+     "ende": "2027-10-14",
+     "ort": "Kyoto, Kamigyo",
+     "url": "https://ja.kyoto.travel/event/single.php?event_id=5057",
+     "aus_radar": true
+    },
+    {
+     "id": "karatsu-kunchi-2027",
+     "titel": {
+      "ja": "唐津くんち",
+      "de": "Karatsu Kunchi",
+      "en": "Karatsu Kunchi"
+     },
+     "start": "2027-11-02",
+     "ende": "2027-11-04",
+     "ort": "Karatsu",
+     "url": "https://watabi.org/articles/japan-festivals-2027",
+     "aus_radar": true
+    },
+    {
+     "id": "fushimi-inari-hitakisai-2027",
+     "titel": {
+      "ja": "伏見稲荷大社 火焚祭(ふいご祭の日)",
+      "de": "Feuerfest Fushimi Inari am Tag der Schmiede",
+      "en": "Fushimi Inari fire festival on the smiths' day"
+     },
+     "start": "2027-11-08",
+     "ende": "2027-11-08",
+     "ort": "Kyoto, Fushimi",
+     "url": "https://ja.kyoto.travel/event/single.php?event_id=6988",
+     "aus_radar": true
+    },
+    {
+     "id": "fude-kuyo-shogakuan-2027",
+     "titel": {
+      "ja": "筆供養(東福寺 正覚庵)",
+      "de": "Pinselgedenken am Shogakuan",
+      "en": "Brush memorial at Shogakuan"
+     },
+     "start": "2027-11-23",
+     "ende": "2027-11-23",
+     "ort": "Kyoto, Higashiyama",
+     "url": "https://ja.kyoto.travel/event/single.php?event_id=4985",
+     "aus_radar": true
+    },
+    {
+     "id": "chichibu-yomatsuri-2027",
+     "titel": {
+      "ja": "秩父夜祭",
+      "de": "Nachtfest Chichibu",
+      "en": "Chichibu night festival"
+     },
+     "start": "2027-12-02",
+     "ende": "2027-12-03",
+     "ort": "Chichibu",
+     "url": "https://watabi.org/articles/japan-festivals-2027",
+     "aus_radar": true
+    }
+   ],
+   "radar": {
+    "neu": 0,
+    "weg": 24
+   },
+   "seite": [
+    "Japan: 61 weitere Termine, Radar auf der Karte, Instagram-Regel"
+   ]
+  },
+  {
+   "zeit": "2026-12-22T10:15",
+   "wer": "Claude",
+   "grund": "",
+   "seite": [
+    "Befunde des Webdesigner-Checks behoben"
+   ]
+  },
+  {
+   "zeit": "2026-12-22T09:59",
+   "wer": "Claude",
+   "grund": "",
+   "seite": [
+    "Anleitung, Prüfskript und README auf das neue Konzept umgestellt"
+   ]
+  },
+  {
+   "zeit": "2026-12-22T09:56",
+   "wer": "Claude",
+   "grund": "",
+   "seite": [
+    "Neues Konzept: gemeinsame Vorlage für Deutschland und Japan, Regionalkarten, feste Orte (Arbeitsstand, nicht live)"
+   ]
+  },
+  {
+   "zeit": "2026-12-22T03:44",
+   "wer": "Claude",
+   "grund": "",
+   "seite": [
+    "Kalender im Craftkai-Layout: Kopf, Fuß mit Impressum und Datenschutz, Schriften lokal"
+   ]
+  },
+  {
+   "zeit": "2026-12-17T00:19",
+   "wer": "Claude",
+   "grund": "",
+   "seite": [
+    "Karte: maxZoom festlegen, sonst rechnet die Gruppierung endlos"
+   ]
+  },
+  {
+   "zeit": "2026-12-17T00:14",
+   "wer": "Claude",
+   "grund": "",
+   "seite": [
+    "Karte: WebGL-Prüfung für MapLibre 4"
+   ]
+  },
+  {
+   "zeit": "2026-12-17T00:12",
+   "wer": "Agent",
+   "grund": "Englische Version: Reiter EN, alle Einträge auf Englisch, Kartenbeschriftung je Sprache",
+   "start": 39,
+   "seite": [
+    "Englische Version: Reiter EN, alle Einträge auf Englisch, Kartenbeschriftung je Sprache"
+   ]
+  }
+ ]
+}

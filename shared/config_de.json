@@ -2082,8 +2082,9 @@
   "duesseldorf": "rheinruhr"
  },
  "tapHint": {
-  "de": "Tippe auf einen Ort oder ein Bundesland.",
-  "en": "Tap a place or a state.",
-  "ja": "都市か州を押してください。"
- }
+  "de": "Zahl = Termine. Tippe auf Punkt oder Namen.",
+  "en": "Number = events. Tap a dot or a name.",
+  "ja": "数字＝件数。点か地名を押してください。"
+ },
+ "startWhen": "30"
 }

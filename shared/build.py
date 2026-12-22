@@ -44,6 +44,8 @@ else:
     U = "https://calendar.craftkai.com/"
     alt = f'<link rel="alternate" type="text/html" href="{{}}" title="{{}}">'
     for k, rel, fb in (("jp", "", "fonts/"), ("de", "deutschland/", "../fonts/")):
-        links = f'<link rel="canonical" href="{U}{rel}">\n<link rel="preload" href="{fb}inter-tight-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>\n<link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin>'
+        og = {"de": ("Japan in Deutschland: Termine auf einer Karte", "Ausstellungen, Feste, Märkte, Konzerte und Messen mit Japanbezug."), "jp": ("Handwerk in Japan: Märkte, Werkstätten, Feste auf einer Karte", "Der Craftkai-Kalender für Reisende, die Handwerk erleben wollen.")}[k]
+        meta = "".join(f'<meta property="og:{a_}" content="{b_}">\n' for a_, b_ in (("type", "website"), ("site_name", "Craftkai"), ("title", og[0]), ("description", og[1]), ("url", U + rel), ("image", f"{U}bilder/teilen-{k}.png"), ("image:width", "1200"), ("image:height", "630"))) + '<meta name="twitter:card" content="summary_large_image">\n'
+        links = meta + f'<link rel="canonical" href="{U}{rel}">\n<link rel="preload" href="{fb}inter-tight-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>\n<link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin>'
         h = page({"start": k, "base": BASE, k: part[k]}, part[k]["config"], fb, links)
         p = pathlib.Path(a.out) / rel / "index.html"; p.parent.mkdir(parents=True, exist_ok=True); p.write_text(h, encoding="utf-8"); print("wrote", p, len(h.encode()) // 1024, "KB")
