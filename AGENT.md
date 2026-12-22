@@ -8,6 +8,14 @@ Die Seite entsteht zusammen mit dem Deutschland-Kalender (`docs/deutschland/inde
 
 **Reihenfolge bei knappem Webkontingent:** 1. Termine der nächsten 10 Wochen nachprüfen, 2. offene Punkte aus dem letzten Protokoll, 3. fällige Quellen und Neues, 4. Empfehlungen für vier Wochen, 5. prüfen, veröffentlichen, Bericht.
 
+## Nachlauf
+
+Der Hauptlauf ist am 1. und 15., der Nachlauf am 8. und 22.. Beide haben je höchstens 100 Webaufrufe.
+
+- **Hauptlauf:** nahe Termine prüfen, Neues suchen, Empfehlungen für vier Wochen setzen, Bericht an Gerd. Er nennt auch, was der Nachlauf davor neu aufgenommen hat.
+- **Nachlauf:** zuerst `## Offen` aus dem letzten Protokoll, dann Termine der nächsten 14 Tage auf Absagen, vorläufige Termine, fällige Quellen und Stammliste, Regionen mit wenigen Terminen. Empfehlungen nur bei Absage oder Verschiebung ändern. Nachricht an Gerd nur bei Absagen, Verschiebungen, Fehlern oder wenn er entscheiden muss.
+- Jeder Lauf schreibt sein eigenes Protokoll und übernimmt Ungeklärtes in dessen `## Offen`. `meta.next_update` ist immer der nächste Hauptlauf.
+
 ## Der Anspruch
 
 KŌGEI-KOYOMI ist das Gegenstück zu KOYOMI, nur in Japan: ein **vollständiges Kompendium aller öffentlichen Veranstaltungen in Japan, bei denen Handwerk im Mittelpunkt steht**, kuratiert für **erlebnisorientierte Deutsche**, die nach Japan reisen oder eine Reise planen.
