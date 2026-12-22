@@ -336,7 +336,7 @@ function country(k){
  if(!STORE[k]&&!Q.get("offline")&&!KK.preview&&window.fetch){
   fetch(C.dataUrl+"?v="+iso(TODAY),{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
    if(!d||!Array.isArray(d.events)||!d.events.length)return;var a=(d.meta||{}).updated||"",b=(KK[k].data.meta||{}).updated||"";
-   if(Date.parse(a)<Date.parse(b))return;STORE[k]=d;if(S.cty!==k)return;if(a===b&&d.events.length===KK[k].data.events.length)return;use(d);keepFocus(render);}).catch(function(){});}
+   if(Date.parse(a)<Date.parse(b))return;STORE[k]=d;if(S.cty!==k)return;if(a===b&&d.events.length===KK[k].data.events.length)return;use(d);keepFocus(all);}).catch(function(){});}
 }
 /* ---------- Bausteine ---------- */
 function when(e){if(e.x)return expLab(e);var a=D(e.start),b=D(e.end);if(e.st==="month")return my(a);if(e.st==="season"&&e.season)return t(e.season);if(e.st==="until")return L==="ja"?dm(b,true)+"まで":(L==="de"?"bis ":"until ")+dm(b,true);

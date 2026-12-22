@@ -114,7 +114,7 @@ with sync_playwright() as p:
     ok(x[0]["ov"] and x[0]["reg"] is None, "Neuer Termin in Zwiesel auf der Deutschlandkarte", x[0]); ok(x[1]["reg"] == "rheinmain" and x[1]["rg"], "Bad Homburg landet automatisch auf Rhein-Main", x[1]); ok(x[2]["in"] and not x[2]["ov"], "Unbekannter Ort ohne Koordinate bleibt in der Liste"); ok(not x[3]["in"], "Abgelaufener Termin verschwindet"); g.context.close()
     # 6 Neue Daten live, ohne Neubau
     c = br.new_context(); g = c.new_page(); j3 = json.loads(json.dumps(j2)); j3["meta"]["updated"] = "2026-12-23T09:00:00+01:00"; g.route("**/raw.githubusercontent.com/**", lambda r: r.fulfill(body=json.dumps(j3), content_type="application/json", headers={"Access-Control-Allow-Origin": "*"})); g.goto(f"{B}/site/?{DAY}"); g.wait_for_timeout(500)
-    ok(g.evaluate("KKtest.ALL.some(e=>e.id==='t-jp')"), "Neue events.json wird ohne Neubau übernommen"); c.close()
+    ok(g.evaluate("KKtest.ALL.some(e=>e.id==='t-jp')"), "Neue events.json wird ohne Neubau übernommen"); ok("23.12.2026" in g.locator("#upd").inner_text(), "Zeile Stand folgt den neuen Daten", g.locator("#upd").inner_text()); c.close()
     g = page("?x=1"); ok(g.evaluate("KKtest.EV.length") > 20, "Eingebaute Fassung, wenn GitHub ausfällt"); g.context.close()
     c = br.new_context(); g = c.new_page(); g.route("**/raw.githubusercontent.com/**", lambda r: r.abort()); g.goto(f"{B}/site/?today=2027-02-10"); ok(g.locator("#stale").is_visible(), "Hinweis bei Daten älter als 21 Tage"); c.close()
     # 7 Leere Zustände

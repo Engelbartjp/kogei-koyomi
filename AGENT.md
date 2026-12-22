@@ -217,7 +217,7 @@ Weil nur alle zwei Wochen ein Lauf stattfindet, legst Du die Empfehlungen für *
 3. **Veröffentlicht wird nur, wenn `validate.py` mit `OK` endet.** Sonst nichts pushen: Die letzte gute Fassung bleibt online, und Gerd bekommt den Grund im Bericht. Meldet nur `coverage.py` Lücken, weil das Webkontingent verbraucht ist, die geprüften Änderungen veröffentlichen und das Offene unter `## Offen` dokumentieren.
 
 ### 11. Veröffentlichen
-`meta.updated` (ISO-Zeit mit +01:00 oder +02:00), `meta.updated_by` = "biweekly agent", `meta.next_update` = nächster 1. oder 15. Commit mit `data/events.json`, `data/sources.json`, `data/watchlist.json`, `data/runs/<heute>.md` und ggf. Archiv. Push auf `main`. Die Seiten in `docs/` nicht neu bauen; das geschieht nur bei Änderungen in `shared/` und erst nach `shared/test.py`.
+`meta.updated` (ISO-Zeit mit +01:00 oder +02:00, echte Uhrzeit aus `TZ=Europe/Berlin date -Iseconds`, nie in der Zukunft), `meta.updated_by` = "biweekly agent", `meta.next_update` = nächster 1. oder 15. Commit mit `data/events.json`, `data/sources.json`, `data/watchlist.json`, `data/runs/<heute>.md` und ggf. Archiv. Push auf `main`. Die Seiten in `docs/` nicht neu bauen; das geschieht nur bei Änderungen in `shared/` und erst nach `shared/test.py`.
 
 ### 12. Protokoll-Vorlage `data/runs/YYYY-MM-DD.md`
 ```markdown
