@@ -119,7 +119,7 @@
       "region": "Okayama",
       "typical": "Oktober",
       "status": "radar:bizen-yaki-matsuri-2027",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "note": ""
     },
     {
@@ -943,9 +943,9 @@
       "kind": "exhibition",
       "region": "Tokyo",
       "typical": "alle zwei Jahre",
-      "status": "open",
+      "status": "none:Reihe vom Mainichi Shimbun nach der 25. Ausgabe 2019 eingestellt, keine neue Ausgabe auffindbar, 2026-12-22",
       "last_checked": "2026-12-22",
-      "note": "dritte Suche ohne Termin 2027, bleibt offen"
+      "note": "Quelle: Wikipedia ja, keine offizielle Ankündigung einer Fortsetzung gefunden"
     },
     {
       "id": "kokuten-kogei",
@@ -1088,7 +1088,7 @@
       "typical": "November",
       "status": "open",
       "last_checked": "2026-12-22",
-      "note": "Austragungsort 2027 weiter nicht veröffentlicht, bleibt offen"
+      "note": "zweiter Lauf 22.12.: Austragungsort 2027 weiter nicht veröffentlicht"
     },
     {
       "id": "kyoto-taikenkai",
@@ -1309,6 +1309,83 @@
       "status": "event:wako-ishikawa-kogei-2027",
       "last_checked": "2026-12-22",
       "note": "neu 2026-12-22, 3. Ausgabe"
+    },
+    {
+      "id": "aizu-erosoku",
+      "name_ja": "会津絵ろうそくまつり",
+      "name_de": "Kerzenfest Aizu",
+      "kind": "festival",
+      "region": "Fukushima",
+      "typical": "Februar",
+      "status": "event:aizu-erosoku-matsuri-2027",
+      "last_checked": "2026-12-22",
+      "note": "neu 2026-12-22, zweiter Lauf"
+    },
+    {
+      "id": "haru-bizen",
+      "name_ja": "春の備前焼まつり",
+      "name_de": "Frühlings-Keramikfest Bizen",
+      "kind": "pottery_fair",
+      "region": "Okayama",
+      "typical": "Goldene Woche",
+      "status": "radar:haru-bizen-yaki-matsuri-2027",
+      "last_checked": "2026-12-22",
+      "note": "neu 2026-12-22, zweiter Lauf"
+    },
+    {
+      "id": "kokeshi-concours",
+      "name_ja": "全日本こけしコンクール",
+      "name_de": "Kokeshi-Wettbewerb Shiroishi",
+      "kind": "exhibition",
+      "region": "Miyagi",
+      "typical": "Mai",
+      "status": "radar:zennihon-kokeshi-concours-2027",
+      "last_checked": "2026-12-22",
+      "note": "neu 2026-12-22, zweiter Lauf"
+    },
+    {
+      "id": "nanbu-tekki",
+      "name_ja": "南部鉄器まつり",
+      "name_de": "Fest des Nanbu-Gusseisens",
+      "kind": "craft_fair",
+      "region": "Iwate",
+      "typical": "März",
+      "status": "radar:nanbu-tekki-matsuri-2027",
+      "last_checked": "2026-12-22",
+      "note": "neu 2026-12-22, zweiter Lauf"
+    },
+    {
+      "id": "miyagi-kurashi",
+      "name_ja": "みやぎの伝統的工芸品のあるくらし展",
+      "name_de": "Miyagi-Handwerk im Alltag",
+      "kind": "exhibition",
+      "region": "Miyagi",
+      "typical": "Ende Januar",
+      "status": "radar:miyagi-dento-kurashi-ten-2027",
+      "last_checked": "2026-12-22",
+      "note": "neu 2026-12-22, zweiter Lauf"
+    },
+    {
+      "id": "sendai-kokeshi",
+      "name_ja": "仙台こけしフェア",
+      "name_de": "Kokeshi-Messe Sendai",
+      "kind": "craft_fair",
+      "region": "Miyagi",
+      "typical": "November oder Dezember",
+      "status": "radar:sendai-kokeshi-fair-2027",
+      "last_checked": "2026-12-22",
+      "note": "neu 2026-12-22, zweiter Lauf"
+    },
+    {
+      "id": "okinawa-koboten",
+      "name_ja": "沖縄県工芸公募展",
+      "name_de": "Kunsthandwerkswettbewerb Okinawa",
+      "kind": "exhibition",
+      "region": "Okinawa",
+      "typical": "November",
+      "status": "radar:okinawa-kogei-koboten-2027",
+      "last_checked": "2026-12-22",
+      "note": "neu 2026-12-22, zweiter Lauf"
     }
   ]
 }

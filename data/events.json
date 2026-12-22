@@ -3,7 +3,7 @@
     "name": "KŌGEI-KOYOMI 工芸暦",
     "brand": "Craftkai",
     "schema_version": 1,
-    "updated": "2026-12-22T13:54:00+01:00",
+    "updated": "2026-12-22T14:04:44+01:00",
     "updated_by": "biweekly agent",
     "next_update": "2027-01-01",
     "note": {
@@ -512,6 +512,74 @@
       },
       "english": "partly",
       "scale": "small"
+    },
+    {
+      "id": "upopoy-themen-ausstellung-11",
+      "title": {
+        "ja": "第11回テーマ展示「収蔵資料展」(仮)(国立アイヌ民族博物館)",
+        "de": "Ainu-Sammlung: 11. Themenausstellung im Nationalen Ainu-Museum (Arbeitstitel)",
+        "en": "Ainu collection: 11th theme exhibition at the National Ainu Museum (working title)"
+      },
+      "summary": {
+        "ja": "ウポポイ(民族共生象徴空間)の国立アイヌ民族博物館で、収蔵資料を紹介するテーマ展示。期間中、アイヌ文様の刺しゅうなどの体験プログラムも予定(一部事前申込)。",
+        "de": "Themenausstellung mit Stücken aus der Sammlung des Nationalen Ainu-Museums in Upopoy. Im Zeitraum sind auch Mitmachprogramme geplant, etwa Sticken mit Ainu-Mustern (teils mit Anmeldung).",
+        "en": "Theme exhibition of pieces from the collection of the National Ainu Museum at Upopoy. Hands on programmes such as embroidering Ainu patterns are planned during the period (some need booking)."
+      },
+      "why": {
+        "ja": "北海道の先住民族アイヌの手仕事を、国立の博物館でまとめて見られる。",
+        "de": "Das Handwerk der Ainu, der Ureinwohner Hokkaidos, gebündelt in einem nationalen Museum.",
+        "en": "The craft of the Ainu, Hokkaido's indigenous people, gathered in a national museum."
+      },
+      "practical": {
+        "ja": "JR白老駅から徒歩約10分。ウポポイの入場料が必要。題名は仮称、体験は公式サイトで日程と申込を確認。",
+        "de": "Vom Bahnhof Shiraoi rund 10 Minuten zu Fuß. Eintritt für Upopoy nötig. Der Titel ist vorläufig; Termine und Anmeldung für Mitmachprogramme auf der offiziellen Seite.",
+        "en": "About 10 minutes on foot from Shiraoi station. Upopoy admission required. Title is provisional; check dates and booking for hands on programmes on the official site."
+      },
+      "start": "2026-12-12",
+      "end": "2027-02-14",
+      "date_status": "confirmed",
+      "season_label": null,
+      "prefecture": {
+        "ja": "北海道",
+        "de": "Hokkaido",
+        "en": "Hokkaido"
+      },
+      "city": {
+        "ja": "白老町",
+        "de": "Shiraoi",
+        "en": "Shiraoi"
+      },
+      "venue": {
+        "ja": "ウポポイ 国立アイヌ民族博物館",
+        "de": "Upopoy, Nationales Ainu-Museum",
+        "en": "Upopoy, National Ainu Museum"
+      },
+      "address_ja": "",
+      "lat": 42.5566,
+      "lng": 141.3546,
+      "geo_precision": "city",
+      "stops": [],
+      "type": "exhibition",
+      "crafts": [
+        "mingei"
+      ],
+      "kogei": 2,
+      "scale": "medium",
+      "hands_on": false,
+      "english": "yes",
+      "hidden_gem": false,
+      "admission": {
+        "ja": "有料(ウポポイ入場料)",
+        "de": "Eintritt kostenpflichtig (Upopoy)",
+        "en": "Paid admission (Upopoy)"
+      },
+      "organizer": "国立アイヌ民族博物館",
+      "url": "https://ainu-upopoy.go.jp/wp/wp-content/uploads/2026/07/2026schedule-260704.pdf",
+      "sources": [],
+      "craftkai_link": null,
+      "craftkai_note": "Ainu-Handwerk (Schnitzen, Sticken) als Thema für Hokkaido-Reisende; Nibutani-Werkstätten als mögliche Partner.",
+      "status": null,
+      "last_checked": "2026-12-22"
     },
     {
       "date_status": "confirmed",
@@ -1178,9 +1246,9 @@
         "en": "Get to know the young potters in the museum first, then look for their work in Kasama's galleries."
       },
       "practical": {
-        "ja": "JR友部駅から周遊バスまたはタクシー約15分。一般950円。月曜休館(1月11日は開館)。",
-        "de": "Ab JR Tomobe mit Rundbus oder Taxi rund 15 Minuten. 950 Yen. Montags geschlossen (11. Januar geöffnet).",
-        "en": "From JR Tomobe about 15 minutes by loop bus or taxi. 950 yen. Closed on Mondays (open on 11 January)."
+        "ja": "一般950円。月曜休館(1月11日は開館、12日休館)。高校生以下は土曜無料(1月2日を除く)。",
+        "de": "950 Yen. Montags geschlossen (11. Januar geöffnet, 12. Januar zu). Schüler bis zur Oberstufe samstags frei (außer 2. Januar).",
+        "en": "950 yen. Closed on Mondays (open 11 January, closed 12 January). Free for school pupils on Saturdays (except 2 January)."
       },
       "start": "2027-01-02",
       "end": "2027-03-07",
@@ -1226,7 +1294,8 @@
       "organizer": "茨城県陶芸美術館",
       "url": "https://www.tougei.museum.ibk.ed.jp/",
       "sources": [
-        "https://artscape.jp/exhibitions/83983/"
+        "https://artscape.jp/exhibitions/83983/",
+        "https://prtimes.com/main/html/rd/p/000000009.000152521.html"
       ],
       "combine": {
         "ja": "隣の笠間工芸の丘では陶芸体験ができる。",
@@ -1234,7 +1303,7 @@
         "en": "Next door at Kasama Craft Hill you can make pottery yourself."
       },
       "craftkai_note": "Absolventen der Töpferschule als junge Workshop-Partner im Blick behalten.",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "stops": []
     },
     {
@@ -1452,11 +1521,89 @@
       "scale": "small"
     },
     {
+      "id": "bizen-kaneshige-toyo-2027",
+      "title": {
+        "ja": "金重陶陽展 生誕130年・没後60年記念(備前市美術館)",
+        "de": "Kaneshige Tōyō: Bizen-Keramik des ersten lebenden Nationalschatzes",
+        "en": "Kaneshige Toyo: Bizen ware by its first Living National Treasure"
+      },
+      "summary": {
+        "ja": "備前焼で初めて人間国宝となった金重陶陽の作品約35点で、その作風の変遷をたどる。1月18日からは企画展「形山コレクション 現代茶碗考」も。",
+        "de": "Rund 35 Werke von Kaneshige Tōyō, dem ersten lebenden Nationalschatz der Bizen-Keramik, zeigen, wie sich sein Stil entwickelt hat. Ab 18. Januar läuft zusätzlich eine Schau über zeitgenössische Teeschalen aus der Sammlung Katayama.",
+        "en": "About 35 works by Kaneshige Toyo, the first Living National Treasure of Bizen ware, trace how his style developed. From 18 January a second show on contemporary tea bowls from the Katayama collection."
+      },
+      "why": {
+        "ja": "駅前の美術館で備前焼の原点を見てから、伊部の窯元を歩ける。",
+        "de": "Erst im Museum am Bahnhof die Wurzeln der Bizen-Keramik sehen, dann zu Fuß durch die Töpferstraßen von Imbe.",
+        "en": "See the roots of Bizen ware in the museum by the station, then walk the potters' streets of Imbe."
+      },
+      "practical": {
+        "ja": "JR伊部駅すぐ。一般500円。月曜休館(1月11日、18日、3月22日、5月3日は開館、1月12日、3月23日、5月6日は休館)。ギャラリートークあり。",
+        "de": "Direkt am Bahnhof Imbe. 500 Yen. Montags geschlossen (geöffnet am 11. und 18. Januar, 22. März und 3. Mai; geschlossen am 12. Januar, 23. März und 6. Mai). Führungen an mehreren Terminen.",
+        "en": "Right by Imbe station. 500 yen. Closed on Mondays (open 11 and 18 January, 22 March and 3 May; closed 12 January, 23 March and 6 May). Gallery talks on several dates."
+      },
+      "combine": {
+        "ja": "伊部の窯元めぐり。3月は青山スクエアで備前焼伝統工芸士会展。",
+        "de": "Spaziergang zu den Öfen in Imbe. Im März zeigen die Bizen-Meister ihre Arbeiten im Aoyama Square in Tokyo.",
+        "en": "A walk to the kilns of Imbe. In March the Bizen masters exhibit at Aoyama Square in Tokyo."
+      },
+      "start": "2027-01-05",
+      "end": "2027-05-09",
+      "date_status": "confirmed",
+      "season_label": null,
+      "time": {
+        "ja": "9:00〜17:00(入館16:30まで)",
+        "de": "9 bis 17 Uhr, Einlass bis 16:30",
+        "en": "9:00 to 17:00, last entry 16:30"
+      },
+      "prefecture": {
+        "ja": "岡山県",
+        "de": "Okayama",
+        "en": "Okayama"
+      },
+      "city": {
+        "ja": "備前市",
+        "de": "Bizen",
+        "en": "Bizen"
+      },
+      "venue": {
+        "ja": "備前市美術館",
+        "de": "Kunstmuseum Bizen",
+        "en": "Bizen City Art Museum"
+      },
+      "address_ja": "",
+      "lat": 34.74,
+      "lng": 134.1826,
+      "geo_precision": "city",
+      "stops": [],
+      "type": "exhibition",
+      "crafts": [
+        "keramik"
+      ],
+      "kogei": 3,
+      "scale": "small",
+      "hands_on": false,
+      "english": "no",
+      "hidden_gem": true,
+      "admission": {
+        "ja": "一般500円",
+        "de": "500 Yen",
+        "en": "500 yen"
+      },
+      "organizer": "備前市美術館",
+      "url": "https://www.okayama-kanko.jp/event/detail_1003118.html",
+      "sources": [],
+      "craftkai_link": null,
+      "craftkai_note": "Anlass für einen Besuch in Imbe und Kontakte zu Bizen-Öfen.",
+      "status": null,
+      "last_checked": "2026-12-22"
+    },
+    {
       "date_status": "confirmed",
       "stops": [],
       "sources": [],
       "craftkai_note": "",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "english": "partly",
       "hidden_gem": false,
       "hands_on": false,
@@ -1519,7 +1666,7 @@
         "en": "1,500 yen"
       },
       "organizer": "日本民藝館",
-      "url": "https://mingeikan.or.jp/special/?lang=en"
+      "url": "https://mingeikan.or.jp/schedule/2026-2027/"
     },
     {
       "id": "tokyo-dento-kogeihin-ten-70",
@@ -1672,7 +1819,7 @@
     {
       "id": "haibara-sano-2027",
       "title": {
-        "ja": "榛原のデザイン 和紙がおりなす日本の美(佐野美術館)",
+        "ja": "榛原(はいばら)の藝術とデザイン 和紙がおりなす日本の美(佐野美術館)",
         "de": "Haibara: Kunst und Design aus Washi-Papier",
         "en": "Haibara: art and design in washi paper"
       },
@@ -1687,13 +1834,13 @@
         "en": "Paper art within easy Shinkansen reach of Tokyo."
       },
       "practical": {
-        "ja": "日程は陶器市・催事カレンダーの情報です。お出かけ前に公式サイトをご確認ください。",
-        "de": "Termin laut Veranstaltungskalender. Bitte vor der Reise auf der Website des Veranstalters prüfen.",
-        "en": "Date taken from an event calendar. Please check the organiser's website before you travel."
+        "ja": "一般1,400円。木曜休館(2月11日は開館)、2月15日〜19日は休館。",
+        "de": "1.400 Yen. Donnerstags geschlossen (11. Februar geöffnet), vom 15. bis 19. Februar geschlossen.",
+        "en": "1,400 yen. Closed on Thursdays (open 11 February) and from 15 to 19 February."
       },
       "start": "2027-01-08",
       "end": "2027-04-04",
-      "date_status": "tentative",
+      "date_status": "confirmed",
       "prefecture": {
         "ja": "静岡県",
         "de": "Shizuoka",
@@ -1722,11 +1869,21 @@
       "hands_on": false,
       "english": "unknown",
       "hidden_gem": false,
-      "organizer": "",
-      "url": "https://www.tokyoartbeat.com/events/eventCategoryId/7sZvS1ULT01iKZiN1aMCfx",
+      "organizer": "佐野美術館",
+      "url": "https://sanobi.or.jp/exhibition/haibara_2026/",
       "sources": [],
       "craftkai_note": "",
-      "last_checked": "2026-12-22"
+      "last_checked": "2026-12-22",
+      "time": {
+        "ja": "10:00〜17:00(入館16:30まで)",
+        "de": "10 bis 17 Uhr, Einlass bis 16:30",
+        "en": "10:00 to 17:00, last entry 16:30"
+      },
+      "admission": {
+        "ja": "一般1,400円",
+        "de": "1.400 Yen",
+        "en": "1,400 yen"
+      }
     },
     {
       "id": "daitoukiichi-oyama-2027",
@@ -1914,7 +2071,9 @@
       "hidden_gem": true,
       "organizer": "",
       "url": "https://topics.smt.docomo.ne.jp/article/eventbank/region/eventbank-10659241",
-      "sources": [],
+      "sources": [
+        "https://artscape.jp/exhibitions/85680/"
+      ],
       "craftkai_note": "",
       "last_checked": "2026-12-22",
       "time": {
@@ -1931,9 +2090,9 @@
     {
       "id": "sendai-shokuninten-2027",
       "title": {
-        "ja": "全国職人技展(仙台三越)",
-        "de": "Handwerker aus ganz Japan im Mitsukoshi Sendai",
-        "en": "Craftspeople from all over Japan at Mitsukoshi Sendai"
+        "ja": "第30回 全国職人技展(仙台三越)",
+        "de": "30. Ausstellung japanischer Handwerkskunst im Mitsukoshi Sendai",
+        "en": "30th national artisan crafts fair, Mitsukoshi Sendai"
       },
       "summary": {
         "ja": "各地の職人が出展する百貨店催事。京都のおりん工房も参加。",
@@ -1946,13 +2105,13 @@
         "en": "One of the few winter dates in Tohoku."
       },
       "practical": {
-        "ja": "日程は陶器市・催事カレンダーの情報です。お出かけ前に公式サイトをご確認ください。",
-        "de": "Termin laut Veranstaltungskalender. Bitte vor der Reise auf der Website des Veranstalters prüfen.",
-        "en": "Date taken from an event calendar. Please check the organiser's website before you travel."
+        "ja": "仙台三越 本館7階ホール。最終日は16時まで。",
+        "de": "Mitsukoshi Sendai, Hauptgebäude, Halle in der 7. Etage. Letzter Tag bis 16 Uhr.",
+        "en": "Mitsukoshi Sendai, main building, 7th floor hall. Last day until 16:00."
       },
       "start": "2027-01-13",
       "end": "2027-01-18",
-      "date_status": "tentative",
+      "date_status": "confirmed",
       "prefecture": {
         "ja": "宮城県",
         "de": "Miyagi",
@@ -1983,8 +2142,10 @@
       "english": "unknown",
       "hidden_gem": false,
       "organizer": "",
-      "url": "http://futakataya.com/event/2027/",
-      "sources": [],
+      "url": "https://www.mitsukoshi.mistore.jp/sendai/shops/other/other_shopnews/kougei/exhibition-of-artisan-crafts.html",
+      "sources": [
+        "http://futakataya.com/event/2027/"
+      ],
       "craftkai_note": "",
       "last_checked": "2026-12-22",
       "time": {
@@ -3307,6 +3468,79 @@
       },
       "organizer": "全国くらしの器フェア",
       "url": "https://yokakikaku.com/ehime/"
+    },
+    {
+      "id": "aizu-erosoku-matsuri-2027",
+      "title": {
+        "ja": "会津絵ろうそくまつり ゆきほたる 2027",
+        "de": "Fest der bemalten Kerzen in Aizu-Wakamatsu",
+        "en": "Aizu painted candle festival"
+      },
+      "summary": {
+        "ja": "会津の伝統工芸、絵ろうそく約1万本が鶴ヶ城と御薬園を中心に市内各所でともされる冬の祭り。",
+        "de": "Rund 10.000 Kerzen brennen an zwei Winterabenden in der Burg Tsuruga, im Heilkräutergarten Oyakuen und an weiteren Orten der Stadt. Aizu-E-Rōsoku sind von Hand bemalte Kerzen, ein traditionelles Handwerk der Region.",
+        "en": "About 10,000 candles light up Tsuruga Castle, the Oyakuen garden and other spots in town on two winter evenings. Aizu e-rosoku are hand painted candles, a traditional craft of the region."
+      },
+      "why": {
+        "ja": "雪の城下町に手描きのろうそくが揺れる、ここでしか見られない光景。",
+        "de": "Handbemalte Kerzen im Schnee vor einer Burg: ein Bild, das es so nur in Aizu gibt.",
+        "en": "Hand painted candles flickering in the snow below a castle: a scene you only find in Aizu."
+      },
+      "practical": {
+        "ja": "17:30〜20:30(点灯式17:00)。会場間はまちなか周遊バス「ハイカラさん」「あかべぇ」が便利。防寒必須。",
+        "de": "17:30 bis 20:30 Uhr, Entzünden um 17 Uhr. Zwischen den Orten fahren die Stadtrundbusse Haikarasan und Akabe. Warme Kleidung ist Pflicht.",
+        "en": "17:30 to 20:30, lighting ceremony at 17:00. The Haikarasan and Akabe loop buses connect the venues. Dress warmly."
+      },
+      "start": "2027-02-12",
+      "end": "2027-02-13",
+      "date_status": "confirmed",
+      "season_label": null,
+      "time": {
+        "ja": "17:30〜20:30",
+        "de": "17:30 bis 20:30 Uhr",
+        "en": "17:30 to 20:30"
+      },
+      "prefecture": {
+        "ja": "福島県",
+        "de": "Fukushima",
+        "en": "Fukushima"
+      },
+      "city": {
+        "ja": "会津若松市",
+        "de": "Aizu-Wakamatsu",
+        "en": "Aizu-Wakamatsu"
+      },
+      "venue": {
+        "ja": "鶴ヶ城、御薬園ほか",
+        "de": "Burg Tsuruga, Garten Oyakuen und weitere Orte",
+        "en": "Tsuruga Castle, Oyakuen garden and other spots"
+      },
+      "address_ja": "",
+      "lat": 37.4877,
+      "lng": 139.9298,
+      "geo_precision": "venue",
+      "stops": [],
+      "type": "festival",
+      "crafts": [
+        "sonstiges"
+      ],
+      "kogei": 2,
+      "scale": "medium",
+      "hands_on": false,
+      "english": "unknown",
+      "hidden_gem": false,
+      "admission": {
+        "ja": "入場無料(一部有料)",
+        "de": "Eintritt frei, teils kostenpflichtig",
+        "en": "Free, some areas may charge"
+      },
+      "organizer": "会津まつり協会",
+      "url": "https://www.aizukanko.com/event/83",
+      "sources": [],
+      "craftkai_link": null,
+      "craftkai_note": "Kerzenmaler aus Aizu als mögliche Workshop-Partner (Bemalen von Kerzen ist kurz und reisetauglich).",
+      "status": null,
+      "last_checked": "2026-12-22"
     },
     {
       "id": "aoyama-ueda-tsumugi-2027",
@@ -4868,7 +5102,7 @@
       },
       "start": "2027-04-17",
       "end": "2027-04-18",
-      "date_status": "tentative",
+      "date_status": "confirmed",
       "prefecture": {
         "ja": "愛知県",
         "de": "Aichi",
@@ -5736,7 +5970,7 @@
       },
       "start": "2027-05-15",
       "end": "2027-05-16",
-      "date_status": "tentative",
+      "date_status": "confirmed",
       "prefecture": {
         "ja": "岡山県",
         "de": "Okayama",
@@ -5776,9 +6010,9 @@
       "craftkai_note": "",
       "last_checked": "2026-12-22",
       "time": {
-        "ja": "10:00〜17:00(最終日16:30まで)",
-        "de": "10 bis 17 Uhr, Sonntag bis 16:30 Uhr",
-        "en": "10:00 to 17:00, Sunday until 16:30"
+        "ja": "10:00〜17:00(16日は16:30まで)",
+        "de": "10 bis 17 Uhr, am 16. Mai bis 16:30",
+        "en": "10:00 to 17:00, 16 May until 16:30"
       }
     },
     {
@@ -6524,7 +6758,7 @@
       },
       "start": "2027-09-11",
       "end": "2027-09-12",
-      "date_status": "tentative",
+      "date_status": "confirmed",
       "venue": {
         "ja": "瀬戸市",
         "de": "Seto",
@@ -6537,9 +6771,10 @@
       "english": "unknown",
       "hidden_gem": false,
       "organizer": "",
-      "url": "https://aichinow.pref.aichi.jp/tw/spots/detail/65/",
+      "url": "https://www.seto-marutto.info/event-post/setomonomatsuri2027/",
       "sources": [
-        "https://shop.jyuzan.jp/tokiichi"
+        "https://shop.jyuzan.jp/tokiichi",
+        "https://aichinow.pref.aichi.jp/tw/spots/detail/65/"
       ],
       "craftkai_note": "",
       "last_checked": "2026-12-22"
@@ -8842,6 +9077,212 @@
         "keramik"
       ],
       "url": "https://www.kankou-gifu.jp/event/detail_4245.html",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "haru-bizen-yaki-matsuri-2027",
+      "title": {
+        "ja": "春の備前焼まつり",
+        "de": "Frühlings-Keramikfest Bizen",
+        "en": "Bizen spring pottery festival"
+      },
+      "typical": {
+        "ja": "2026年は5月3日・4日に初開催",
+        "de": "2026 erstmals am 3. und 4. Mai",
+        "en": "first held on 3 and 4 May 2026"
+      },
+      "expected_month": "2027-05",
+      "lat": 34.7381,
+      "lng": 134.183,
+      "geo_precision": "city",
+      "prefecture": {
+        "ja": "岡山県",
+        "de": "Okayama",
+        "en": "Okayama"
+      },
+      "city": {
+        "ja": "備前市",
+        "de": "Bizen",
+        "en": "Bizen"
+      },
+      "type": "pottery_fair",
+      "crafts": [
+        "keramik"
+      ],
+      "url": "https://www.okayama-kanko.jp/event/detail_16162.html",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "zennihon-kokeshi-concours-2027",
+      "title": {
+        "ja": "第69回 全日本こけしコンクール",
+        "de": "69. Kokeshi-Wettbewerb ganz Japans",
+        "en": "69th All Japan Kokeshi Contest"
+      },
+      "typical": {
+        "ja": "2027年5月開催予定(日程未発表)",
+        "de": "laut Veranstalter Mai 2027, Tage offen",
+        "en": "May 2027 according to the organiser, days not yet published"
+      },
+      "expected_month": "2027-05",
+      "lat": 38.0025,
+      "lng": 140.6197,
+      "geo_precision": "city",
+      "prefecture": {
+        "ja": "宮城県",
+        "de": "Miyagi",
+        "en": "Miyagi"
+      },
+      "city": {
+        "ja": "白石市",
+        "de": "Shiroishi",
+        "en": "Shiroishi"
+      },
+      "type": "exhibition",
+      "crafts": [
+        "holz",
+        "puppen"
+      ],
+      "url": "https://shiroishi.ne.jp/news/8046",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "nanbu-tekki-matsuri-2027",
+      "title": {
+        "ja": "南部鉄器まつり",
+        "de": "Fest des Nanbu-Gusseisens, Morioka",
+        "en": "Nanbu ironware festival, Morioka"
+      },
+      "typical": {
+        "ja": "2026年は3月21日・22日",
+        "de": "2026 am 21. und 22. März",
+        "en": "21 and 22 March in 2026"
+      },
+      "expected_month": "2027-03",
+      "lat": 39.7036,
+      "lng": 141.1527,
+      "geo_precision": "city",
+      "prefecture": {
+        "ja": "岩手県",
+        "de": "Iwate",
+        "en": "Iwate"
+      },
+      "city": {
+        "ja": "盛岡市",
+        "de": "Morioka",
+        "en": "Morioka"
+      },
+      "type": "craft_fair",
+      "crafts": [
+        "metall"
+      ],
+      "url": "https://www.city.morioka.iwate.jp/_res/projects/default_project/_page_/001/055/476/nabutekkitirai.pdf",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "miyagi-dento-kurashi-ten-2027",
+      "title": {
+        "ja": "みやぎの伝統的工芸品のあるくらし展",
+        "de": "Traditionelles Handwerk aus Miyagi im Alltag, Sendai",
+        "en": "Miyagi traditional crafts in daily life, Sendai"
+      },
+      "typical": {
+        "ja": "2026年は1月27日〜2月1日",
+        "de": "2026 vom 27. Januar bis 1. Februar",
+        "en": "27 January to 1 February in 2026"
+      },
+      "expected_month": "2027-01",
+      "lat": 38.2606,
+      "lng": 140.871,
+      "geo_precision": "city",
+      "prefecture": {
+        "ja": "宮城県",
+        "de": "Miyagi",
+        "en": "Miyagi"
+      },
+      "city": {
+        "ja": "仙台市",
+        "de": "Sendai",
+        "en": "Sendai"
+      },
+      "type": "exhibition",
+      "crafts": [
+        "keramik",
+        "lack",
+        "holz",
+        "puppen"
+      ],
+      "url": "https://www.pref.miyagi.jp/soshiki/shinsan/dento-kurashi2.html",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "sendai-kokeshi-fair-2027",
+      "title": {
+        "ja": "仙台こけしフェア",
+        "de": "Kokeshi-Messe Sendai",
+        "en": "Sendai kokeshi fair"
+      },
+      "typical": {
+        "ja": "2025年は11月、2026年は12月13日",
+        "de": "2025 im November, 2026 am 13. Dezember",
+        "en": "November in 2025, 13 December in 2026"
+      },
+      "expected_month": "2027-12",
+      "lat": 38.256,
+      "lng": 140.856,
+      "geo_precision": "city",
+      "prefecture": {
+        "ja": "宮城県",
+        "de": "Miyagi",
+        "en": "Miyagi"
+      },
+      "city": {
+        "ja": "仙台市",
+        "de": "Sendai",
+        "en": "Sendai"
+      },
+      "type": "craft_fair",
+      "crafts": [
+        "holz",
+        "puppen"
+      ],
+      "url": "https://www.city.sendai.jp/nigiwaisoshutsu/kankouvolunteer/2026-12event.html",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "okinawa-kogei-koboten-2027",
+      "title": {
+        "ja": "沖縄県工芸公募展",
+        "de": "Kunsthandwerkswettbewerb Okinawa",
+        "en": "Okinawa craft competition exhibition"
+      },
+      "typical": {
+        "ja": "2026年は11月19日〜22日(おきなわ工芸の杜)",
+        "de": "2026 vom 19. bis 22. November im Okinawa Craft Forest",
+        "en": "19 to 22 November in 2026 at the Okinawa craft centre"
+      },
+      "expected_month": "2027-11",
+      "lat": 26.1612,
+      "lng": 127.6688,
+      "geo_precision": "city",
+      "prefecture": {
+        "ja": "沖縄県",
+        "de": "Okinawa",
+        "en": "Okinawa"
+      },
+      "city": {
+        "ja": "豊見城市",
+        "de": "Tomigusuku",
+        "en": "Tomigusuku"
+      },
+      "type": "exhibition",
+      "crafts": [
+        "textil",
+        "keramik",
+        "lack",
+        "glas"
+      ],
+      "url": "https://www.pref.okinawa.jp/shigoto/kogyo/1011626/1011638/1034090/1040776.html",
       "last_checked": "2026-12-22"
     }
   ],

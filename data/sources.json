@@ -129,9 +129,9 @@
       "cadence": "monthly",
       "method": "fetch",
       "url": "https://www.arita-toukiichi.or.jp/",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "last_status": "no_new",
-      "last_note": "2027 noch nicht veröffentlicht"
+      "last_note": "2027 noch nicht angekündigt"
     },
     {
       "id": "himatsuri",
@@ -140,9 +140,9 @@
       "cadence": "monthly",
       "method": "fetch",
       "url": "https://www.himatsuri.net/",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "last_status": "no_new",
-      "last_note": ""
+      "last_note": "2027 noch nicht angekündigt"
     },
     {
       "id": "oribe-hills",
@@ -274,7 +274,7 @@
       "url": "https://mingeikan.or.jp/schedule/",
       "last_checked": "2026-12-22",
       "last_status": "no_new",
-      "last_note": "Seite zeigt keine Daten; Termin des Mingeikan-Ten 2027 fehlt"
+      "last_note": "Jahresplan 2026/2027: Yanagi-Sammlung 6.1. bis 10.3.2027 bestätigt, danach noch nichts veröffentlicht"
     },
     {
       "id": "kaufhaus-suche",
@@ -285,7 +285,7 @@
       "query": "<Kaufhaus> 伝統工芸 催事 | 職人展 | 実演販売 伝統工芸",
       "last_checked": "2026-12-22",
       "last_status": "no_new",
-      "last_note": "Mitsukoshi, Takashimaya, Hankyu, Daimaru: keine neuen Handwerkstermine Januar und Februar gefunden"
+      "last_note": "Isetan, Matsuya: keine Handwerkstermine mit Handwerkern vor Ort Januar und Februar gefunden"
     },
     {
       "id": "mistore",
@@ -307,7 +307,7 @@
       "url": "https://www.tougei.museum.ibk.ed.jp/",
       "last_checked": "2026-12-22",
       "last_status": "no_new",
-      "last_note": "Seite nennt keine Laufzeit, Vorträge 9.1. bis 20.2."
+      "last_note": "Laufzeit 2.1. bis 7.3.2027 über Pressemitteilung des Museums bestätigt"
     },
     {
       "id": "museum-suche",
@@ -326,10 +326,10 @@
       "block": "G",
       "cadence": "monthly",
       "method": "fetch",
-      "url": "https://www.jetro.go.jp/j-messe/",
+      "url": "https://j-net21.smrj.go.jp/solution/eventcalender/index.html",
       "last_checked": "2026-12-22",
-      "last_status": "unreachable",
-      "last_note": "Seiten am 22.12. nicht abrufbar (Client-Fehler); Ersatz: Veranstaltungskalender j-net21.smrj.go.jp"
+      "last_status": "moved",
+      "last_note": "JETRO-Seiten nicht abrufbar, ersetzt durch Kalender j-net21; Februar 2027: Gift Show und LIFE×DESIGN, nur Fachbesucher"
     },
     {
       "id": "giftshow",
@@ -404,9 +404,9 @@
       "cadence": "biweekly",
       "method": "search",
       "query": "<Präfektur> 伝統工芸 イベント <Monat>",
-      "last_checked": "2026-12-15",
-      "last_status": null,
-      "last_note": ""
+      "last_checked": "2026-12-22",
+      "last_status": "new_found",
+      "last_note": "zweiter Lauf: Hokkaido, Okinawa, Tohoku, Setouchi gezielt; Aizu, Bizen, Upopoy neu, 6 Radar-Einträge"
     },
     {
       "id": "instagram-suche",
@@ -484,6 +484,50 @@
       "last_checked": "2026-12-22",
       "last_status": "new_found",
       "last_note": "Ishikawa-Ausstellung 14. bis 24.1.2027"
+    },
+    {
+      "id": "aizukanko",
+      "name": "会津若松観光ナビ (Veranstaltungen)",
+      "block": "E",
+      "cadence": "monthly",
+      "method": "fetch",
+      "url": "https://www.aizukanko.com/event/83",
+      "last_checked": "2026-12-22",
+      "last_status": "new_found",
+      "last_note": "neu im zweiten Lauf 22.12."
+    },
+    {
+      "id": "okayama-kanko",
+      "name": "おかやま観光ネット (Veranstaltungen)",
+      "block": "H",
+      "cadence": "monthly",
+      "method": "fetch",
+      "url": "https://www.okayama-kanko.jp/event/detail_1003118.html",
+      "last_checked": "2026-12-22",
+      "last_status": "new_found",
+      "last_note": "neu im zweiten Lauf 22.12."
+    },
+    {
+      "id": "upopoy",
+      "name": "ウポポイ 国立アイヌ民族博物館 (Jahresplan)",
+      "block": "F",
+      "cadence": "monthly",
+      "method": "fetch",
+      "url": "https://ainu-upopoy.go.jp/wp/wp-content/uploads/2026/07/2026schedule-260704.pdf",
+      "last_checked": "2026-12-22",
+      "last_status": "new_found",
+      "last_note": "neu im zweiten Lauf 22.12."
+    },
+    {
+      "id": "seto-marutto",
+      "name": "せと・まるっとミュージアム (Veranstaltungen Seto)",
+      "block": "B",
+      "cadence": "monthly",
+      "method": "fetch",
+      "url": "https://www.seto-marutto.info/event/",
+      "last_checked": "2026-12-22",
+      "last_status": "new_found",
+      "last_note": "neu im zweiten Lauf 22.12."
     }
   ]
 }
