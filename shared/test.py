@@ -83,7 +83,7 @@ with sync_playwright() as p:
             g = page(u, w, 844)
             for r in [""] + RG[u]:
                 g.locator(f'.reg[data-reg="{r}"]').click(); g.wait_for_timeout(40)
-                x = g.evaluate("()=>{const t=KKtest,k=t.S.reg||t.C.overview,ev=t.EV.filter(e=>!t.S.reg||e.reg===t.S.reg);return{n:+document.querySelector('.reg[aria-pressed=true] em').textContent,ev:ev.length,dots:[...document.querySelectorAll('.dot .n')].reduce((a,b)=>a+ +b.textContent,0),off:ev.filter(e=>!t.spot(e,k)).length}}")
+                x = g.evaluate("()=>{const t=KKtest,k=t.S.reg||t.C.overview,ev=t.MEV.filter(e=>!t.S.reg||e.reg===t.S.reg);return{n:+document.querySelector('.reg[aria-pressed=true] em').textContent,ev:ev.length,dots:[...document.querySelectorAll('.dot .n')].reduce((a,b)=>a+ +b.textContent,0),off:ev.filter(e=>!t.spot(e,k)).length}}")
                 if not (x["n"] == x["ev"] == x["dots"] + x["off"]): ok(False, f"Zahlen stimmen {u}{r} {w}", x)
             g.locator('.reg[data-reg=""]').click(); g.context.close()
         ok(True, f"Zahl im Knopf = Liste = Summe der Punkte ({u or 'Japan'}, alle Karten)")

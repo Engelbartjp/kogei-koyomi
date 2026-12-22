@@ -87,13 +87,14 @@ h1,h2,h3,h4,p{margin:0}
 .map .dot circle{fill:var(--shu);stroke:var(--card)}
 .map .dot:hover circle.m,.map .dot.on circle.m{fill:var(--ink)}
 .map .dot:focus-visible circle.m{stroke:var(--ink)}
+.map .dot.ex circle.m{fill:var(--card);stroke:var(--shu)}.map .dot.ex .n{fill:var(--shu2)}.map .dot.ex:hover .n,.map .dot.ex.on .n{fill:#fff}
 .map .dot .n{fill:#fff;font-weight:600;text-anchor:middle}
 .map .star{fill:#e2ab3f;stroke:var(--ink);paint-order:stroke;stroke-linejoin:round;text-anchor:middle}
 .map .lb{fill:var(--ink);font-weight:600;paint-order:stroke;stroke:var(--card);stroke-linejoin:round}
 .map .al{fill:#4a463f;font-weight:400;paint-order:stroke;stroke:var(--card);stroke-linejoin:round;stroke-opacity:.75}
 .leg{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;color:var(--ink2);margin-top:10px}
 .leg span{display:inline-flex;align-items:center;gap:6px}
-.leg i{width:14px;height:14px;border-radius:50%;background:var(--shu);display:inline-block}.leg i.sq{border-radius:0;width:26px;background:linear-gradient(90deg,#eadbd1,#b98476)}.leg b{color:#7a5310;font-size:16px;line-height:1}
+.leg i{width:14px;height:14px;border-radius:50%;background:var(--shu);display:inline-block}.leg i.ex{background:var(--card);border:2px solid var(--shu)}.leg i.sq{border-radius:0;width:26px;background:linear-gradient(90deg,#eadbd1,#b98476)}.leg b{color:#7a5310;font-size:16px;line-height:1}
 .jump{display:none}
 .src{font-size:12.5px;color:var(--ink2);margin-top:8px;overflow-wrap:anywhere}
 .lst{background:var(--card);border:1px solid var(--line)}
@@ -249,7 +250,7 @@ var X={
  stale:["Dieser Kalender wurde seit mehr als drei Wochen nicht aktualisiert. Bitte prüfe Termine vor dem Besuch auf der Website des Veranstalters.","This calendar has not been updated for more than three weeks. Please check dates on the organiser's website before you go.","このカレンダーは三週間以上更新されていません。お出かけ前に主催者の公式サイトをご確認ください。"],
  events:["Termine","events","件"],event1:["Termin","event","件"],openDay:["Termine an diesem Tag","Events on this day","この日の催し"],tip:["Kombinieren","Combine with","あわせて"],
  enY:["Englisch vor Ort","English spoken","英語対応あり"],enP:["Teilweise Englisch","Some English","一部英語対応"],workshop:["Passender Craftkai-Workshop","Matching Craftkai workshop","関連するCraftkaiワークショップ"],
- jump:["anzeigen","show","を見る"],running:["laufend","running","件 開催中"],thisDay:["An diesem Tag","On this day","この日"],still:["Läuft noch","Still running","開催中"],unconf:["Noch nicht bestätigt","Not yet confirmed","未確定"],taxi:["Adresse für Taxi und Karte","Address for taxi and maps","所在地"],toTop:["Zurück zur Übersicht","Back to overview","一覧図へ戻る"],nMore:["weitere","more","件ほか"]
+ expd:["Erwartet, Datum noch nicht bestätigt","Expected, date not confirmed yet","開催見込み（日程未確定）"],expN:["erwartet","expected","件 見込み"],legExp:["nur erwartete Termine","expected events only","見込みのみ"],jump:["anzeigen","show","を見る"],running:["laufend","running","件 開催中"],thisDay:["An diesem Tag","On this day","この日"],still:["Läuft noch","Still running","開催中"],unconf:["Noch nicht bestätigt","Not yet confirmed","未確定"],taxi:["Adresse für Taxi und Karte","Address for taxi and maps","所在地"],toTop:["Zurück zur Übersicht","Back to overview","一覧図へ戻る"],nMore:["weitere","more","件ほか"]
 };
 var LI={de:0,en:1,ja:2};
 var NAV=[["/",["Start","Home","ホーム"]],["/articles",["Artikel","Articles","記事"]],["/workshops",["Workshops","Workshops","ワークショップ"]],["/products",["Produkte","Products","商品"]],["/services",["Dienste","Services","サービス"]]];
@@ -278,7 +279,7 @@ function cnt(n){return L==="ja"?n+"件":n+" "+(n===1?x("event1"):x("events"));}
 function nowIn(tz){var q=Q.get("today");if(/^\d{4}-\d\d-\d\d$/.test(q||""))return D(q);try{return D(new Intl.DateTimeFormat("en-CA",{timeZone:tz,year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date()));}catch(e){return D(iso(new Date()));}}
 /* ---------- Zustand je Land ---------- */
 var S={cty:KK.start,tab:"map",reg:null,sel:null,open:null,ws:null,month:null,day:null,f:{region:"",cat:"",craft:"",major:false,hands:false,gem:false},lim:40};
-var C,M,TODAY,EV,ALL,BY,DATA,STORE={};
+var C,M,TODAY,EV,MEV,ALL,BY,DATA,STORE={};
 function nm(k){var o=C.names[k];return o?(o[L]||o.de||k):k;}
 /* Daten beider Kalender in ein gemeinsames Format bringen */
 var ADAPT={
@@ -286,7 +287,7 @@ var ADAPT={
   var ev=function(e){var ll=(typeof e.lat==="number"&&typeof e.lon==="number")?[e.lon,e.lat]:null;
    return{id:e.id,title:e.title,start:e.start,end:e.end||e.start,st:e.date_status,season:e.season_label,time:e.time,city:e.city,sub:e.district||"",ll:ll,cll:C.places[e.city]||null,venue:e.venue,addr:e.address,cat:e.category,scale:e.scale,rel:e.japan,sum:e.summary,price:e.price,url:e.url,cancelled:e.status==="cancelled"};};
   return{events:(d.events||[]).map(ev),
-   radar:(d.radar||[]).map(function(r){return{id:r.id,title:r.title,hint:r.hint,exp:r.expected,city:r.city,cll:C.places[r.city]||null,cat:r.category,url:r.url};}),
+   radar:(d.radar||[]).map(function(r){return{id:r.id,x:1,title:r.title,hint:r.hint,exp:r.expected,city:r.city,cll:C.places[r.city]||null,cat:r.category,url:r.url};}),
    perm:(d.permanent||[]).map(function(r){return{title:r.title,sum:r.summary,place:(r.city||"Berlin")+(r.district?", "+r.district:""),addr:r.address,city:r.city||"Berlin",url:r.url};}),rec:[],
    picks:function(k){var h=(d.highlights||{})[k];return h&&{ids:h.picks||[h.berlin].concat(h.germany||[]),note:h.note};}};},
  kogei:function(d){
@@ -297,7 +298,7 @@ var ADAPT={
   var ev=function(e){var p=place(e),ok=typeof e.lat==="number"&&typeof e.lng==="number"&&e.lat>=24&&e.lat<=46&&e.lng>=122&&e.lng<=154;
    return{id:e.id,title:e.title,start:e.start,end:e.end||e.start,st:e.date_status,season:e.season_label,time:e.time,city:p.city,area:p.area,subn:p.subn,ll:ok?[e.lng,e.lat]:null,venue:e.venue,addr:e.address_ja,cat:e.type,crafts:e.crafts||[],scale:e.scale,rel:e.kogei,sum:e.summary,why:e.why,prac:e.practical,combine:e.combine,price:e.admission,hands:!!e.hands_on,gem:!!e.hidden_gem,eng:e.english,url:e.url,ws:e.craftkai_link,cancelled:e.status==="cancelled"};};
   return{events:(d.events||[]).map(ev),
-   radar:(d.radar||[]).map(function(r){var p=place(r);return{id:r.id,title:r.title,hint:r.typical,exp:r.expected_month,city:p.city,area:p.area,subn:p.subn,cat:r.type,crafts:r.crafts||[],hands:!!r.hands_on,gem:!!r.hidden_gem,url:r.url};}),
+   radar:(d.radar||[]).map(function(r){var p=place(r);return{id:r.id,x:1,ll:typeof r.lat==="number"&&typeof r.lng==="number"?[r.lng,r.lat]:null,title:r.title,hint:r.typical,exp:r.expected_month,city:p.city,area:p.area,subn:p.subn,cat:r.type,crafts:r.crafts||[],hands:!!r.hands_on,gem:!!r.hidden_gem,url:r.url};}),
    perm:(d.permanent||[]).map(function(r){var p=place(r);return{title:r.title,sum:r.summary,hours:r.hours,subn:r.city,city:p.city,area:p.area,addr:r.address,crafts:r.crafts||[],hands:!!r.hands_on,url:r.url};}),
    rec:(d.recurring||[]).map(function(r){var p=place(r);return{title:r.title,sum:r.rule,subn:r.city,city:p.city,area:p.area,crafts:r.crafts||[],url:r.url};}),
    picks:function(k){var h=(d.highlights||{})[k];return h&&h.picks&&{ids:h.picks,note:h.note};}};}
@@ -328,7 +329,7 @@ function spot(e,k){
 function use(d){DATA=d;var a=ADAPT[C.adapter](d);DATA._a=a;
  ALL=a.events.filter(function(e){return e.id&&e.title&&/^\d{4}-\d\d-\d\d/.test(e.start)&&!e.cancelled;}).sort(function(p,q){return p.start<q.start?-1:p.start>q.start?1:p.end<q.end?-1:1;});
  BY={};ALL.forEach(function(e){locate(e);BY[e.id]=e;});a.radar.concat(a.perm,a.rec).forEach(locate);
- var ti=iso(TODAY);EV=ALL.filter(function(e){return e.end>=ti;});}
+ var ti=iso(TODAY);EV=ALL.filter(function(e){return e.end>=ti;});MEV=EV.concat(a.radar.slice().sort(function(p,q){return(p.exp||"9")<(q.exp||"9")?-1:1;}));}
 function country(k){
  S.cty=k;C=KK[k].config;M=KK[k].maps;TODAY=nowIn(C.tz);S.ws=monday(TODAY);S.month=new Date(TODAY.getFullYear(),TODAY.getMonth(),1,12);S.day=null;
  use(STORE[k]||KK[k].data);
@@ -338,9 +339,10 @@ function country(k){
    if(Date.parse(a)<Date.parse(b))return;STORE[k]=d;if(S.cty!==k)return;if(a===b&&d.events.length===KK[k].data.events.length)return;use(d);keepFocus(render);}).catch(function(){});}
 }
 /* ---------- Bausteine ---------- */
-function when(e){var a=D(e.start),b=D(e.end);if(e.st==="month")return my(a);if(e.st==="season"&&e.season)return t(e.season);if(e.st==="until")return L==="ja"?dm(b,true)+"まで":(L==="de"?"bis ":"until ")+dm(b,true);
+function when(e){if(e.x)return expLab(e);var a=D(e.start),b=D(e.end);if(e.st==="month")return my(a);if(e.st==="season"&&e.season)return t(e.season);if(e.st==="until")return L==="ja"?dm(b,true)+"まで":(L==="de"?"bis ":"until ")+dm(b,true);
  if(e.start===e.end)return L==="ja"?dm(a,true)+"（"+WD[2][a.getDay()]+"）":WD[LI[L]][a.getDay()]+(L==="de"?", ":" ")+dm(a,true);return range(a,b,true);}
-function stTag(e){return e.st==="tentative"?' <span class="st">'+x("tent")+"</span>":e.st==="month"||e.st==="season"?' <span class="st">'+x("dayOpen")+"</span>":"";}
+function expLab(r){var q=r.exp||"";return/^\d{4}-\d\d/.test(q)&&q.slice(0,7)>=iso(TODAY).slice(0,7)?(L==="ja"?my(D(q))+"ごろ":L==="de"?"etwa "+my(D(q)):"around "+my(D(q))):/^\d{4}$/.test(q)?(L==="ja"?q+"年":q):x("later");}
+function stTag(e){if(e.x)return"";return e.st==="tentative"?' <span class="st">'+x("tent")+"</span>":e.st==="month"||e.st==="season"?' <span class="st">'+x("dayOpen")+"</span>":"";}
 function tag(c){var k=C.cats[c];return k?'<span class="tag"><i style="background:'+k.c+'"></i>'+esc(t(k))+"</span>":"";}
 function cityName(e){return e.subn?t(e.subn):e.city?nm(e.city):"";}
 function dist(s){return !s?"":L!=="de"&&C.names[s]?nm(s):s;}
@@ -350,7 +352,7 @@ function addr(a){return a&&L!=="ja"&&C.adapter==="kogei"?x("taxi")+": "+a:a;}
 function details(e){
  var b=[];if(e.hands)b.push(x("hands"));if(e.gem)b.push(x("gem"));if(e.eng==="yes")b.push(x("enY"));if(e.eng==="partly")b.push(x("enP"));
  return (b.length?"<div>"+b.map(function(s){return'<span class="bg">'+s+"</span>";}).join("")+"</div>":"")+
-  (e.why?'<p class="why">'+esc(t(e.why))+"</p>":"")+(e.sum?"<p>"+esc(t(e.sum))+"</p>":"")+(e.prac?"<p>"+esc(t(e.prac))+"</p>":"")+
+  (e.why?'<p class="why">'+esc(t(e.why))+"</p>":"")+(e.x?'<p><span class="bg">'+x("unconf")+"</span></p>"+(e.hint?"<p>"+esc(t(e.hint))+"</p>":""):"")+(e.sum?"<p>"+esc(t(e.sum))+"</p>":"")+(e.prac?"<p>"+esc(t(e.prac))+"</p>":"")+
   (e.combine?'<p><b>'+x("tip")+":</b> "+esc(t(e.combine))+"</p>":"")+
   '<p class="meta">'+[e.time&&t(e.time),addr(e.addr),e.price&&!e.prac&&t(e.price)].filter(Boolean).map(esc).join("<br>")+"</p>"+
   "<p>"+(url(e.url)?'<a class="btn" href="'+esc(e.url)+'" target="_blank" rel="noopener">'+x("web")+" ↗</a> ":"")+(url(e.ws)?'<a class="btn" href="'+esc(e.ws)+'" target="_blank" rel="noopener">'+x("workshop")+" ↗</a>":"")+"</p>";}
@@ -377,10 +379,10 @@ function emptyBox(){return'<div class="empty"><p>'+(active()?x("noHit"):x("none"
 /* ---------- Karte ---------- */
 function mapSVG(k,evs,unit){
  var m=M[k],u=unit,by={},ar={},maxA=4,o="",box=[],ov=k===C.overview,labs="",lines="";
- evs.forEach(function(e){var s=spot(e,k);if(!s)return;var p=by[s.key]=by[s.key]||{key:s.key,ks:[s.key],reg:e.reg,xs:0,ys:0,n:0,mj:false,area:s.area};p.xs+=s.x;p.ys+=s.y;p.n++;if(e.scale==="major")p.mj=true;if(s.area){ar[s.area]=(ar[s.area]||0)+1;maxA=Math.max(maxA,ar[s.area]);}});
+ evs.forEach(function(e){var s=spot(e,k);if(!s)return;var p=by[s.key]=by[s.key]||{key:s.key,ks:[s.key],reg:e.reg,xs:0,ys:0,n:0,c:0,mj:false,area:s.area};p.xs+=s.x;p.ys+=s.y;p.n++;if(!e.x)p.c++;if(e.scale==="major")p.mj=true;if(s.area){ar[s.area]=(ar[s.area]||0)+1;maxA=Math.max(maxA,ar[s.area]);}});
  var ps=Object.keys(by).map(function(q){var p=by[q];p.x=p.xs/p.n;p.y=p.ys/p.n;return p;}).sort(function(a,b){return b.n-a.n||b.mj-a.mj||(a.key<b.key?-1:1);}),rad=function(n){return u*Math.min(20,(n>9?10.5:9)+1.4*Math.sqrt(n));};
  /* sehr dicht liegende Orte derselben Gegend zu einem Punkt zusammenfassen */
- for(var c1=0;c1<ps.length;c1++){for(var c2=ps.length-1;c2>c1;c2--){var A=ps[c1],B=ps[c2];if(A.reg===B.reg&&Math.hypot(A.x-B.x,A.y-B.y)<(rad(A.n)+rad(B.n))*.72){A.n+=B.n;A.mj=A.mj||B.mj;A.ks=A.ks.concat(B.ks);ps.splice(c2,1);}}}
+ for(var c1=0;c1<ps.length;c1++){for(var c2=ps.length-1;c2>c1;c2--){var A=ps[c1],B=ps[c2];if(A.reg===B.reg&&Math.hypot(A.x-B.x,A.y-B.y)<(rad(A.n)+rad(B.n))*.72){A.n+=B.n;A.c+=B.c;A.mj=A.mj||B.mj;A.ks=A.ks.concat(B.ks);ps.splice(c2,1);}}}
  ps.forEach(function(p){p.r=rad(p.n);});
  /* überlappende Punkte leicht auseinanderschieben */
  ps.forEach(function(p){p.ox=p.x;p.oy=p.y;});
@@ -403,27 +405,27 @@ function mapSVG(k,evs,unit){
  var dots="",f=function(z){return z.toFixed(1);};
  ps.forEach(function(p){if(Math.hypot(p.x-p.ox,p.y-p.oy)>p.r)dots+='<path d="M'+f(p.ox)+","+f(p.oy)+"L"+f(p.x)+","+f(p.y)+'" stroke="#8d4a3a" stroke-width="'+1.2*u+'"/>';});
  ps.slice().sort(function(a,b){return a.y-b.y||a.x-b.x;}).forEach(function(p){var sel=on&&on.p&&p.ks.indexOf(on.p)>=0,nmx=p.ks.map(nm).join(", ");
-  dots+='<g class="dot'+(sel?" on":"")+'" data-pl="'+esc(p.key)+'" data-ks="'+esc(p.ks.join("|"))+'" data-x="'+f(p.x)+'" data-y="'+f(p.y)+'" data-r="'+f(p.r)+'" tabindex="0" role="button" aria-pressed="'+!!sel+'" aria-label="'+esc(nmx+", "+cnt(p.n)+(p.mj?", "+x("legStar"):""))+'"><title>'+esc(nmx+": "+cnt(p.n))+'</title><circle class="m" cx="'+f(p.x)+'" cy="'+f(p.y)+'" r="'+f(p.r)+'" stroke-width="'+1.6*u+'"/>'+(p.mj?'<text class="star" x="'+f(p.x+p.r*.86)+'" y="'+f(p.y-p.r*.52)+'" font-size="'+14*u+'" stroke-width="'+1.5*u+'">★</text>':"")+'<text class="n" x="'+f(p.x)+'" y="'+f(p.y+4.4*u)+'" font-size="'+12.5*u+'">'+p.n+"</text></g>";});
+  dots+='<g class="dot'+(sel?" on":"")+(p.c?"":" ex")+'" data-pl="'+esc(p.key)+'" data-ks="'+esc(p.ks.join("|"))+'" data-x="'+f(p.x)+'" data-y="'+f(p.y)+'" data-r="'+f(p.r)+'" tabindex="0" role="button" aria-pressed="'+!!sel+'" aria-label="'+esc(nmx+", "+cnt(p.n)+(p.mj?", "+x("legStar"):""))+'"><title>'+esc(nmx+": "+cnt(p.n))+'</title><circle class="m" cx="'+f(p.x)+'" cy="'+f(p.y)+'" r="'+f(p.r)+'" stroke-width="'+1.6*u+'"/>'+(p.mj?'<text class="star" x="'+f(p.x+p.r*.86)+'" y="'+f(p.y-p.r*.52)+'" font-size="'+14*u+'" stroke-width="'+1.5*u+'">★</text>':"")+'<text class="n" x="'+f(p.x)+'" y="'+f(p.y+4.4*u)+'" font-size="'+12.5*u+'">'+p.n+"</text></g>";});
  return o+lines+labs+dots+"</svg>";}
 function renderMap(p){
- var k=S.reg||C.overview,ov=!S.reg,base=EV.filter(function(e){return pass(e,true);}),inR=ov?base:base.filter(function(e){return e.reg===S.reg;});
+ var k=S.reg||C.overview,ov=!S.reg,base=MEV.filter(function(e){return pass(e,true);}),inR=ov?base:base.filter(function(e){return e.reg===S.reg;});
  var h='<div class="regs" role="group" aria-label="'+esc(x("allRegions"))+'"><button class="reg" data-reg="" aria-pressed="'+ov+'"><span>'+esc(t(C.allName))+"</span><em>"+base.length+"</em></button>"+C.regions.map(function(r){return'<button class="reg" data-reg="'+r.k+'" aria-pressed="'+(S.reg===r.k)+'"><span>'+esc(t(r.name))+(r.sub?"<small>"+esc(t(r.sub))+"</small>":"")+"</span><em>"+base.filter(function(e){return e.reg===r.k;}).length+"</em></button>";}).join("")+"</div>";
  var W=document.documentElement.clientWidth,cw=W>900?Math.min(1140,W-40)*.512:Math.min(620,W-(W>600?40:28)),mm=M[k],lim=W>900?Math.max(480,window.innerHeight-230):1e9,sc=Math.min(cw/mm.W,lim/mm.H),u=1/sc;
  var sp=inR.map(function(e){return{e:e,s:spot(e,k)};}),list=sp;
  if(S.sel){var f=sp.filter(function(q){return q.s&&(S.sel.p?S.sel.ks.indexOf(q.s.key)>=0:q.s.area===S.sel.a);});if(S.sel.p&&!f.length)S.sel=null;else list=f;}
- var ti=iso(TODAY),on=list.filter(function(q){return q.s||ov&&false;}).map(function(q){return q.e;}),off=list.filter(function(q){return!q.s;}).map(function(q){return q.e;});
+ var ti=iso(TODAY),on=list.filter(function(q){return q.s&&!q.e.x;}).map(function(q){return q.e;}),xs=list.filter(function(q){return q.e.x;}).map(function(q){return q.e;}),off=list.filter(function(q){return!q.s&&!q.e.x;}).map(function(q){return q.e;});
  var mj=on.filter(function(e){return e.scale==="major";}),rest=on.filter(function(e){return e.scale!=="major";});
- var g=[[x("majors"),mj],[x("now"),rest.filter(function(e){return e.start<=ti;})],[x("next"),rest.filter(function(e){return e.start>ti;})],[x("noloc"),off]];
- var n=0,L2="",lim2=S.lim,oi=-1;if(S.open){var fl=[].concat(g[0][1],g[1][1],g[2][1],g[3][1]);oi=fl.map(function(e){return e.id;}).indexOf(S.open);lim2=Math.max(lim2,oi+1);}
+ var g=[[x("majors"),mj],[x("now"),rest.filter(function(e){return e.start<=ti;})],[x("next"),rest.filter(function(e){return e.start>ti;})],[x("noloc"),off],[x("expd"),xs]];
+ var n=0,L2="",lim2=S.lim,oi=-1;if(S.open){var fl=[].concat(g[0][1],g[1][1],g[2][1],g[3][1],g[4][1]);oi=fl.map(function(e){return e.id;}).indexOf(S.open);lim2=Math.max(lim2,oi+1);}
  g.forEach(function(q){if(!q[1].length||n>=lim2)return;var part=q[1].slice(0,lim2-n);n+=part.length;L2+='<h3 class="gh">'+q[0]+" ("+q[1].length+")</h3>"+part.map(function(e){return row(e);}).join("");});
  if(list.length>n)L2+='<button class="btn more" data-a="more">'+x("more")+" ("+(list.length-n)+")</button>";
  if(!list.length)L2=active(true)?'<div class="empty"><p>'+x("noHit")+'</p><button class="btn" data-a="reset">'+x("reset")+"</button></div>":'<div class="empty"><p>'+x("emptyReg")+'</p><button class="btn" data-go="radar">'+x("toRadar")+"</button></div>";
  var ttl=S.sel?(S.sel.a?nm(S.sel.a):S.sel.ks.map(nm).slice(0,3).join(", ")+(S.sel.ks.length>3?" …":"")):ov?t(C.allName):regName(k);
  var src=ov?C.src:(regDef(k).src||C.src);
- h+='<div class="mg"><div class="mapbox">'+mapSVG(k,inR,u)+'<p class="leg"><span><i></i>'+x("legDot")+'</span><span><i class="sq"></i>'+x("legArea")+"</span><span><b>★</b>"+x("legStar")+'</span></p><p class="src">'+esc(t(src))+'</p><button class="btn jump" data-a="jump">'+esc(ttl)+": "+(L==="en"?x("jump")+" ":"")+cnt(list.length)+(L==="en"?"":L==="ja"?x("jump"):" "+x("jump"))+' ↓</button></div><section class="lst" id="lst" aria-label="'+esc(ttl)+'"><div class="lh"><div><h2>'+esc(ttl)+'</h2><p aria-live="polite">'+cnt(list.length)+"</p></div>"+(S.sel?'<button class="btn" data-a="unsel">'+x("back")+"</button>":"")+filters(EV,true)+"</div>"+L2+"</section></div>";
+ h+='<div class="mg"><div class="mapbox">'+mapSVG(k,inR,u)+'<p class="leg"><span><i></i>'+x("legDot")+'</span><span><i class="ex"></i>'+x("legExp")+'</span><span><i class="sq"></i>'+x("legArea")+"</span><span><b>★</b>"+x("legStar")+'</span></p><p class="src">'+esc(t(src))+'</p><button class="btn jump" data-a="jump">'+esc(ttl)+": "+(L==="en"?x("jump")+" ":"")+cnt(list.length)+(L==="en"?"":L==="ja"?x("jump"):" "+x("jump"))+' ↓</button></div><section class="lst" id="lst" aria-label="'+esc(ttl)+'"><div class="lh"><div><h2>'+esc(ttl)+'</h2><p aria-live="polite">'+cnt(list.length-xs.length)+(xs.length?" · "+xs.length+" "+x("expN"):"")+"</p></div>"+(S.sel?'<button class="btn" data-a="unsel">'+x("back")+"</button>":"")+filters(MEV,true)+"</div>"+L2+"</section></div>";
  p.innerHTML=h;}
 function pickPlace(pl,ar,ks){ks=(ks||pl||"").split("|"); /* Punkt oder Fläche gewählt */
- var k=S.reg||C.overview,evs=EV.filter(function(e){return pass(e,true)&&(!S.reg||e.reg===S.reg);}).map(function(e){return{e:e,s:spot(e,k)};}).filter(function(q){return q.s&&(pl?ks.indexOf(q.s.key)>=0:q.s.area===ar);});
+ var k=S.reg||C.overview,evs=MEV.filter(function(e){return pass(e,true)&&(!S.reg||e.reg===S.reg);}).map(function(e){return{e:e,s:spot(e,k)};}).filter(function(q){return q.s&&(pl?ks.indexOf(q.s.key)>=0:q.s.area===ar);});
  S.open=null;S.lim=40;
  if(!S.reg){var r=evs.length?evs[0].e.reg:null;
   if(!r&&ar)C.regions.forEach(function(q){if((M[q.k].areas||[]).indexOf(ar)>=0||q.city===ar)r=q.k;});
@@ -561,7 +563,7 @@ window.addEventListener("hashchange",function(){if(location.hash===hashStr()||lo
 var rw=innerWidth,rt;window.addEventListener("resize",function(){if(innerWidth===rw)return;rw=innerWidth;clearTimeout(rt);rt=setTimeout(function(){keepFocus(all);},120);});
 country(S.cty);fromHash();all();
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){var b=$("tab-"+S.tab),T=$("tabs");if(S.tab!=="map")T.scrollLeft=Math.max(0,b.offsetLeft-T.offsetLeft-50);showMap();});
-window.KKtest={S:S,get EV(){return EV;},get ALL(){return ALL;},spot:spot,get C(){return C;}};
+window.KKtest={S:S,get EV(){return EV;},get MEV(){return MEV;},get ALL(){return ALL;},spot:spot,get C(){return C;}};
 })();
 </script>
 </body>

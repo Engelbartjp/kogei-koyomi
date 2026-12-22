@@ -429,6 +429,50 @@
       "last_checked": "2026-12-15",
       "last_status": "no_new",
       "last_note": "Nur Hinweise, Prüfung über japanische Quellen"
+    },
+    {
+      "id": "jyuzan-tokiichi",
+      "name": "陶器市の日程一覧 (Hinweisliste, Termine beim Veranstalter prüfen)",
+      "block": "B",
+      "cadence": "biweekly",
+      "method": "fetch",
+      "url": "https://shop.jyuzan.jp/tokiichi",
+      "last_checked": "2026-12-22",
+      "last_status": "new_found",
+      "last_note": ""
+    },
+    {
+      "id": "nokaze-tokiichi",
+      "name": "陶器市カレンダー (Hinweisliste)",
+      "block": "B",
+      "cadence": "biweekly",
+      "method": "fetch",
+      "url": "https://global.kyoto-nokaze.com/ja/pages/tokiichi",
+      "last_checked": "2026-12-22",
+      "last_status": "new_found",
+      "last_note": ""
+    },
+    {
+      "id": "otonayaki-tokiichi",
+      "name": "陶器市まとめ 大人の焼き物 (Hinweisliste)",
+      "block": "B",
+      "cadence": "biweekly",
+      "method": "fetch",
+      "url": "https://otonayaki.com/blogs/contents/tokiichi",
+      "last_checked": "2026-12-22",
+      "last_status": "new_found",
+      "last_note": ""
+    },
+    {
+      "id": "ishikawa-densankan",
+      "name": "いしかわ生活工芸ミュージアム 実演",
+      "block": "F",
+      "cadence": "biweekly",
+      "method": "fetch",
+      "url": "http://www.ishikawa-densankan.jp/demonstration/",
+      "last_checked": "2026-12-22",
+      "last_status": "new_found",
+      "last_note": ""
     }
   ]
 }
