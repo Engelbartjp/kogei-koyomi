@@ -516,5 +516,10 @@
    "ja": "沖縄県"
   }
  },
- "places": {}
+ "places": {},
+ "tapHint": {
+  "de": "Tippe auf einen Ort.",
+  "en": "Tap a place.",
+  "ja": "地名を押してください。"
+ }
 }

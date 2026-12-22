@@ -2080,5 +2080,10 @@
  },
  "alias": {
   "duesseldorf": "rheinruhr"
+ },
+ "tapHint": {
+  "de": "Tippe auf einen Ort oder ein Bundesland.",
+  "en": "Tap a place or a state.",
+  "ja": "都市か州を押してください。"
  }
 }
