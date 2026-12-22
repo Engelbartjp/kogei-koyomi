@@ -10,7 +10,7 @@ import json
 import pathlib
 import re
 import sys
-from datetime import date
+from datetime import date, timedelta
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DASHES = re.compile("[–—―]")
@@ -142,32 +142,72 @@ def main():
         if rid in ids:
             errors.append(f"duplicate id {rid}")
         ids.add(rid)
-        for k in ("title", "rule", "city"):
+        for k in ("title", "rule", "city", "prefecture"):
             bi(r, k, errors)
         geo({**r, "geo_precision": r.get("geo_precision", "venue")}, errors)
+
+    cfg = json.loads((ROOT / "shared" / "config_jp.json").read_text(encoding="utf-8"))
+    maps = json.loads((ROOT / "shared" / "maps_jp.json").read_text(encoding="utf-8"))
+    region = {p: r["k"] for r in cfg["regions"] for p in maps[r["k"]]["areas"]}
+    for kind in ("events", "radar", "recurring", "permanent"):
+        for x in data.get(kind, []):
+            if (x.get("prefecture") or {}).get("ja") not in cfg["names"]:
+                errors.append(f"{kind} {x.get('id')}: unknown prefecture, event would miss its region map")
+
+    covered = set()
+    for r in data.get("permanent", []):
+        rid = r.get("id")
+        if rid in ids:
+            errors.append(f"duplicate id {rid}")
+        ids.add(rid)
+        for k in ("title", "summary", "hours", "prefecture", "city"):
+            bi(r, k, errors)
+        if not str(r.get("url", "")).startswith("https://"):
+            errors.append(f"permanent {rid}: official https url missing")
+        if any(c not in CRAFTS for c in r.get("crafts") or ["?"]):
+            errors.append(f"permanent {rid}: crafts must be from the fixed list")
+        if not d(r.get("last_checked")):
+            errors.append(f"permanent {rid}: last_checked missing")
+        covered.add(region.get((r.get("prefecture") or {}).get("ja")))
+    for r in cfg["regions"]:
+        if r["k"] not in covered:
+            errors.append(f"permanent: no place for region {r['k']}")
 
     for key, hl in (data.get("highlights") or {}).items():
         hd = d(key)
         if not hd:
             errors.append(f"highlight key {key} not a date")
             continue
-        soon = events.get(hl.get("soon"))
-        plan = [events.get(i) for i in hl.get("plan", [])]
-        if not soon:
-            errors.append(f"highlight {key}: soon id missing")
-        if len(plan) != 2 or not all(plan):
-            errors.append(f"highlight {key}: plan needs exactly 2 existing ids")
+        if "picks" not in hl:      # altes Format vor dem Umbau, wird nicht mehr angezeigt
+            continue
         bi({**hl, "id": f"highlight {key}"}, "note", errors)
-        if key == today.isoformat() and soon and all(plan):
-            ss, se = d(soon["start"]), d(soon["end"])
-            if not (se >= today and (ss - today).days <= 28):
-                errors.append(f"highlight {key}: soon must take place within 4 weeks")
-            for p in plan:
-                days = (d(p["start"]) - today).days
-                if not (56 <= days <= 275):
-                    errors.append(f"highlight {key}: plan {p['id']} must start 2 to 9 months ahead")
-            if not any(x.get("hidden_gem") for x in [soon] + plan):
-                errors.append(f"highlight {key}: needs at least one hidden_gem")
+        ps = [events.get(i) for i in hl["picks"]]
+        if hd.weekday() != 0:
+            errors.append(f"highlight {key}: key must be a Monday")
+        if hd + timedelta(days=6) < today:
+            continue
+        if len(ps) != 3 or not all(ps):
+            errors.append(f"highlight {key}: needs exactly 3 existing ids")
+            continue
+        for p in ps:
+            if d(p["end"]) < hd or d(p["start"]) > hd + timedelta(days=6):
+                errors.append(f"highlight {key}: {p['id']} does not run in this week")
+        regs = [region.get(p["prefecture"]["ja"], p["prefecture"]["ja"]) for p in ps]
+        if len(set(regs)) != 3:
+            errors.append(f"highlight {key}: picks must come from three different regions {regs}")
+    mon = today - timedelta(days=today.weekday())
+    for i in range(4):
+        k = (mon + timedelta(days=7 * i)).isoformat()
+        if "picks" not in (data.get("highlights") or {}).get(k, {}):
+            print(f"HINWEIS Empfehlungen für die Woche ab {k} fehlen")
+    n = {}
+    for ev in events.values():
+        p = ev["prefecture"]["ja"]
+        if d(ev["end"]) and d(ev["end"]) >= today and p not in region:
+            g = {"北海道": "Hokkaido", "沖縄県": "Okinawa"}.get(p, "Tohoku"); n[g] = n.get(g, 0) + 1
+    for g, c in n.items():
+        if c >= 8:
+            print(f"HINWEIS {g} hat {c} kommende Termine: eigene Karte vorschlagen")
 
     if errors:
         for e in errors:
@@ -175,7 +215,7 @@ def main():
         print(f"{len(errors)} error(s)")
         sys.exit(1)
     print(f"events {len(data.get('events', []))}, radar {len(data.get('radar', []))}, "
-          f"recurring {len(data.get('recurring', []))}")
+          f"recurring {len(data.get('recurring', []))}, permanent {len(data.get('permanent', []))}")
     print("OK")
 
 

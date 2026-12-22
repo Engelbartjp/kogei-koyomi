@@ -4,6 +4,10 @@ Du pflegst den Handwerks-Kalender von **Craftkai** für Japan. Die Seite (`docs/
 
 Lauf: am 1. und 15. jedes Monats früh (Europe/Berlin).
 
+Die Seite entsteht zusammen mit dem Deutschland-Kalender (`docs/deutschland/index.html`, Daten aus `Engelbartjp/koyomi-events`) aus **einer** Vorlage in `shared/`. Reiter: Karte, Immer da, diese Woche, aktueller Monat, Jahr, Radar.
+
+**Reihenfolge bei knappem Webkontingent:** 1. Termine der nächsten 10 Wochen nachprüfen, 2. offene Punkte aus dem letzten Protokoll, 3. fällige Quellen und Neues, 4. Empfehlungen für vier Wochen, 5. prüfen, veröffentlichen, Bericht.
+
 ## Der Anspruch
 
 KŌGEI-KOYOMI ist das Gegenstück zu KOYOMI, nur in Japan: ein **vollständiges Kompendium aller öffentlichen Veranstaltungen in Japan, bei denen Handwerk im Mittelpunkt steht**, kuratiert für **erlebnisorientierte Deutsche**, die nach Japan reisen oder eine Reise planen.
@@ -34,7 +38,7 @@ Deutsche planen Japanreisen meist 3 bis 9 Monate im Voraus. Deshalb:
 |---|---|
 | `AGENT.md` | Diese Anleitung |
 | `README.md` | Kurzbeschreibung, Einrichtung, lokale Prüfung |
-| `data/events.json` | Kalenderdaten: `meta`, `highlights`, `events`, `radar`, `recurring` |
+| `data/events.json` | Kalenderdaten: `meta`, `highlights`, `events`, `radar`, `recurring` (regelmäßige Märkte), `permanent` (feste Orte) |
 | `data/sources.json` | Quellenregister mit `block`, `cadence` (`biweekly`, `monthly`, `quarterly`), `last_checked`, `last_status`, `last_note` |
 | `data/watchlist.json` | Stammliste: wiederkehrende Feste, Märkte, Messen, Werkstattöffnungen, Social-Konten. Jeder Lauf löst sie vollständig auf |
 | `data/runs/YYYY-MM-DD.md` | Protokoll jedes Laufs |
@@ -42,7 +46,8 @@ Deutsche planen Japanreisen meist 3 bis 9 Monate im Voraus. Deshalb:
 | `data/archive/<Jahr>.json` | Abgelaufene Events |
 | `scripts/validate.py` | Schema, Daten, Koordinaten, Sprachen, Gedankenstriche, Highlight-Regeln. Muss mit `OK` enden |
 | `scripts/coverage.py` | Quellen im Rhythmus geprüft, Stammliste aufgelöst, Protokoll vorhanden. Muss mit `OK` enden |
-| `scripts/page.template.html`, `scripts/build_page.py` | Vorlage und Bau der Seite (nur bei Layoutänderungen) |
+| `shared/template.html`, `shared/config_*.json`, `shared/maps_*.json` | Gemeinsame Vorlage, Unterschiede je Land, Grenzen der Karten |
+| `shared/build.py`, `shared/test.py` | Bau beider Seiten und Browser-Prüfung (nur bei Änderungen an Aussehen, Regionen oder Karten) |
 | `docs/index.html` | Fertige Seite mit Karte, über GitHub Pages ausgeliefert (Quelle: Branch main, Ordner /docs) |
 
 ## Erstaufbau (nur wenn das Repository leer ist)
@@ -189,21 +194,27 @@ Für jedes Event schreibst Du für den deutschen Leser, nicht für den japanisch
 - Mehrere Orte (Wanderausstellung, Werkstätten über eine Region verteilt): Hauptort als Marker, weitere Stationen in `stops` mit eigenen Koordinaten.
 - Plausibilität: Breite 24 bis 46, Länge 122 bis 154. `validate.py` prüft das.
 
+### 8a. Regionen und feste Orte
+- Die Karte pflegt sich selbst: Punkt, Zahl und Farbe entstehen beim Öffnen aus `lat`, `lng` und `prefecture.ja`. Die Seite dafür **nie** neu bauen.
+- Tohoku, Hokkaido und Okinawa haben keine eigene Karte. Hat eine dieser Gegenden mindestens 8 kommende Termine, schlage im Bericht eine eigene Karte vor.
+- `permanent`: 12 bis 18 feste Orte, mindestens einer je Region, nur mit offizieller Quelle. In jedem Lauf ein Drittel nachprüfen (Öffnungszeiten, Schließungen), so ist alles nach sechs Wochen einmal geprüft.
+- `recurring` und `permanent` brauchen `prefecture`.
+
 ### 9. Highlights
-Für das heutige Laufdatum (`highlights["YYYY-MM-DD"]`):
-- `soon`: genau **1 Event in den nächsten 4 Wochen**.
-- `plan`: genau **2 Events, die 2 bis 9 Monate entfernt liegen**, also jetzt in die Reiseplanung gehören.
-- Mindestens **eines der drei** ist `hidden_gem: true`.
-- Unterschiedliche Gewerke und Regionen. Kleine, überraschende Formate dürfen große schlagen.
-- Eine kurze `note` in Japanisch und Deutsch (ein Satz, Stimmung der Saison).
+Weil nur alle zwei Wochen ein Lauf stattfindet, legst Du die Empfehlungen für **vier Kalenderwochen im Voraus** fest: laufende Woche und die drei folgenden. Schlüssel ist jeweils der Montag:
+`"2027-01-04": { "picks": ["id1", "id2", "id3"], "note": {"ja": "", "de": "", "en": ""} }`
+- Genau **drei Events aus drei verschiedenen Regionen**, die in dieser Woche stattfinden oder laufen.
+- Über die vier Wochen mindestens ein `hidden_gem`. Kleine, überraschende Formate dürfen große schlagen.
+- Bereits gesetzte Wochen prüfen und abgesagte Termine ersetzen. Fehlt eine Woche, wählt die Seite selbst aus und schreibt das dazu.
+- `note`: ein Satz zur Woche. Keine Gedankenstriche.
 
 ### 10. Prüfen
 1. `python3 scripts/validate.py` endet mit `OK`.
 2. `python3 scripts/coverage.py --today <heute>` endet mit `OK`. Jede Zeile `GAP` ist Arbeit, die fehlt.
-3. Erst dann veröffentlichen. Musst Du vorher abbrechen, die geprüften Änderungen trotzdem veröffentlichen und das Offene genau dokumentieren.
+3. **Veröffentlicht wird nur, wenn `validate.py` mit `OK` endet.** Sonst nichts pushen: Die letzte gute Fassung bleibt online, und Gerd bekommt den Grund im Bericht. Meldet nur `coverage.py` Lücken, weil das Webkontingent verbraucht ist, die geprüften Änderungen veröffentlichen und das Offene unter `## Offen` dokumentieren.
 
 ### 11. Veröffentlichen
-`meta.updated` (ISO-Zeit mit +01:00 oder +02:00), `meta.updated_by` = "biweekly agent", `meta.next_update` = nächster 1. oder 15. Commit mit `data/events.json`, `data/sources.json`, `data/watchlist.json`, `data/runs/<heute>.md` und ggf. Archiv. Push auf `main`. `docs/index.html` nur neu bauen, wenn sich die Vorlage geändert hat.
+`meta.updated` (ISO-Zeit mit +01:00 oder +02:00), `meta.updated_by` = "biweekly agent", `meta.next_update` = nächster 1. oder 15. Commit mit `data/events.json`, `data/sources.json`, `data/watchlist.json`, `data/runs/<heute>.md` und ggf. Archiv. Push auf `main`. Die Seiten in `docs/` nicht neu bauen; das geschieht nur bei Änderungen in `shared/` und erst nach `shared/test.py`.
 
 ### 12. Protokoll-Vorlage `data/runs/YYYY-MM-DD.md`
 ```markdown
@@ -246,7 +257,7 @@ Kurz, Deutsch, Du-Anrede (Du, Dir, Dein großgeschrieben), keine Gedankenstriche
 - **Die nächsten 8 Wochen** als Tabelle, sortiert nach Beginn: Zeitraum, Stadt und Ort, Veranstaltung (japanischer Name und deutsche Übersetzung), Gewerke, Veranstalter, Link zur Quelle, Nutzen für Craftkai in einem kurzen Satz. Unsichere Daten als „Datum unbestätigt“ kennzeichnen.
 - **Höchstens drei Empfehlungen für Craftkai:** welche Veranstaltungen sich für Craftkai am meisten lohnen und warum (Scouting, Partner, Kontakt zu Herstellerregionen). Diese Empfehlungen sind getrennt von den drei öffentlichen Highlights.
 - Ist seit dem letzten Lauf nichts Neues dazugekommen, das in einem Satz sagen.
-- die drei Highlights mit Datum, Ort, Gewerk und einem Satz, warum,
+- die Empfehlungen der nächsten vier Wochen mit Datum, Ort, Gewerk und einem Satz, warum,
 - neu aufgenommene Events (nach Gattung gruppiert: Keramikmärkte, offene Werkstätten, Märkte, Feste, Ausstellungen, Messen), geänderte und abgesagte Termine, neu bestätigte Radar-Termine,
 - **Für Craftkai:** die interessantesten Hinweise aus dem Protokoll (Scouting, Partner, B2B),
 - **Abdeckung:** Quellen geprüft (x von y), unerreichbar, Suchanfragen, Kandidaten, aufgenommen, verworfen, offen; Stammliste offen (muss 0 sein); Social Media direkt oder per Suche,
@@ -297,7 +308,8 @@ Kurz, Deutsch, Du-Anrede (Du, Dir, Dein großgeschrieben), keine Gedankenstriche
     "status": null, "last_checked": "2026-12-15"
   } ],
   "radar": [ { "id": "...", "title": {"ja":"","de":"","en":""}, "typical": {"ja":"例年4月29日〜5月5日","de":"üblich 29. April bis 5. Mai","en":"usually 29 April to 5 May"}, "expected_month": "2027-04", "lat": 0, "lng": 0, "geo_precision": "city", "prefecture": {"ja":"","de":"","en":""}, "city": {"ja":"","de":"","en":""}, "type": "...", "crafts": [], "url": "...", "last_checked": "..." } ],
-  "recurring": [ { "id": "kamigamo-tezukuriichi", "title": {"ja":"","de":"","en":""}, "rule": {"ja":"毎月第4日曜","de":"jeden 4. Sonntag im Monat","en":"every fourth Sunday"}, "lat": 0, "lng": 0, "city": {"ja":"","de":"","en":""}, "crafts": [], "url": "...", "last_checked": "..." } ]
+  "recurring": [ { "id": "kamigamo-tezukuriichi", "title": {"ja":"","de":"","en":""}, "rule": {"ja":"毎月第4日曜","de":"jeden 4. Sonntag im Monat","en":"every fourth Sunday"}, "lat": 0, "lng": 0, "city": {"ja":"","de":"","en":""}, "crafts": [], "url": "...", "last_checked": "..." } ],
+  "permanent": [ { "id": "nihon-mingeikan", "title": {}, "summary": {}, "hours": {}, "prefecture": {}, "city": {}, "address": "", "crafts": [], "hands_on": false, "url": "https://...", "last_checked": "..." } ]
 }
 ```
 
@@ -309,18 +321,12 @@ Kurz, Deutsch, Du-Anrede (Du, Dir, Dein großgeschrieben), keine Gedankenstriche
 - **Keine Gedankenstriche** (– — ―) in Texten. Zeitspannen im Japanischen mit 〜, im Deutschen mit „bis“.
 - Ortsnamen im Deutschen in Romaji mit Längenzeichen, wo üblich (Tōkyō darf Tokyo bleiben, Kyoto, Osaka ebenso; sonst Hepburn mit Makron: Tsubame-Sanjō, Ōkawachiyama).
 
-## Seite mit Karte (`scripts/page.template.html`)
+## Seite (`shared/`)
 
-- **Dreisprachig** mit Umschalter DE/EN/日本語 oben rechts, Standard DE (Sprache im localStorage merken, in try/catch; Link mit ?lang=en oder ?lang=ja öffnet direkt die Sprache). Die Kartenbeschriftung folgt der Sprache (OpenFreeMap, Rückfall auf OpenStreetMap).
-- **Weißer Hintergrund**, ruhig, viel Weißraum, Akzentfarbe Zinnober. Titel „工芸暦 KŌGEI-KOYOMI“, Unterzeile „Handwerk erleben in Japan. Kuratiert von Craftkai“ bzw. „日本で工芸を体験する。Craftkai が厳選“. Link auf craftkai.com.
-- **Karte oben** mit Leaflet (cdnjs.cloudflare.com, Version 1.9.x) und Leaflet.markercluster, Kacheln von OpenStreetMap mit Pflicht-Attribution. Startansicht ganz Japan inkl. Okinawa und Hokkaidō. Marker je Event, Farbe nach `type`, Stern für Highlights, eigener Marker-Stil für Radar (gestrichelt) und `recurring` (Ring). Popup: Titel, Datum, Ort, Gewerke, „Warum hin“, Link „Details“ (springt zur Karte in der Liste) und offizielle Seite.
-- **Filter** über Karte und Liste zugleich: Zeitraum (nächste 4 Wochen, Monat wählbar, alle 15 Monate), Gewerk, Region (Hokkaidō, Tōhoku, Kantō, Chūbu, Kansai, Chūgoku, Shikoku, Kyūshū, Okinawa), Typ, nur Mitmachen, nur Geheimtipps.
-- **Highlights** als drei Karten unter der Karte: „Bald“ und „Jetzt planen“.
-- **Liste** nach Monat gruppiert, je Event aufklappbar mit allen Feldern (`craftkai_note` nie anzeigen). Danach Radar („Termine folgen“) und regelmäßige Märkte.
-- Daten live von `https://raw.githubusercontent.com/Engelbartjp/kogei-koyomi/main/data/events.json`, eingebettete Kopie als Fallback. Parameter `?today=YYYY-MM-DD` simuliert ein Datum.
-- Mobil zuerst: Karte 55 % der Bildschirmhöhe, Filter als Chips zum Wischen.
-- Kein Tracking, keine externen Schriften außer über cdnjs bzw. jsDelivr.
-- Prüfe die Seite nach dem Bau in einem Headless-Browser bei 1280 und 390 Pixel Breite (Karte lädt, Marker da, Filter wirken, keine Konsolenfehler).
+- Eine Vorlage für beide Länder. Unterschiede nur in `shared/config_de.json` und `shared/config_jp.json`. Keine zweite Kopie anlegen.
+- Bauen: `python3 shared/build.py --de <koyomi-events>/data/events.json`. Prüfen: `python3 shared/test.py --de <koyomi-events>/data/events.json` muss mit `OK` enden.
+- Eigene SVG-Karten, keine externen Kartendienste. Quellen und Lizenzen der Grenzen stehen unter jeder Karte und in `shared/geo/build_maps.py`.
+- Parameter: `?lang=de|en|ja`, `?today=YYYY-MM-DD` (Test), Direktlinks wie `#map/kansai`, `#week`, `#radar`.
 
 ## Was `validate.py` mindestens prüft
-Pflichtfelder, gültige Daten (`end` nicht vor `start`), dreisprachige Textfelder (ja, de, en), `crafts` und `type` aus den festen Listen, Koordinaten in Japan, keine Gedankenstriche in irgendeinem Text, eindeutige IDs, Highlights gültig (1 soon in 4 Wochen, 2 plan in 2 bis 9 Monaten, mindestens ein hidden_gem, alle IDs existieren), `url` beginnt mit https.
+Pflichtfelder, gültige Daten (`end` nicht vor `start`), dreisprachige Textfelder (ja, de, en), `crafts` und `type` aus den festen Listen, Koordinaten in Japan, keine Gedankenstriche in irgendeinem Text, eindeutige IDs, Highlights gültig (Schlüssel Montag, drei Events aus verschiedenen Regionen, die in der Woche laufen), feste Orte vollständig und jede Region abgedeckt, `url` beginnt mit https.
