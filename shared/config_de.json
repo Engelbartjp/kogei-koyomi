@@ -23,15 +23,20 @@
   "en": "Experience Japan in Germany: exhibitions, festivals, markets, concerts and trade fairs.",
   "ja": "ドイツで出会う日本。展覧会、祭り、市、コンサート、見本市。"
  },
+ "short": {
+  "de": "Ausstellungen, Feste, Märkte, Konzerte",
+  "en": "Exhibitions, festivals, markets, concerts",
+  "ja": "展覧会、祭り、市、コンサート"
+ },
  "permTitle": {
   "de": "Immer da: Japan in Deutschland",
   "en": "Always on: Japan in Germany",
   "ja": "いつでも行けるドイツの日本"
  },
  "permSub": {
-  "de": "Orte, die Du das ganze Jahr besuchen kannst.",
-  "en": "Places you can visit all year round.",
-  "ja": "一年を通して訪ねられる場所。"
+  "de": "Orte, die Du das ganze Jahr besuchen kannst. Bisher sind das Orte in Berlin.",
+  "en": "Places you can visit all year round. So far these are in Berlin.",
+  "ja": "一年を通して訪ねられる場所。現在はベルリンの施設を掲載しています。"
  },
  "regions": [
   {
@@ -189,652 +194,840 @@
   "cat",
   "major"
  ],
+ "venueWords": [
+  [
+   "Potsdamer Platz und weitere Kinos",
+   "Potsdamer Platz and other cinemas",
+   "ポツダム広場ほか市内の映画館"
+  ],
+  [
+   " und weitere Kinos",
+   " and other cinemas",
+   "ほか"
+  ],
+  [
+   " und weitere Spielorte",
+   " and other venues",
+   "ほか"
+  ],
+  [
+   "Verschiedene Spielorte",
+   "Various venues",
+   "各地の会場"
+  ],
+  [
+   "Mehrere Spielorte",
+   "Several venues",
+   "各地の会場"
+  ],
+  [
+   "Ort noch nicht veröffentlicht",
+   "Venue to be announced",
+   "会場は未発表"
+  ],
+  [
+   "(Feuerwerk) und Kulturfest",
+   "(fireworks) and cultural festival",
+   "（花火）と文化祭"
+  ],
+  [
+   "Seminargebäude am Englischen Garten",
+   "seminar building at the Englischer Garten",
+   "英国庭園そばのゼミナール棟"
+  ],
+  [
+   "Mauerweg zwischen Lichterfelde-Süd und Teltow",
+   "Berlin Wall Trail between Lichterfelde-Süd and Teltow",
+   "ベルリンの壁遊歩道（リヒターフェルデ南〜テルトー）"
+  ],
+  [
+   "Raum ",
+   "Room ",
+   "室 "
+  ],
+  [
+   "Gebäude ",
+   "building ",
+   "棟 "
+  ],
+  [
+   "„Kunst aus Japan“",
+   "'Art from Japan'",
+   "「日本の美術」"
+  ],
+  [
+   "(Museum für Asiatische Kunst)",
+   "(Museum of Asian Art)",
+   "（アジア美術館）"
+  ]
+ ],
  "names": {
-  "Sachsen-Anhalt": {
-   "ja": "ザクセン＝アンハルト州",
-   "en": "Saxony-Anhalt"
-  },
-  "Rostock": {
-   "ja": "ロストック"
+  "Seckbach": {
+   "ja": "ゼックバッハ"
   },
   "Au": {
    "ja": "アウ"
   },
-  "Bad Kissingen": {
-   "ja": "バート・キッシンゲン"
+  "Rheingau-Taunus-Kreis": {
+   "ja": "ラインガウ＝タウヌス郡"
   },
-  "Altstadt": {
-   "ja": "旧市街"
-  },
-  "Stuttgart": {
-   "ja": "シュトゥットガルト"
-  },
-  "Main-Kinzig-Kreis": {
-   "ja": "マイン＝キンツィヒ郡"
-  },
-  "Ludwigsvorstadt-Isarvorstadt": {
-   "ja": "ルートヴィヒスフォアシュタット＝イーザルフォアシュタット"
-  },
-  "Sendling-Westpark": {
-   "ja": "ゼンドリング＝ヴェストパーク"
-  },
-  "Rotherbaum": {
-   "ja": "ローターバウム"
-  },
-  "Münster": {
-   "ja": "ミュンスター"
-  },
-  "Erfurt": {
-   "ja": "エアフルト"
-  },
-  "Ludwigsvorstadt": {
-   "ja": "ルートヴィヒスフォアシュタット"
-  },
-  "Spandau": {
-   "ja": "シュパンダウ区"
-  },
-  "Schwanthalerhöhe": {
-   "ja": "シュヴァンターラーヘーエ"
-  },
-  "Lehel": {
-   "ja": "レーエル"
-  },
-  "Bautzen": {
-   "ja": "バウツェン郡"
-  },
-  "Altona-Altstadt": {
-   "ja": "アルトナ旧市街"
-  },
-  "Stadtbezirk 1": {
-   "ja": "第1区",
-   "en": "District 1"
-  },
-  "Treptow": {
-   "ja": "トレプトウ"
-  },
-  "Grunewald": {
-   "ja": "グルーネヴァルト"
-  },
-  "Kreis Offenbach": {
-   "ja": "オッフェンバッハ郡"
-  },
-  "Bremen": {
-   "ja": "ブレーメン"
-  },
-  "Steglitz": {
-   "ja": "シュテーグリッツ"
-  },
-  "Groitzsch": {
-   "ja": "グロイチュ"
-  },
-  "Berlin": {
-   "ja": "ベルリン"
-  },
-  "Schöneberg": {
-   "ja": "シェーネベルク"
-  },
-  "Untergiesing-Harlaching": {
-   "ja": "ウンターギージング＝ハルラヒング"
-  },
-  "St. Georg": {
-   "ja": "ザンクト・ゲオルク"
-  },
-  "Schleswig-Holstein": {
-   "ja": "シュレースヴィヒ＝ホルシュタイン州"
-  },
-  "Hamburg-Mitte": {
-   "ja": "ハンブルク中央区"
-  },
-  "Derendorf": {
-   "ja": "デーレンドルフ"
-  },
-  "Bonn": {
-   "ja": "ボン"
-  },
-  "Willich": {
-   "ja": "ヴィリッヒ"
-  },
-  "Maxvorstadt": {
-   "ja": "マックスフォアシュタット"
-  },
-  "Isarvorstadt": {
-   "ja": "イーザルフォアシュタット"
-  },
-  "Adlershof": {
-   "ja": "アドラースホーフ"
+  "Hafen": {
+   "ja": "ハーフェン"
   },
   "Deutschlandweit": {
    "ja": "ドイツ全国",
    "en": "Nationwide"
   },
-  "Unterbilk": {
-   "ja": "ウンタービルク"
+  "Reutershagen": {
+   "ja": "ロイタースハーゲン"
   },
-  "Außenalster": {
-   "ja": "外アルスター湖"
+  "Magdeburg": {
+   "ja": "マクデブルク"
   },
-  "Hellersdorf": {
-   "ja": "ヘラースドルフ"
+  "Feuerbach": {
+   "ja": "フォイアバッハ"
   },
-  "Neustadt": {
-   "ja": "ノイシュタット"
+  "Hamburg-Mitte": {
+   "ja": "ハンブルク中央区"
   },
-  "Milbertshofen-Am Hart": {
-   "ja": "ミルバーツホーフェン"
-  },
-  "München": {
-   "ja": "ミュンヘン",
-   "en": "Munich"
-  },
-  "Lichterfelde": {
-   "ja": "リヒターフェルデ"
-  },
-  "Schwerte": {
-   "ja": "シュヴェルテ"
-  },
-  "Weikersheim": {
-   "ja": "ヴァイカースハイム"
-  },
-  "Kreuzberg": {
-   "ja": "クロイツベルク"
-  },
-  "Tiergarten": {
-   "ja": "ティーアガルテン"
-  },
-  "Neuss": {
-   "ja": "ノイス"
-  },
-  "Main-Taunus-Kreis": {
-   "ja": "マイン＝タウヌス郡"
-  },
-  "Darmstadt-Dieburg": {
-   "ja": "ダルムシュタット＝ディーブルク郡"
-  },
-  "St. Pauli": {
-   "ja": "ザンクト・パウリ"
-  },
-  "Essen": {
-   "ja": "エッセン"
-  },
-  "Wilhelmsburg": {
-   "ja": "ヴィルヘルムスブルク"
-  },
-  "Leverkusen": {
-   "ja": "レーバークーゼン"
-  },
-  "Friedrichshain": {
-   "ja": "フリードリヒスハイン"
-  },
-  "Erzgebirgskreis": {
-   "ja": "エルツ山地郡"
-  },
-  "Tegel": {
-   "ja": "テーゲル"
-  },
-  "Altstadt-Lehel": {
-   "ja": "アルトシュタット＝レーエル"
-  },
-  "Stadtmitte": {
-   "ja": "シュタットミッテ"
-  },
-  "Neukölln": {
-   "ja": "ノイケルン区"
-  },
-  "Mainz-Bingen": {
-   "ja": "マインツ＝ビンゲン郡"
-  },
-  "Weißensee": {
-   "ja": "ヴァイセンゼー"
-  },
-  "Saarland": {
-   "ja": "ザールラント州"
-  },
-  "Jena": {
-   "ja": "イェーナ"
-  },
-  "Flörsheim am Main": {
-   "ja": "フレールスハイム"
-  },
-  "Bogenhausen": {
-   "ja": "ボーゲンハウゼン"
-  },
-  "Osnabrück": {
-   "ja": "オスナブリュック"
-  },
-  "Harburg": {
-   "ja": "ハールブルク区"
-  },
-  "Wiesloch": {
-   "ja": "ヴィースロッホ"
+  "Eppendorf": {
+   "ja": "エッペンドルフ"
   },
   "Eidelstedt": {
    "ja": "アイデルシュテット"
   },
-  "HafenCity": {
-   "ja": "ハーフェンシティ"
+  "Grunewald": {
+   "ja": "グルーネヴァルト"
   },
-  "Wilmersdorf": {
-   "ja": "ヴィルマースドルフ"
+  "Moosach": {
+   "ja": "モーザッハ"
   },
-  "Pasing-Obermenzing": {
-   "ja": "パージング＝オーバーメンツィング"
+  "Rostock": {
+   "ja": "ロストック"
   },
-  "Chemnitz": {
-   "ja": "ケムニッツ"
+  "Obergiesing-Fasangarten": {
+   "ja": "オーバーギージング"
   },
-  "Berg am Laim": {
-   "ja": "ベルク・アム・ライム"
+  "Hamburg-Altstadt": {
+   "ja": "旧市街"
+  },
+  "Reinickendorf (Märkisches Viertel)": {
+   "ja": "メルキッシェス・フィアテル"
+  },
+  "Tempelhof": {
+   "ja": "テンペルホーフ"
+  },
+  "Sachsen-Anhalt": {
+   "ja": "ザクセン＝アンハルト州",
+   "en": "Saxony-Anhalt"
+  },
+  "Stadtbezirk 5": {
+   "ja": "カイザースヴェルト・シュトックム",
+   "en": "Kaiserswerth and Stockum",
+   "de": "Kaiserswerth und Stockum"
+  },
+  "Altstadt-Süd": {
+   "ja": "旧市街南",
+   "en": "Old Town South"
+  },
+  "Bochum": {
+   "ja": "ボーフム"
+  },
+  "Darmstadt-Dieburg": {
+   "ja": "ダルムシュタット＝ディーブルク郡"
+  },
+  "Derendorf": {
+   "ja": "デーレンドルフ"
+  },
+  "Köln": {
+   "ja": "ケルン",
+   "en": "Cologne"
+  },
+  "Bonn": {
+   "ja": "ボン"
+  },
+  "Essen": {
+   "ja": "エッセン"
+  },
+  "Flingern Nord": {
+   "ja": "フリンゲルン北"
+  },
+  "Neustadt": {
+   "ja": "ノイシュタット"
+  },
+  "Wandsbek": {
+   "ja": "ヴァンツベク区"
+  },
+  "Zentrum": {
+   "ja": "中心部",
+   "en": "city centre"
+  },
+  "Oberkassel": {
+   "ja": "オーバーカッセル"
+  },
+  "Thüringen": {
+   "ja": "テューリンゲン州",
+   "en": "Thuringia"
+  },
+  "Laim": {
+   "ja": "ライム"
+  },
+  "Kreuzberg": {
+   "ja": "クロイツベルク"
+  },
+  "Stadtbezirk 3": {
+   "ja": "ビルク・ウンタービルク",
+   "en": "Bilk and Unterbilk",
+   "de": "Bilk und Unterbilk"
+  },
+  "Wedding": {
+   "ja": "ヴェディング"
+  },
+  "Oberbilk": {
+   "ja": "オーバービルク"
+  },
+  "Niedersachsen": {
+   "ja": "ニーダーザクセン州",
+   "en": "Lower Saxony"
+  },
+  "Wannsee": {
+   "ja": "ヴァンゼー"
+  },
+  "Bad Kissingen": {
+   "ja": "バート・キッシンゲン"
+  },
+  "Altona": {
+   "ja": "アルトナ区"
+  },
+  "Westend": {
+   "ja": "ヴェストエント"
+  },
+  "Schöneberg": {
+   "ja": "シェーネベルク"
+  },
+  "Lichtenberg": {
+   "ja": "リヒテンベルク区"
+  },
+  "Nürnberg": {
+   "ja": "ニュルンベルク",
+   "en": "Nuremberg"
+  },
+  "Meißen": {
+   "ja": "マイセン郡"
+  },
+  "Treptow-Köpenick": {
+   "ja": "トレプトウ＝ケーペニック区"
+  },
+  "Ehrenfeld": {
+   "ja": "エーレンフェルト"
+  },
+  "Tempelhof-Schöneberg": {
+   "ja": "テンペルホーフ＝シェーネベルク区"
+  },
+  "Weikersheim": {
+   "ja": "ヴァイカースハイム"
+  },
+  "Zehlendorf": {
+   "ja": "ツェーレンドルフ"
+  },
+  "Düsseldorf": {
+   "ja": "デュッセルドルフ"
+  },
+  "Aachen": {
+   "ja": "アーヘン"
+  },
+  "Dresden": {
+   "ja": "ドレスデン"
+  },
+  "Milbertshofen-Am Hart": {
+   "ja": "ミルバーツホーフェン"
+  },
+  "Maxvorstadt": {
+   "ja": "マックスフォアシュタット"
+  },
+  "Friedrichshain-Kreuzberg": {
+   "ja": "フリードリヒスハイン＝クロイツベルク区"
+  },
+  "Osnabrück": {
+   "ja": "オスナブリュック"
+  },
+  "Au-Haidhausen": {
+   "ja": "アウ＝ハイトハウゼン"
+  },
+  "Babelsberg": {
+   "ja": "バーベルスベルク"
+  },
+  "St. Georg": {
+   "ja": "ザンクト・ゲオルク"
+  },
+  "Mannheim": {
+   "ja": "マンハイム"
+  },
+  "Sternschanze": {
+   "ja": "シュテルンシャンツェ"
+  },
+  "Zwickau": {
+   "ja": "ツヴィッカウ郡"
+  },
+  "Friedenau": {
+   "ja": "フリーデナウ"
+  },
+  "Marzahn": {
+   "ja": "マルツァーン"
+  },
+  "Stadtbezirk 9": {
+   "ja": "ベンラート・ヴェルステン",
+   "en": "Benrath and Wersten",
+   "de": "Benrath und Wersten"
+  },
+  "Vegesack": {
+   "ja": "フェーゲザック"
+  },
+  "Baden-Baden": {
+   "ja": "バーデン＝バーデン"
+  },
+  "Halle (Saale)": {
+   "ja": "ハレ"
+  },
+  "Golzheim": {
+   "ja": "ゴルツハイム"
+  },
+  "Dahlem": {
+   "ja": "ダーレム"
+  },
+  "Adlershof": {
+   "ja": "アドラースホーフ"
+  },
+  "Marzahn-Hellersdorf": {
+   "ja": "マルツァーン＝ヘラースドルフ区"
+  },
+  "Bielefeld": {
+   "ja": "ビーレフェルト"
+  },
+  "Rheinland-Pfalz": {
+   "ja": "ラインラント＝プファルツ州",
+   "en": "Rhineland-Palatinate"
+  },
+  "Charlottenburg": {
+   "ja": "シャルロッテンブルク"
+  },
+  "St. Pauli": {
+   "ja": "ザンクト・パウリ"
+  },
+  "Brandenburg": {
+   "ja": "ブランデンブルク州"
+  },
+  "Karlshorst": {
+   "ja": "カールスホルスト"
+  },
+  "Königslutter am Elm": {
+   "ja": "ケーニヒスルッター"
+  },
+  "Stadtmitte": {
+   "ja": "シュタットミッテ"
+  },
+  "Sendling": {
+   "ja": "ゼンドリング"
+  },
+  "Allach-Untermenzing": {
+   "ja": "アラッハ"
+  },
+  "Stadtbezirk 7": {
+   "ja": "ゲレスハイム",
+   "en": "Gerresheim",
+   "de": "Gerresheim"
+  },
+  "Remscheid": {
+   "ja": "レムシャイト"
+  },
+  "Weißensee": {
+   "ja": "ヴァイセンゼー"
+  },
+  "Erfurt": {
+   "ja": "エアフルト"
+  },
+  "Memmingen": {
+   "ja": "メミンゲン"
+  },
+  "Main-Kinzig-Kreis": {
+   "ja": "マイン＝キンツィヒ郡"
+  },
+  "Neustadt-Süd": {
+   "ja": "ノイシュタット南",
+   "en": "Neustadt South"
+  },
+  "Südviertel": {
+   "ja": "ジュートフィアテル"
+  },
+  "Bad Homburg vor der Höhe": {
+   "ja": "バート・ホンブルク"
+  },
+  "Schwanthalerhöhe": {
+   "ja": "シュヴァンターラーヘーエ"
+  },
+  "Bautzen": {
+   "ja": "バウツェン郡"
+  },
+  "Bayern": {
+   "ja": "バイエルン州",
+   "en": "Bavaria"
+  },
+  "Kaßberg": {
+   "ja": "カスベルク"
+  },
+  "Mülheim an der Ruhr": {
+   "ja": "ミュールハイム・アン・デア・ルール"
+  },
+  "Polling": {
+   "ja": "ポリング"
+  },
+  "Altona-Altstadt": {
+   "ja": "アルトナ旧市街"
   },
   "Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln": {
    "ja": "タールキルヒェン＝ゾルン",
    "en": "Thalkirchen-Solln",
    "de": "Thalkirchen-Solln"
   },
-  "Charlottenburg-Wilmersdorf": {
-   "ja": "シャルロッテンブルク＝ヴィルマースドルフ区"
+  "Dortmund": {
+   "ja": "ドルトムント"
   },
-  "Düsseldorf": {
-   "ja": "デュッセルドルフ"
+  "Leipzig": {
+   "ja": "ライプツィヒ"
   },
-  "Stadtbezirk 4": {
-   "ja": "第4区",
-   "en": "District 4"
+  "Hochtaunuskreis": {
+   "ja": "ホーホタウヌス郡"
   },
-  "Stadtbezirk 2": {
-   "ja": "第2区",
-   "en": "District 2"
-  },
-  "Schwabing-West": {
-   "ja": "シュヴァービング西"
-  },
-  "Stadtbezirk 10": {
-   "ja": "第10区",
-   "en": "District 10"
-  },
-  "Haidhausen": {
-   "ja": "ハイトハウゼン"
-  },
-  "Neuhausen": {
-   "ja": "ノイハウゼン"
-  },
-  "Braunschweig": {
-   "ja": "ブラウンシュヴァイク"
-  },
-  "Vogtlandkreis": {
-   "ja": "フォークトラント郡"
-  },
-  "Sächsische Schweiz-Osterzgebirge": {
-   "ja": "ザクセン・スイス＝東エルツ山地郡"
-  },
-  "Nordsachsen": {
-   "ja": "北ザクセン郡"
-  },
-  "Wedding": {
-   "ja": "ヴェディング"
-  },
-  "Marzahn": {
-   "ja": "マルツァーン"
-  },
-  "Wannsee": {
-   "ja": "ヴァンゼー"
-  },
-  "Görlitz": {
-   "ja": "ゲルリッツ郡"
-  },
-  "Brandenburg": {
-   "ja": "ブランデンブルク州"
-  },
-  "Niedersachsen": {
-   "ja": "ニーダーザクセン州",
-   "en": "Lower Saxony"
-  },
-  "Stadtbezirk 6": {
-   "ja": "第6区",
-   "en": "District 6"
-  },
-  "Bielefeld": {
-   "ja": "ビーレフェルト"
-  },
-  "Pankow": {
-   "ja": "パンコウ区"
-  },
-  "Tempelhof": {
-   "ja": "テンペルホーフ"
-  },
-  "Marzahn-Hellersdorf": {
-   "ja": "マルツァーン＝ヘラースドルフ区"
-  },
-  "Potsdam": {
-   "ja": "ポツダム"
-  },
-  "Flingern Nord": {
-   "ja": "フリンゲルン北"
-  },
-  "Remscheid": {
-   "ja": "レムシャイト"
+  "Flörsheim am Main": {
+   "ja": "フレールスハイム"
   },
   "Frankfurt am Main": {
    "ja": "フランクフルト",
    "en": "Frankfurt",
    "de": "Frankfurt"
   },
-  "Hannover": {
-   "ja": "ハノーファー",
-   "en": "Hanover"
+  "Pasing-Obermenzing": {
+   "ja": "パージング＝オーバーメンツィング"
   },
-  "Moosach": {
-   "ja": "モーザッハ"
+  "Isarvorstadt": {
+   "ja": "イーザルフォアシュタット"
   },
-  "Bilk": {
-   "ja": "ビルク"
+  "Eimsbüttel": {
+   "ja": "アイムスビュッテル区"
   },
-  "Mainz": {
-   "ja": "マインツ"
+  "Bremen": {
+   "ja": "ブレーメン"
   },
-  "Trudering-Riem": {
-   "ja": "トルーデリング＝リーム"
+  "Wiesbaden": {
+   "ja": "ヴィースバーデン"
+  },
+  "Pankow": {
+   "ja": "パンコウ区"
+  },
+  "Feldmoching-Hasenbergl": {
+   "ja": "フェルトモヒング"
+  },
+  "Unterbilk": {
+   "ja": "ウンタービルク"
+  },
+  "Lippstadt": {
+   "ja": "リップシュタット"
+  },
+  "Neuhausen-Nymphenburg": {
+   "ja": "ノイハウゼン＝ニュンフェンブルク"
+  },
+  "Moabit": {
+   "ja": "モアビット"
+  },
+  "Steglitz": {
+   "ja": "シュテーグリッツ"
+  },
+  "Sächsische Schweiz-Osterzgebirge": {
+   "ja": "ザクセン・スイス＝東エルツ山地郡"
+  },
+  "Saarbrücken": {
+   "ja": "ザールブリュッケン"
+  },
+  "Aubing-Lochhausen-Langwied": {
+   "ja": "アウビング"
+  },
+  "Köpenick": {
+   "ja": "ケーペニック"
+  },
+  "Wiesloch": {
+   "ja": "ヴィースロッホ"
+  },
+  "Bogenhausen": {
+   "ja": "ボーゲンハウゼン"
+  },
+  "Ludwigsvorstadt": {
+   "ja": "ルートヴィヒスフォアシュタット"
+  },
+  "Stadtbezirk 8": {
+   "ja": "エラー・ウンターバッハ",
+   "en": "Eller and Unterbach",
+   "de": "Eller und Unterbach"
+  },
+  "Stockum": {
+   "ja": "シュトックム"
+  },
+  "Erzgebirgskreis": {
+   "ja": "エルツ山地郡"
+  },
+  "Siegen": {
+   "ja": "ジーゲン"
+  },
+  "Schleswig-Holstein": {
+   "ja": "シュレースヴィヒ＝ホルシュタイン州"
+  },
+  "Hellersdorf": {
+   "ja": "ヘラースドルフ"
+  },
+  "Bayreuth": {
+   "ja": "バイロイト"
+  },
+  "Sachsenhausen": {
+   "ja": "ザクセンハウゼン"
+  },
+  "Stadtbezirk 2": {
+   "ja": "フリンゲルン・デュッセルタール",
+   "en": "Flingern and Düsseltal",
+   "de": "Flingern und Düsseltal"
+  },
+  "Lübeck": {
+   "ja": "リューベック"
+  },
+  "Bergedorf": {
+   "ja": "ベルゲドルフ区"
+  },
+  "Darmstadt": {
+   "ja": "ダルムシュタット"
+  },
+  "Reinickendorf": {
+   "ja": "ライニケンドルフ区"
+  },
+  "Kirchrode": {
+   "ja": "キルヒローデ"
+  },
+  "Sinsheim": {
+   "ja": "ジンスハイム"
+  },
+  "Stuttgart": {
+   "ja": "シュトゥットガルト"
+  },
+  "Schwabing-West": {
+   "ja": "シュヴァービング西"
+  },
+  "Außenalster": {
+   "ja": "外アルスター湖"
+  },
+  "Harburg": {
+   "ja": "ハールブルク区"
+  },
+  "Stadtbezirk 4": {
+   "ja": "オーバーカッセル・ヘールト",
+   "en": "Oberkassel and Heerdt",
+   "de": "Oberkassel und Heerdt"
+  },
+  "Berg am Laim": {
+   "ja": "ベルク・アム・ライム"
+  },
+  "Innenstadt": {
+   "ja": "中心部",
+   "en": "city centre"
+  },
+  "Fürstenfeldbruck": {
+   "ja": "フュルステンフェルトブルック"
+  },
+  "Saalekreis": {
+   "ja": "ザーレ郡"
+  },
+  "Chemnitz": {
+   "ja": "ケムニッツ"
+  },
+  "Neuhausen": {
+   "ja": "ノイハウゼン"
+  },
+  "Leverkusen": {
+   "ja": "レーバークーゼン"
+  },
+  "Lichterfelde": {
+   "ja": "リヒターフェルデ"
+  },
+  "List": {
+   "ja": "リスト"
+  },
+  "HafenCity": {
+   "ja": "ハーフェンシティ"
+  },
+  "Wiesdorf": {
+   "ja": "ヴィースドルフ"
+  },
+  "Friedrichshain": {
+   "ja": "フリードリヒスハイン"
+  },
+  "Carlstadt": {
+   "ja": "カールシュタット"
+  },
+  "Löbtau": {
+   "ja": "レープタウ"
+  },
+  "Schwabing-Freimann": {
+   "ja": "シュヴァービング＝フライマン"
+  },
+  "Altstadt-Lehel": {
+   "ja": "アルトシュタット＝レーエル"
+  },
+  "Ramersdorf-Perlach": {
+   "ja": "ラーマースドルフ＝ペルラッハ"
+  },
+  "Stadtbezirk 6": {
+   "ja": "ラート・ウンターラート",
+   "en": "Rath and Unterrath",
+   "de": "Rath und Unterrath"
+  },
+  "Steglitz-Zehlendorf": {
+   "ja": "シュテーグリッツ＝ツェーレンドルフ区"
+  },
+  "Sendling-Westpark": {
+   "ja": "ゼンドリング＝ヴェストパーク"
+  },
+  "Ludwigsvorstadt-Isarvorstadt": {
+   "ja": "ルートヴィヒスフォアシュタット＝イーザルフォアシュタット"
   },
   "Landkreis Leipzig": {
    "ja": "ライプツィヒ郡"
   },
-  "Altona": {
-   "ja": "アルトナ区"
+  "Kreis Groß-Gerau": {
+   "ja": "グロース＝ゲーラウ郡"
   },
-  "Reinickendorf": {
-   "ja": "ライニケンドルフ区"
+  "Niederkassel": {
+   "ja": "ニーダーカッセル"
+  },
+  "Wilmersdorf": {
+   "ja": "ヴィルマースドルフ"
+  },
+  "Neukölln": {
+   "ja": "ノイケルン区"
+  },
+  "Stadtbezirk 10": {
+   "ja": "ガーラート",
+   "en": "Garath",
+   "de": "Garath"
+  },
+  "Jena": {
+   "ja": "イェーナ"
+  },
+  "Baden-Württemberg": {
+   "ja": "バーデン＝ヴュルテンベルク州"
   },
   "Sachsen": {
    "ja": "ザクセン州",
    "en": "Saxony"
   },
-  "Stadtbezirk 5": {
-   "ja": "第5区",
-   "en": "District 5"
+  "Neersen": {
+   "ja": "ネールゼン"
   },
-  "Stadtbezirk 7": {
-   "ja": "第7区",
-   "en": "District 7"
+  "Stadtbezirk 1": {
+   "ja": "中心部・ペンペルフォルト",
+   "en": "Stadtmitte and Pempelfort",
+   "de": "Stadtmitte und Pempelfort"
   },
-  "Winterhude": {
-   "ja": "ヴィンターフーデ"
+  "Tegel": {
+   "ja": "テーゲル"
   },
-  "Eppendorf": {
-   "ja": "エッペンドルフ"
+  "Altstadt-Nord": {
+   "ja": "旧市街北",
+   "en": "Old Town North"
   },
-  "Mülheim an der Ruhr": {
-   "ja": "ミュールハイム・アン・デア・ルール"
+  "Offenbach am Main": {
+   "ja": "オッフェンバッハ"
   },
-  "Stadtbezirk 9": {
-   "ja": "第9区",
-   "en": "District 9"
+  "Willich": {
+   "ja": "ヴィリッヒ"
   },
-  "Rheinland-Pfalz": {
-   "ja": "ラインラント＝プファルツ州",
-   "en": "Rhineland-Palatinate"
-  },
-  "Westend": {
-   "ja": "ヴェストエント"
-  },
-  "Obergiesing-Fasangarten": {
-   "ja": "オーバーギージング"
-  },
-  "Prenzlauer Berg": {
-   "ja": "プレンツラウアー・ベルク"
-  },
-  "Stadtbergen": {
-   "ja": "シュタットベルゲン"
-  },
-  "Dahlem": {
-   "ja": "ダーレム"
-  },
-  "Wandsbek": {
-   "ja": "ヴァンツベク区"
-  },
-  "Neuhausen-Nymphenburg": {
-   "ja": "ノイハウゼン＝ニュンフェンブルク"
-  },
-  "Steglitz-Zehlendorf": {
-   "ja": "シュテーグリッツ＝ツェーレンドルフ区"
+  "Kreis Offenbach": {
+   "ja": "オッフェンバッハ郡"
   },
   "Mittelsachsen": {
    "ja": "中部ザクセン郡"
   },
-  "Lübeck": {
-   "ja": "リューベック"
-  },
-  "Bahrenfeld": {
-   "ja": "バーレンフェルト"
-  },
-  "Hafen": {
-   "ja": "ハーフェン"
-  },
-  "Oberbilk": {
-   "ja": "オーバービルク"
-  },
-  "Eimsbüttel": {
-   "ja": "アイムスビュッテル区"
-  },
-  "Wetteraukreis": {
-   "ja": "ヴェッテラウ郡"
-  },
-  "Zwickau": {
-   "ja": "ツヴィッカウ郡"
-  },
-  "Au-Haidhausen": {
-   "ja": "アウ＝ハイトハウゼン"
-  },
-  "Köln": {
-   "ja": "ケルン",
-   "en": "Cologne"
-  },
-  "Bayern": {
-   "ja": "バイエルン州",
-   "en": "Bavaria"
-  },
-  "Mitte": {
-   "ja": "ミッテ区"
-  },
-  "Sinsheim": {
-   "ja": "ジンスハイム"
-  },
-  "Mannheim": {
-   "ja": "マンハイム"
-  },
-  "Friedenau": {
-   "ja": "フリーデナウ"
-  },
-  "Schwabing-Freimann": {
-   "ja": "シュヴァービング＝フライマン"
-  },
-  "Saalekreis": {
-   "ja": "ザーレ郡"
-  },
-  "Moabit": {
-   "ja": "モアビット"
-  },
-  "Rheingau-Taunus-Kreis": {
-   "ja": "ラインガウ＝タウヌス郡"
-  },
-  "Saarbrücken": {
-   "ja": "ザールブリュッケン"
-  },
-  "Feldmoching-Hasenbergl": {
-   "ja": "フェルトモヒング"
+  "Gesundbrunnen": {
+   "ja": "ゲズントブルンネン"
   },
   "Pempelfort": {
    "ja": "ペンペルフォルト"
   },
-  "Siegen": {
-   "ja": "ジーゲン"
+  "Vogtlandkreis": {
+   "ja": "フォークトラント郡"
   },
-  "Sternschanze": {
-   "ja": "シュテルンシャンツェ"
+  "Schwerte": {
+   "ja": "シュヴェルテ"
   },
-  "Allach-Untermenzing": {
-   "ja": "アラッハ"
+  "Heerdt": {
+   "ja": "ヘールト"
   },
-  "Bochum": {
-   "ja": "ボーフム"
-  },
-  "Golzheim": {
-   "ja": "ゴルツハイム"
-  },
-  "Hochtaunuskreis": {
-   "ja": "ホーホタウヌス郡"
-  },
-  "Baden-Baden": {
-   "ja": "バーデン＝バーデン"
-  },
-  "Märkisches Viertel": {
-   "ja": "メルキッシェス・フィアテル"
+  "Trier": {
+   "ja": "トリーア"
   },
   "Hamburg": {
    "ja": "ハンブルク"
   },
-  "Carlstadt": {
-   "ja": "カールシュタット"
+  "Bad Langensalza": {
+   "ja": "バート・ランゲンザルツァ"
   },
-  "Sendling": {
-   "ja": "ゼンドリング"
+  "Treptow": {
+   "ja": "トレプトウ"
   },
-  "Niederkassel": {
-   "ja": "ニーダーカッセル"
+  "Prenzlauer Berg": {
+   "ja": "プレンツラウアー・ベルク"
   },
-  "Augsburg": {
-   "ja": "アウクスブルク"
+  "Kreuzviertel": {
+   "ja": "クロイツフィアテル"
   },
-  "Zehlendorf": {
-   "ja": "ツェーレンドルフ"
+  "Hansaviertel": {
+   "ja": "ハンザフィアテル"
   },
-  "Oberkassel": {
-   "ja": "オーバーカッセル"
+  "Märkisches Viertel": {
+   "ja": "メルキッシェス・フィアテル"
   },
-  "Stadtbezirk 8": {
-   "ja": "第8区",
-   "en": "District 8"
+  "Hadern": {
+   "ja": "ハーデルン"
   },
-  "Lichtenberg": {
-   "ja": "リヒテンベルク区"
+  "Charlottenburg-Wilmersdorf (Westend)": {
+   "ja": "ヴェストエント"
   },
-  "Schwabing": {
-   "ja": "シュヴァービング"
+  "Hannover": {
+   "ja": "ハノーファー",
+   "en": "Hanover"
   },
   "Mecklenburg-Vorpommern": {
    "ja": "メクレンブルク＝フォアポンメルン州",
    "en": "Mecklenburg-Western Pomerania"
   },
-  "Ramersdorf-Perlach": {
-   "ja": "ラーマースドルフ＝ペルラッハ"
+  "Spandau": {
+   "ja": "シュパンダウ区"
   },
-  "Bergedorf": {
-   "ja": "ベルゲドルフ区"
+  "Schwachhausen": {
+   "ja": "シュヴァッハハウゼン"
   },
-  "Heerdt": {
-   "ja": "ヘールト"
+  "München": {
+   "ja": "ミュンヘン",
+   "en": "Munich"
   },
-  "Hadern": {
-   "ja": "ハーデルン"
+  "Braunschweig": {
+   "ja": "ブラウンシュヴァイク"
   },
-  "Karlshorst": {
-   "ja": "カールスホルスト"
+  "Stadtbergen": {
+   "ja": "シュタットベルゲン"
   },
-  "Trier": {
-   "ja": "トリーア"
+  "Rotherbaum": {
+   "ja": "ローターバウム"
   },
-  "Aubing-Lochhausen-Langwied": {
-   "ja": "アウビング"
+  "Mitte": {
+   "ja": "ミッテ区"
   },
-  "Leipzig": {
-   "ja": "ライプツィヒ"
+  "Strehlen": {
+   "ja": "シュトレーレン"
   },
-  "Köpenick": {
-   "ja": "ケーペニック"
+  "Schwabing": {
+   "ja": "シュヴァービング"
   },
-  "Darmstadt": {
-   "ja": "ダルムシュタット"
+  "Saarland": {
+   "ja": "ザールラント州"
   },
-  "Tempelhof-Schöneberg": {
-   "ja": "テンペルホーフ＝シェーネベルク区"
+  "Nordsachsen": {
+   "ja": "北ザクセン郡"
+  },
+  "Altstadt": {
+   "ja": "旧市街"
+  },
+  "Ottensen": {
+   "ja": "オッテンゼン"
+  },
+  "Haidhausen": {
+   "ja": "ハイトハウゼン"
+  },
+  "Main-Taunus-Kreis": {
+   "ja": "マイン＝タウヌス郡"
+  },
+  "Berlin": {
+   "ja": "ベルリン"
+  },
+  "Göggingen": {
+   "ja": "ゲッギンゲン"
+  },
+  "Augsburg": {
+   "ja": "アウクスブルク"
   },
   "Hamburg-Nord": {
    "ja": "ハンブルク北区"
-  },
-  "Hessen": {
-   "ja": "ヘッセン州",
-   "en": "Hesse"
-  },
-  "Dortmund": {
-   "ja": "ドルトムント"
-  },
-  "Polling": {
-   "ja": "ポリング"
-  },
-  "Baden-Württemberg": {
-   "ja": "バーデン＝ヴュルテンベルク州"
-  },
-  "Stadtbezirk 3": {
-   "ja": "第3区",
-   "en": "District 3"
-  },
-  "Nürnberg": {
-   "ja": "ニュルンベルク",
-   "en": "Nuremberg"
-  },
-  "Gesundbrunnen": {
-   "ja": "ゲズントブルンネン"
-  },
-  "Meißen": {
-   "ja": "マイセン郡"
-  },
-  "Halle (Saale)": {
-   "ja": "ハレ"
-  },
-  "Friedrichshain-Kreuzberg": {
-   "ja": "フリードリヒスハイン＝クロイツベルク区"
-  },
-  "Kreis Groß-Gerau": {
-   "ja": "グロース＝ゲーラウ郡"
-  },
-  "Hamburg-Altstadt": {
-   "ja": "旧市街"
-  },
-  "Wiesbaden": {
-   "ja": "ヴィースバーデン"
-  },
-  "Offenbach am Main": {
-   "ja": "オッフェンバッハ"
-  },
-  "Stockum": {
-   "ja": "シュトックム"
-  },
-  "Charlottenburg": {
-   "ja": "シャルロッテンブルク"
-  },
-  "Dresden": {
-   "ja": "ドレスデン"
-  },
-  "Hansaviertel": {
-   "ja": "ハンザフィアテル"
-  },
-  "Thüringen": {
-   "ja": "テューリンゲン州",
-   "en": "Thuringia"
   },
   "Nordrhein-Westfalen": {
    "ja": "ノルトライン＝ヴェストファーレン州",
    "en": "North Rhine-Westphalia"
   },
-  "Ottensen": {
-   "ja": "オッテンゼン"
+  "Tiergarten": {
+   "ja": "ティーアガルテン"
   },
-  "Laim": {
-   "ja": "ライム"
+  "Görlitz": {
+   "ja": "ゲルリッツ郡"
   },
-  "Fürstenfeldbruck": {
-   "ja": "フュルステンフェルトブルック"
+  "Wilhelmsburg": {
+   "ja": "ヴィルヘルムスブルク"
   },
-  "Treptow-Köpenick": {
-   "ja": "トレプトウ＝ケーペニック区"
+  "Trudering-Riem": {
+   "ja": "トルーデリング＝リーム"
+  },
+  "Neuss": {
+   "ja": "ノイス"
+  },
+  "Münster": {
+   "ja": "ミュンスター"
+  },
+  "Mainz-Bingen": {
+   "ja": "マインツ＝ビンゲン郡"
+  },
+  "Milbertshofen": {
+   "ja": "ミルバーツホーフェン"
+  },
+  "Groitzsch": {
+   "ja": "グロイチュ"
+  },
+  "Untergiesing-Harlaching": {
+   "ja": "ウンターギージング＝ハルラヒング"
+  },
+  "Bahrenfeld": {
+   "ja": "バーレンフェルト"
+  },
+  "Charlottenburg-Wilmersdorf": {
+   "ja": "シャルロッテンブルク＝ヴィルマースドルフ区"
+  },
+  "Hessen": {
+   "ja": "ヘッセン州",
+   "en": "Hesse"
+  },
+  "Lehel": {
+   "ja": "レーエル"
+  },
+  "Potsdam": {
+   "ja": "ポツダム"
+  },
+  "Winterhude": {
+   "ja": "ヴィンターフーデ"
+  },
+  "Wetteraukreis": {
+   "ja": "ヴェッテラウ郡"
+  },
+  "Mainz": {
+   "ja": "マインツ"
+  },
+  "Innenstadt-West": {
+   "ja": "中心部西",
+   "en": "city centre west"
+  },
+  "Bilk": {
+   "ja": "ビルク"
   }
  },
  "places": {

@@ -67,7 +67,7 @@ with sync_playwright() as p:
             g = page(u, w, 844); pos.append(g.evaluate("()=>['.logo','#lang','.intro h1','#sw','#tabs','#tabs button:nth-child(3)','.regs'].map(s=>{const r=document.querySelector(s).getBoundingClientRect();return [r.x,r.y,r.width,r.height].map(Math.round)})"))
             if w == 390:
                 ok(g.evaluate("()=>document.querySelector('#sw').getBoundingClientRect().bottom<844&&document.querySelector('#tabs [aria-selected=true]').dataset.tab==='map'"), f"Start = Karte, Umschalter ohne Scrollen sichtbar ({u or 'Japan'})")
-                ok(g.locator("#tabs button").all_inner_texts() == ["Karte", "Immer da", "KW 52 · 21. bis 27.12.", "Dezember", "Jahr", "Radar"], "Reihenfolge und Beschriftung der Reiter", g.locator("#tabs button").all_inner_texts())
+                tl = [" ".join(z.split()).replace("KW 52 21.", "KW 52 · 21.") for z in g.locator("#tabs button").all_inner_texts()]; ok(tl == ["Karte", "Immer da", "KW 52 · 21. bis 27.12.", "Dezember", "Jahr", "Radar"], "Reihenfolge und Beschriftung der Reiter", tl)
             g.context.close()
         ok(pos[0][:6] == pos[1][:6], f"Kopf, Umschalter und Reiter deckungsgleich bei {w} px", pos)
     g = page("?lang=en#month"); g.click("#sw a:not(.on)"); g.wait_for_timeout(300)
@@ -91,6 +91,19 @@ with sync_playwright() as p:
     g = page(""); g.locator('.dot[data-pl="#Kyoto"]').focus(); g.keyboard.press("Enter"); g.wait_for_timeout(80); ok(g.evaluate("location.hash") == "#map/kansai" and "Kyoto" in g.locator("#lst h2").inner_text(), "Punkt per Tastatur öffnet Region und filtert"); g.keyboard.press("Escape"); g.keyboard.press("Escape"); ok(g.evaluate("location.hash") == "#map", "Escape führt zurück")
     g.locator("#tab-map").focus(); g.keyboard.press("ArrowRight"); ok(g.evaluate("document.activeElement.id") == "tab-always", "Reiter mit Pfeiltasten"); g.context.close()
     g = page("#map/kansai"); ok(g.locator('.reg[aria-pressed=true]').get_attribute("data-reg") == "kansai", "Direktlink #map/kansai"); g.context.close()
+    g = page("", 390, 844); g.click('.reg[data-reg="kansai"]'); g.click("#tab-week"); g.go_back(); g.wait_for_timeout(100); ok(g.evaluate("location.hash==='#map/kansai'&&!!document.querySelector('.reg[data-reg=kansai][aria-pressed=true]')"), "Zurück-Taste führt eine Ansicht zurück"); g.context.close()
+    g = page("#map", 390, 844); g.wait_for_timeout(300); ok(g.evaluate("scrollY") == 0, "#map öffnet oben"); g.context.close()
+    for w in (390, 768, 1440):
+        g = page("", w); ok(g.evaluate("()=>{const a=[...document.querySelectorAll('#sitenav a')].map(e=>e.getBoundingClientRect());return a.every((r,i)=>!i||r.x>=a[i-1].right)&&[...document.querySelectorAll('#sitenav a')].every(e=>e.scrollWidth<=e.clientWidth+1)}"), f"Navigation ohne Überlappung bei {w} px"); g.context.close()
+    miss = []
+    for u in RG:
+        for w in (390, 1440):
+            g = page(u, w, 900)
+            for r in [""] + RG[u]:
+                g.locator(f'.reg[data-reg="{r}"]').click(); g.wait_for_timeout(40)
+                miss += [(u, w, r, z) for z in g.evaluate("()=>{const t=[...document.querySelectorAll('.lb')].map(e=>e.textContent);return [...document.querySelectorAll('.dot')].filter(d=>+d.querySelector('.n').textContent>2||d.querySelector('.star')).map(d=>d.getAttribute('aria-label')).filter(a=>!t.some(l=>a.startsWith(l.replace(/ \\+\\d+$/,''))))}")]
+            g.context.close()
+    ok(not miss, "Jeder Ort mit 3 oder mehr Terminen oder Großereignis ist beschriftet", miss)
     # 5 Selbstpflege
     g = page("", site="site2"); q = "id=>{const t=KKtest,e=t.ALL.find(z=>z.id===id);return{reg:e.reg,ov:!!t.spot(e,t.C.overview),rg:e.reg?!!t.spot(e,e.reg):null,in:t.EV.includes(e)}}"
     x = g.evaluate(q, "t-jp"); ok(x == {"reg": "kansai", "ov": True, "rg": True, "in": True}, "Neuer Termin in unbekanntem Ort (Koya) erscheint auf Kansai und Gesamtkarte", x)

@@ -23,6 +23,11 @@
   "en": "Experience craft in Japan: pottery fairs, open workshops, festivals and exhibitions.",
   "ja": "日本の手仕事に出会う。陶器市、オープンファクトリー、祭り、展覧会。"
  },
+ "short": {
+  "de": "Handwerk: Märkte, Werkstätten, Feste",
+  "en": "Craft: markets, workshops, festivals",
+  "ja": "手仕事の市、工房、祭り、展覧会"
+ },
  "permTitle": {
   "de": "Immer da: Handwerk in Japan",
   "en": "Always on: craft in Japan",
@@ -152,8 +157,8 @@
    "c": "#4a5568"
   },
   "department_store": {
-   "de": "Kaufhaus",
-   "en": "Department store",
+   "de": "Kaufhausausstellung",
+   "en": "Department store show",
    "ja": "百貨店催事",
    "c": "#a34a1b"
   },
