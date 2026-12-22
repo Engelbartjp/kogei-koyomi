@@ -3,7 +3,7 @@
     "name": "KŌGEI-KOYOMI 工芸暦",
     "brand": "Craftkai",
     "schema_version": 1,
-    "updated": "2026-12-15T09:30:00+01:00",
+    "updated": "2026-12-22T21:00:00+01:00",
     "updated_by": "biweekly agent",
     "next_update": "2027-01-01",
     "note": {
@@ -65,12 +65,24 @@
       "picks": [
         "ceramics-japan-gifu-2026",
         "mingeikan-yanagi-shushu-2027",
-        "takumi-gallery-oshogatsu-2026"
+        "dento-kogeiten-73-kagawa"
       ],
       "note": {
-        "ja": "多治見のセラミックス・ジャパンは17日まで。",
-        "de": "Letzte Tage für die Keramik-Ausstellung in Tajimi (bis 17. Januar), dazu Yanagis Sammlung im Mingeikan.",
-        "en": "Last days of the ceramics exhibition in Tajimi (until 17 January), plus Yanagi's collection at the Mingeikan."
+        "ja": "多治見のセラミックス・ジャパンと高松の日本伝統工芸展は17日まで。",
+        "de": "Letzte Tage für die Keramik-Ausstellung in Tajimi und die große Kunsthandwerksausstellung in Takamatsu (beide bis 17. Januar), dazu Yanagis Sammlung im Mingeikan.",
+        "en": "Last days of the ceramics exhibition in Tajimi and the major craft exhibition in Takamatsu (both until 17 January), plus Yanagi's collection at the Mingeikan."
+      }
+    },
+    "2027-01-18": {
+      "picks": [
+        "wako-ishikawa-kogei-2027",
+        "toji-hatsu-kobo-2027",
+        "shiga-tabisuru-kogei-fukuoka-2027"
+      ],
+      "note": {
+        "ja": "銀座で石川の工芸、21日は東寺の初弘法、福岡では滋賀の職人が実演。",
+        "de": "Ishikawas Kunsthandwerk in Ginza, am 21. der erste Kobo-Markt des Jahres am Toji in Kyoto und Handwerker aus Shiga in Fukuoka.",
+        "en": "Ishikawa crafts in Ginza, the first Kobo market of the year at Toji in Kyoto on the 21st, and Shiga artisans in Fukuoka."
       }
     }
   },
@@ -147,7 +159,7 @@
         "https://nact.jp/english/artcommons/user/detail/83233"
       ],
       "craftkai_note": "",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "stops": []
     },
     {
@@ -155,7 +167,7 @@
       "stops": [],
       "sources": [],
       "craftkai_note": "",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "english": "no",
       "hidden_gem": false,
       "hands_on": false,
@@ -176,9 +188,9 @@
         "en": "The design history of everyday tableware at a glance, right in the Mino pottery region."
       },
       "practical": {
-        "ja": "多治見市のセラミックパークMINO内。月曜休館。",
-        "de": "Im Ceramic Park Mino in Tajimi. Montags geschlossen.",
-        "en": "At Ceramic Park Mino in Tajimi. Closed on Mondays."
+        "ja": "セラミックパークMINO内。月曜休館(1月11日は開館、12日休館)、12月28日〜1月4日は年末年始休館。一般1,000円。",
+        "de": "Im Ceramic Park Mino in Tajimi. Montags geschlossen (11. Januar geöffnet, dafür 12. Januar zu), vom 28. Dezember bis 4. Januar Neujahrspause. 1.000 Yen.",
+        "en": "In Ceramic Park Mino in Tajimi. Closed on Mondays (open 11 January, closed 12 January) and from 28 December to 4 January for New Year. 1,000 yen."
       },
       "start": "2026-10-24",
       "end": "2027-01-17",
@@ -428,7 +440,7 @@
         "https://nact.jp/english/artcommons/user/detail/81275"
       ],
       "craftkai_note": "",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "stops": []
     },
     {
@@ -464,7 +476,7 @@
       "hands_on": false,
       "hidden_gem": true,
       "craftkai_note": "Kabazaiku ist in Deutschland kaum bekannt, Kontakt für Workshops prüfen.",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "sources": [],
       "stops": [],
       "prefecture": {
@@ -506,7 +518,7 @@
       "stops": [],
       "sources": [],
       "craftkai_note": "Okawa-Kumiko (Holz): passt zum Holzschwerpunkt, Kontakt zu Kumiko-Betrieben prüfen.",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "english": "no",
       "hidden_gem": true,
       "hands_on": true,
@@ -527,9 +539,9 @@
         "en": "Over New Year in Fukuoka, watch the kumiko and papier-mâché masters and join in right away."
       },
       "practical": {
-        "ja": "天神のアクロス福岡2階。入場無料。実演とワークショップは土日祝、当日受付・先着順。最終日は16時まで。",
-        "de": "Acros Fukuoka in Tenjin, 2. Etage. Eintritt frei. Vorführungen und Workshops an Wochenenden und Feiertagen, Anmeldung vor Ort, wer zuerst kommt. Letzter Tag bis 16 Uhr.",
-        "en": "Acros Fukuoka in Tenjin, 2nd floor. Free entry. Demonstrations and workshops at weekends and on holidays, sign up on site, first come first served. Last day until 16:00."
+        "ja": "アクロス福岡2階。入場無料。12月29日〜1月3日は休館。実演と体験は土日祝の11:00〜13:00と14:00〜16:00、先着順(体験1,500〜7,700円)。最終日は16:00まで。",
+        "de": "Acros Fukuoka in Tenjin, 2. Etage. Eintritt frei. Vom 29. Dezember bis 3. Januar geschlossen. Vorführungen und Workshops an Wochenenden und Feiertagen von 11 bis 13 und 14 bis 16 Uhr, wer zuerst kommt (Workshops 1.500 bis 7.700 Yen). Letzter Tag bis 16 Uhr.",
+        "en": "Acros Fukuoka in Tenjin, 2nd floor. Free entry. Closed from 29 December to 3 January. Demonstrations and workshops at weekends and on holidays, 11:00 to 13:00 and 14:00 to 16:00, first come first served (workshops 1,500 to 7,700 yen). Last day until 16:00."
       },
       "start": "2026-12-15",
       "end": "2027-01-11",
@@ -669,7 +681,7 @@
       "hands_on": false,
       "hidden_gem": false,
       "craftkai_note": "",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "sources": [],
       "stops": [],
       "prefecture": {
@@ -739,7 +751,7 @@
       "hands_on": true,
       "hidden_gem": false,
       "craftkai_note": "Kyotoer Keramik, mögliche Partner für Workshops in Kyoto.",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "sources": [],
       "stops": [],
       "prefecture": {
@@ -922,7 +934,7 @@
         "https://kitanotenmangu.or.jp/"
       ],
       "craftkai_note": "",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "stops": []
     },
     {
@@ -995,7 +1007,7 @@
       "url": "https://ja.kyoto.travel/event/single.php?event_id=16075",
       "sources": [],
       "craftkai_note": "Monatliches Format mit wechselnden Kyotoer Werkstätten, gute Kontaktquelle (Hiyoshiya, Tatsumura Koho).",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "stops": []
     },
     {
@@ -1003,7 +1015,7 @@
       "stops": [],
       "sources": [],
       "craftkai_note": "Takefu Knife Village bietet ganzjährig Messerkurse an: Kandidat für Werkstattbesuche.",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "english": "no",
       "hidden_gem": true,
       "hands_on": false,
@@ -1067,6 +1079,86 @@
       },
       "organizer": "タケフナイフビレッジ",
       "url": "https://fuku-iro.jp/event/detail_13186.html"
+    },
+    {
+      "id": "dento-kogeiten-73-kagawa",
+      "title": {
+        "ja": "第73回日本伝統工芸展 香川展",
+        "de": "73. Japanische Kunsthandwerksausstellung, Station Takamatsu",
+        "en": "73rd Japan Traditional Kogei Exhibition, Takamatsu stop"
+      },
+      "summary": {
+        "ja": "日本伝統工芸展の巡回展。陶芸、染織、漆芸、金工、木竹工、人形、諸工芸の7部門の入選作と人間国宝の作品を香川県立ミュージアムで展示する。",
+        "de": "Japans wichtigste jährliche Kunsthandwerksausstellung auf Tournee, jetzt im Kagawa-Museum in Takamatsu: ausgewählte Arbeiten aus Keramik, Textil, Lack, Metall, Holz und Bambus, Puppen und weiteren Techniken, dazu Werke lebender Nationalschätze.",
+        "en": "Japan's most important annual craft exhibition on tour, now at the Kagawa Museum in Takamatsu: selected works in ceramics, textiles, lacquer, metal, wood and bamboo, dolls and other techniques, plus works by Living National Treasures."
+      },
+      "why": {
+        "ja": "漆芸の盛んな香川で、正月から日本最高峰の工芸を落ち着いて見られる。",
+        "de": "Japans höchstes Niveau im Kunsthandwerk gleich zum Jahresbeginn, in Kagawa, wo die Lackkunst bis heute lebt, und ohne das Gedränge in Tokyo.",
+        "en": "Japan's top level of craft right at the start of the year, in Kagawa where lacquer art is still alive, and without the Tokyo crowds."
+      },
+      "practical": {
+        "ja": "有料。高松市中心部、玉藻公園の近く。観覧料と開館時間は美術館公式サイトで確認を。",
+        "de": "Eintritt kostenpflichtig. Im Zentrum von Takamatsu nahe dem Tamamo-Park. Preise und Öffnungszeiten auf der Seite des Museums prüfen.",
+        "en": "Paid admission. In central Takamatsu near Tamamo Park. Check prices and opening hours on the museum's website."
+      },
+      "combine": {
+        "ja": "同館の連携企画「めでたきかたち 吉祥の工芸」(1月2日〜24日、1月18日休館)。栗林公園も近い。",
+        "de": "Begleitausstellung im selben Haus: „Glücksformen im Kunsthandwerk“ (2. bis 24. Januar, am 18. Januar geschlossen). Der Ritsurin-Garten ist nicht weit.",
+        "en": "Companion show in the same museum: auspicious forms in craft (2 to 24 January, closed 18 January). Ritsurin Garden is nearby."
+      },
+      "start": "2027-01-02",
+      "end": "2027-01-17",
+      "date_status": "confirmed",
+      "season_label": null,
+      "prefecture": {
+        "ja": "香川県",
+        "de": "Kagawa",
+        "en": "Kagawa"
+      },
+      "city": {
+        "ja": "高松市",
+        "de": "Takamatsu",
+        "en": "Takamatsu"
+      },
+      "venue": {
+        "ja": "香川県立ミュージアム",
+        "de": "Kagawa-Museum",
+        "en": "Kagawa Museum"
+      },
+      "address_ja": "香川県高松市玉藻町5-5",
+      "lat": 34.3497,
+      "lng": 134.0512,
+      "geo_precision": "city",
+      "stops": [],
+      "type": "exhibition",
+      "crafts": [
+        "kogei_kunst",
+        "keramik",
+        "lack",
+        "textil",
+        "metall",
+        "holz"
+      ],
+      "kogei": 3,
+      "scale": "medium",
+      "hands_on": false,
+      "english": "no",
+      "hidden_gem": false,
+      "admission": {
+        "ja": "有料",
+        "de": "Eintritt kostenpflichtig",
+        "en": "Paid admission"
+      },
+      "organizer": "日本工芸会 ほか",
+      "url": "https://www.nihonkogeikai.or.jp/exhibition/honten/73/?tab=info",
+      "sources": [
+        "https://www.pref.kagawa.lg.jp/documents/64931/2027_medetakikatachi.pdf"
+      ],
+      "craftkai_link": null,
+      "craftkai_note": "Kagawa-Lack (Kinma, Zonsei): guter Anlass für Kontakte zu Lackmeistern auf Shikoku.",
+      "status": null,
+      "last_checked": "2026-12-22"
     },
     {
       "id": "ibaraki-touki-kasama-daigakko-10",
@@ -1286,7 +1378,7 @@
         "en": "Afterwards, buy knives at the Seki cutlery shop in the Seki Terrace visitor centre."
       },
       "craftkai_note": "Messer und Schwerter: starkes Thema für deutsche Gäste, Kontakt zu Seki-Schmieden für Workshops prüfen.",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "stops": []
     },
     {
@@ -1322,7 +1414,7 @@
       "hands_on": false,
       "hidden_gem": true,
       "craftkai_note": "",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "sources": [],
       "stops": [],
       "prefecture": {
@@ -1503,7 +1595,7 @@
         "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120405"
       ],
       "craftkai_note": "39 Tokioter Gewerke an einem Ort, ideal zum Scouten von Werkstätten für Tokyo-Workshops.",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "stops": []
     },
     {
@@ -1540,7 +1632,7 @@
       "hands_on": false,
       "hidden_gem": false,
       "craftkai_note": "",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "sources": [],
       "stops": [],
       "prefecture": {
@@ -1654,13 +1746,13 @@
         "en": "Many pottery regions in one place, ideal for comparing and buying."
       },
       "practical": {
-        "ja": "日程は陶器市・催事カレンダーの情報です。お出かけ前に公式サイトをご確認ください。",
-        "de": "Termin laut Veranstaltungskalender. Bitte vor der Reise auf der Website des Veranstalters prüfen.",
-        "en": "Date taken from an event calendar. Please check the organiser's website before you travel."
+        "ja": "入場無料。主催者公式サイトの日程です。雨天時の対応は公式サイトで確認を。",
+        "de": "Eintritt frei. Termin nach der Website des Veranstalters. Bei Regen vorher auf der offiziellen Seite nachsehen.",
+        "en": "Free entry. Dates from the organiser's website. In case of rain, check the official site first."
       },
       "start": "2027-01-09",
       "end": "2027-01-17",
-      "date_status": "tentative",
+      "date_status": "confirmed",
       "prefecture": {
         "ja": "栃木県",
         "de": "Tochigi",
@@ -1693,7 +1785,8 @@
       "url": "https://dai-toukiichi.com/event/2027oyama",
       "sources": [
         "https://global.kyoto-nokaze.com/ja/pages/tokiichi",
-        "https://shop.jyuzan.jp/tokiichi"
+        "https://shop.jyuzan.jp/tokiichi",
+        "https://dai-toukiichi.com/schedule"
       ],
       "craftkai_note": "",
       "last_checked": "2026-12-22",
@@ -1901,6 +1994,79 @@
       }
     },
     {
+      "id": "wako-ishikawa-kogei-2027",
+      "title": {
+        "ja": "第3回 いしかわの工芸 風土に育まれた技と美(銀座・和光)",
+        "de": "Kunsthandwerk aus Ishikawa im Wako, Ginza",
+        "en": "Crafts of Ishikawa at Wako, Ginza"
+      },
+      "summary": {
+        "ja": "石川県ゆかりの工芸作家8名と重要無形文化財保持者4名、計12名の作品展。16日と17日の14時からギャラリートークを予定。",
+        "de": "Zwölf Künstler aus Ishikawa stellen aus, darunter vier Träger eines wichtigen immateriellen Kulturguts, also lebende Nationalschätze. Am 16. und 17. Januar jeweils um 14 Uhr Gespräche mit den Ausstellenden.",
+        "en": "Twelve artists from Ishikawa exhibit, including four holders of Important Intangible Cultural Property, the so called Living National Treasures. Gallery talks with the artists on 16 and 17 January at 14:00."
+      },
+      "why": {
+        "ja": "銀座四丁目の時計塔の建物で、石川の工芸の最高峰を無料で見られる。",
+        "de": "Spitzenhandwerk aus Ishikawa im Uhrturmhaus an der Ginza-Kreuzung, bei freiem Eintritt.",
+        "en": "Top crafts from Ishikawa in the clock tower building at the Ginza crossing, free of charge."
+      },
+      "practical": {
+        "ja": "セイコーハウス6階 セイコーハウスホール。入場無料、会期中無休。最終日は17時まで。地下鉄銀座駅すぐ。",
+        "de": "Seiko House, 6. Etage, Seiko House Hall. Eintritt frei, täglich geöffnet, letzter Tag bis 17 Uhr. Direkt an der U-Bahn-Station Ginza.",
+        "en": "Seiko House, 6th floor, Seiko House Hall. Free entry, open daily, last day until 17:00. Right by Ginza subway station."
+      },
+      "start": "2027-01-14",
+      "end": "2027-01-24",
+      "date_status": "confirmed",
+      "season_label": null,
+      "time": {
+        "ja": "11:00〜19:00(最終日17:00まで)",
+        "de": "11 bis 19 Uhr, letzter Tag bis 17 Uhr",
+        "en": "11:00 to 19:00, last day until 17:00"
+      },
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo",
+        "en": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都中央区",
+        "de": "Tokyo, Chuo",
+        "en": "Tokyo, Chuo"
+      },
+      "venue": {
+        "ja": "セイコーハウスホール(和光)",
+        "de": "Seiko House Hall (Wako)",
+        "en": "Seiko House Hall (Wako)"
+      },
+      "address_ja": "東京都中央区銀座4-5-11",
+      "lat": 35.6719,
+      "lng": 139.7652,
+      "geo_precision": "venue",
+      "stops": [],
+      "type": "exhibition",
+      "crafts": [
+        "kogei_kunst"
+      ],
+      "kogei": 3,
+      "scale": "small",
+      "hands_on": false,
+      "english": "no",
+      "hidden_gem": false,
+      "admission": {
+        "ja": "入場無料",
+        "de": "Eintritt frei",
+        "en": "Free entry"
+      },
+      "organizer": "株式会社 和光",
+      "url": "https://koubo.jp/press-release/prtimes/c25779_r374",
+      "sources": [],
+      "craftkai_link": null,
+      "craftkai_note": "Zwölf Ishikawa-Künstler an einem Ort in Tokyo, gute Vorbereitung für Scouting in Kanazawa und Wajima.",
+      "status": null,
+      "last_checked": "2026-12-22"
+    },
+    {
       "id": "aoyama-izushi-2027",
       "title": {
         "ja": "出石焼 240年の時を紡いだ白の美学",
@@ -1933,7 +2099,7 @@
       "hands_on": false,
       "hidden_gem": true,
       "craftkai_note": "",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "sources": [],
       "stops": [],
       "prefecture": {
@@ -2248,7 +2414,7 @@
       "stops": [],
       "sources": [],
       "craftkai_note": "",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "english": "no",
       "hidden_gem": false,
       "hands_on": true,
@@ -2381,7 +2547,7 @@
         "http://www.touji-ennichi.com/"
       ],
       "craftkai_note": "",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "stops": []
     },
     {
@@ -2418,7 +2584,7 @@
       "hands_on": false,
       "hidden_gem": false,
       "craftkai_note": "",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "sources": [],
       "stops": [],
       "prefecture": {
@@ -2488,7 +2654,7 @@
       "hands_on": false,
       "hidden_gem": false,
       "craftkai_note": "Mashiko-Meister vor dem Frühjahrsmarkt ansprechen.",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "sources": [],
       "stops": [],
       "prefecture": {
@@ -2543,13 +2709,13 @@
         "en": "Many pottery regions in one place, ideal for comparing and buying."
       },
       "practical": {
-        "ja": "日程は陶器市・催事カレンダーの情報です。お出かけ前に公式サイトをご確認ください。",
-        "de": "Termin laut Veranstaltungskalender. Bitte vor der Reise auf der Website des Veranstalters prüfen.",
-        "en": "Date taken from an event calendar. Please check the organiser's website before you travel."
+        "ja": "入場無料。主催者公式サイトの日程です。雨天時の対応は公式サイトで確認を。",
+        "de": "Eintritt frei. Termin nach der Website des Veranstalters. Bei Regen vorher auf der offiziellen Seite nachsehen.",
+        "en": "Free entry. Dates from the organiser's website. In case of rain, check the official site first."
       },
       "start": "2027-01-23",
       "end": "2027-01-31",
-      "date_status": "tentative",
+      "date_status": "confirmed",
       "prefecture": {
         "ja": "静岡県",
         "de": "Shizuoka",
@@ -2582,15 +2748,11 @@
       "url": "https://dai-toukiichi.com/event/2027ecopa",
       "sources": [
         "https://global.kyoto-nokaze.com/ja/pages/tokiichi",
-        "https://shop.jyuzan.jp/tokiichi"
+        "https://shop.jyuzan.jp/tokiichi",
+        "https://dai-toukiichi.com/schedule"
       ],
       "craftkai_note": "",
-      "last_checked": "2026-12-22",
-      "time": {
-        "ja": "9:30〜17:00(最終日16:00まで)",
-        "de": "9:30 bis 17 Uhr, am letzten Tag bis 16 Uhr",
-        "en": "9:30 to 17:00, last day until 16:00"
-      }
+      "last_checked": "2026-12-22"
     },
     {
       "id": "aoyama-owari-butsugu-2027",
@@ -2736,7 +2898,7 @@
         "https://nact.jp/english/artcommons/user/detail/82686"
       ],
       "craftkai_note": "",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "stops": []
     },
     {
@@ -2842,7 +3004,7 @@
       "hands_on": false,
       "hidden_gem": false,
       "craftkai_note": "Holzhandwerk: passt zum Craftkai-Schwerpunkt Holz.",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "sources": [],
       "stops": [],
       "prefecture": {
@@ -2897,13 +3059,13 @@
         "en": "Many pottery regions in one place, ideal for comparing and buying."
       },
       "practical": {
-        "ja": "日程は陶器市・催事カレンダーの情報です。お出かけ前に公式サイトをご確認ください。",
-        "de": "Termin laut Veranstaltungskalender. Bitte vor der Reise auf der Website des Veranstalters prüfen.",
-        "en": "Date taken from an event calendar. Please check the organiser's website before you travel."
+        "ja": "入場無料。主催者公式サイトの日程です。雨天時の対応は公式サイトで確認を。",
+        "de": "Eintritt frei. Termin nach der Website des Veranstalters. Bei Regen vorher auf der offiziellen Seite nachsehen.",
+        "en": "Free entry. Dates from the organiser's website. In case of rain, check the official site first."
       },
       "start": "2027-02-05",
       "end": "2027-02-19",
-      "date_status": "tentative",
+      "date_status": "confirmed",
       "prefecture": {
         "ja": "埼玉県",
         "de": "Saitama",
@@ -2936,15 +3098,11 @@
       "url": "https://dai-toukiichi.com/event/2027omiya",
       "sources": [
         "https://global.kyoto-nokaze.com/ja/pages/tokiichi",
-        "https://shop.jyuzan.jp/tokiichi"
+        "https://shop.jyuzan.jp/tokiichi",
+        "https://dai-toukiichi.com/schedule"
       ],
       "craftkai_note": "",
-      "last_checked": "2026-12-22",
-      "time": {
-        "ja": "9:30〜17:00(最終日16:00まで)",
-        "de": "9:30 bis 17 Uhr, am letzten Tag bis 16 Uhr",
-        "en": "9:30 to 17:00, last day until 16:00"
-      }
+      "last_checked": "2026-12-22"
     },
     {
       "id": "hari-kuyo-asakusa-2027",
@@ -3008,7 +3166,7 @@
       "url": "https://www.senso-ji.jp/annual_event/",
       "sources": [],
       "craftkai_note": "",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "stops": []
     },
     {
@@ -3080,8 +3238,9 @@
         "https://ja.kyoto.travel/event/single.php?event_id=2573"
       ],
       "craftkai_note": "",
-      "last_checked": "2026-12-15",
-      "stops": []
+      "last_checked": "2026-12-22",
+      "stops": [],
+      "notes": "Tempelseite nennt jährlich 8.2. und 8.12., je 13 Uhr, ohne Jahreszahl."
     },
     {
       "date_status": "confirmed",
@@ -3182,7 +3341,7 @@
       "hands_on": false,
       "hidden_gem": false,
       "craftkai_note": "",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "sources": [],
       "stops": [],
       "prefecture": {
@@ -3293,7 +3452,7 @@
         "https://nact.jp/english/artcommons/user/detail/82686"
       ],
       "craftkai_note": "",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "stops": []
     },
     {
@@ -3402,7 +3561,7 @@
       "hands_on": false,
       "hidden_gem": false,
       "craftkai_note": "Taito: viele kleine Werkstätten, gute Kandidaten für Tokyo-Workshops.",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "sources": [],
       "stops": [],
       "prefecture": {
@@ -3527,13 +3686,13 @@
         "en": "Buy pottery with plenty of space and calm."
       },
       "practical": {
-        "ja": "日程は陶器市・催事カレンダーの情報です。お出かけ前に公式サイトをご確認ください。",
-        "de": "Termin laut Veranstaltungskalender. Bitte vor der Reise auf der Website des Veranstalters prüfen.",
-        "en": "Date taken from an event calendar. Please check the organiser's website before you travel."
+        "ja": "国営昭和記念公園 みどりの文化ゾーン ゆめひろば。雨天決行、荒天中止。公園入園料が別途必要な場合あり。",
+        "de": "Showa-Kinen-Park, Bereich Yume-Hiroba. Findet bei Regen statt, nur bei Unwetter abgesagt. Eventuell fällt der Parkeintritt an.",
+        "en": "Showa Kinen Park, Yume Hiroba area. Goes ahead in rain, cancelled only in severe weather. Park admission may apply."
       },
       "start": "2027-02-27",
       "end": "2027-02-28",
-      "date_status": "tentative",
+      "date_status": "confirmed",
       "prefecture": {
         "ja": "東京都",
         "de": "Tokyo",
@@ -3574,12 +3733,13 @@
         "ja": "10:00〜16:00",
         "de": "10 bis 16 Uhr",
         "en": "10:00 to 16:00"
-      }
+      },
+      "notes": "雨天決行・荒天中止"
     },
     {
       "id": "yomitan-yachimun-ichi-2027",
       "title": {
-        "ja": "読谷やちむん市",
+        "ja": "第34回 読谷やちむん市",
         "de": "Yachimun-Markt Yomitan",
         "en": "Yomitan Yachimun market"
       },
@@ -3611,17 +3771,17 @@
         "en": "Mild winter, the sea and the pottery of the islands."
       },
       "practical": {
-        "ja": "日程は陶器市・催事カレンダーの情報です。お出かけ前に公式サイトをご確認ください。",
-        "de": "Termin laut Veranstaltungskalender. Bitte vor der Reise auf der Website des Veranstalters prüfen.",
-        "en": "Date taken from an event calendar. Please check the organiser's website before you travel."
+        "ja": "JAゆんた市場前広場で開催。詳細は沖縄観光コンベンションビューロー公式サイトと主催者のInstagramで確認を。",
+        "de": "Auf dem Platz vor dem Bauernmarkt JA Yunta in Yomitan. Einzelheiten auf der offiziellen Tourismusseite Okinawas und im Instagram-Konto des Veranstalters.",
+        "en": "On the square in front of the JA Yunta farmers market in Yomitan. Details on Okinawa's official tourism site and the organiser's Instagram."
       },
       "start": "2027-02-27",
       "end": "2027-02-28",
-      "date_status": "tentative",
+      "date_status": "confirmed",
       "venue": {
-        "ja": "読谷村",
-        "de": "Yomitan",
-        "en": "Yomitan"
+        "ja": "JAゆんた市場前広場",
+        "de": "Platz vor dem Bauernmarkt JA Yunta",
+        "en": "Square in front of JA Yunta market"
       },
       "stops": [],
       "kogei": 3,
@@ -3641,7 +3801,8 @@
         "ja": "10:00〜17:00",
         "de": "10 bis 17 Uhr",
         "en": "10:00 to 17:00"
-      }
+      },
+      "address_ja": "沖縄県中頭郡読谷村喜名2346-11"
     },
     {
       "id": "aoyama-bizen-kogeishi-2027",
@@ -6850,7 +7011,7 @@
         "sonstiges"
       ],
       "url": "https://event21.co.jp/ibekatu/user/0019852.htm",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "ginza-meishoichi-2027",
@@ -6883,7 +7044,7 @@
         "kogei_kunst"
       ],
       "url": "https://meishoichi.kougeihin.jp/",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "ojiya-yukisarashi-2027",
@@ -6916,7 +7077,7 @@
         "textil"
       ],
       "url": "https://www.pref.niigata.lg.jp/sec/shogyoshinko/1293144422887.html",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "nihon-dento-kogeiten-74-tokyo",
@@ -7084,7 +7245,7 @@
         "textil"
       ],
       "url": "https://www.pref.nagano.lg.jp/mono/happyou/documents/chirashi.pdf",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "tajimi-toukimatsuri-haru-2027",
@@ -8165,7 +8326,7 @@
         "kogei_kunst"
       ],
       "url": "https://matcha-jp.com/en/26711",
-      "last_checked": "2026-12-15"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "kokuten-2027",
@@ -8612,6 +8773,76 @@
       ],
       "url": "https://www.iwafu.com/en/events/1165765",
       "last_checked": "2026-12-15"
+    },
+    {
+      "id": "nihon-mingeikan-ten-2027",
+      "title": {
+        "ja": "日本民藝館展 2027",
+        "de": "Mingeikan-Ausstellung 2027 (neue Volkskunst)",
+        "en": "Mingeikan exhibition 2027 (new folk crafts)"
+      },
+      "typical": {
+        "ja": "例年11月下旬〜12月中旬",
+        "de": "üblich Ende November bis Mitte Dezember",
+        "en": "usually late November to mid December"
+      },
+      "expected_month": "2027-11",
+      "lat": 35.6618,
+      "lng": 139.6828,
+      "geo_precision": "venue",
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo",
+        "en": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都目黒区",
+        "de": "Tokyo, Meguro",
+        "en": "Tokyo, Meguro"
+      },
+      "type": "exhibition",
+      "crafts": [
+        "mingei",
+        "keramik",
+        "textil",
+        "holz",
+        "bambus"
+      ],
+      "url": "https://mingeikan.or.jp/",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "oribe-hills-toukiichi-2027",
+      "title": {
+        "ja": "織部ヒルズ陶器市",
+        "de": "Keramikmarkt Oribe Hills, Toki",
+        "en": "Oribe Hills pottery market, Toki"
+      },
+      "typical": {
+        "ja": "例年10月下旬の土日",
+        "de": "üblich ein Wochenende Ende Oktober",
+        "en": "usually a weekend in late October"
+      },
+      "expected_month": "2027-10",
+      "lat": 35.376,
+      "lng": 137.183,
+      "geo_precision": "city",
+      "prefecture": {
+        "ja": "岐阜県",
+        "de": "Gifu",
+        "en": "Gifu"
+      },
+      "city": {
+        "ja": "土岐市",
+        "de": "Toki",
+        "en": "Toki"
+      },
+      "type": "pottery_fair",
+      "crafts": [
+        "keramik"
+      ],
+      "url": "https://www.kankou-gifu.jp/event/detail_4245.html",
+      "last_checked": "2026-12-22"
     }
   ],
   "recurring": [

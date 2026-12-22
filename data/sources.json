@@ -8,9 +8,9 @@
       "cadence": "biweekly",
       "method": "search",
       "query": "伝統工芸 展示会 <Monat Jahr> | 伝統的工芸品 催事 | 工芸 展 実演 ワークショップ | 百貨店 伝統工芸 催事 | craft fair Japan",
-      "last_checked": "2026-12-15",
-      "last_status": "new_found",
-      "last_note": "Tokyo-Handwerksausstellung Takashimaya, Mitsukoshi-Termine 2026 nur Vergangenes"
+      "last_checked": "2026-12-22",
+      "last_status": "no_new",
+      "last_note": "Grundsuche Januar 2027 ohne neue Termine"
     },
     {
       "id": "kyokai-kougeihin",
@@ -30,9 +30,9 @@
       "cadence": "biweekly",
       "method": "fetch",
       "url": "https://kougeihin.jp/event/",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "last_status": "new_found",
-      "last_note": "17 Veranstaltungen bis Ende Februar gelesen, 12 aufgenommen"
+      "last_note": "Programm bis 1.4.2027 geprüft, 4 Märzausstellungen neu"
     },
     {
       "id": "nihon-kogeikai",
@@ -41,9 +41,9 @@
       "cadence": "biweekly",
       "method": "fetch",
       "url": "https://www.nihonkogeikai.or.jp/exhibition/honten/73/?tab=info",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "last_status": "new_found",
-      "last_note": "Matsue, Fukuoka, Hiroshima aufgenommen; Sendai-Station noch prüfen"
+      "last_note": "Station Kagawa 2. bis 17.1.2027 neu; Sendai war schon im Oktober 2026"
     },
     {
       "id": "meti-dentoteki",
@@ -63,9 +63,9 @@
       "cadence": "monthly",
       "method": "fetch",
       "url": "https://www.momat.go.jp/craft-museum/",
-      "last_checked": "2026-12-15",
-      "last_status": "new_found",
-      "last_note": "Design Chronicle bis 11.1.; Folgeausstellung offen"
+      "last_checked": "2026-12-22",
+      "last_status": "no_new",
+      "last_note": "Design Chronicle bis 11.1.2027 bestätigt, Folgeausstellung nicht genannt"
     },
     {
       "id": "nact-artcommons",
@@ -96,9 +96,9 @@
       "cadence": "monthly",
       "method": "fetch",
       "url": "https://www.japan.travel/en/events/",
-      "last_checked": null,
-      "last_status": null,
-      "last_note": ""
+      "last_checked": "2026-12-22",
+      "last_status": "no_new",
+      "last_note": "Festivals-Seite ohne konkrete Handwerkstermine 2027"
     },
     {
       "id": "toukiichi-suche",
@@ -107,9 +107,9 @@
       "cadence": "biweekly",
       "method": "search",
       "query": "陶器市 <Jahr> | 陶器まつり <Jahr> | 窯元 市 <Monat>",
-      "last_checked": "2026-12-15",
-      "last_status": "new_found",
-      "last_note": "2027er Daten großteils noch nicht veröffentlicht, Radar angelegt"
+      "last_checked": "2026-12-22",
+      "last_status": "no_new",
+      "last_note": "Suche Februar und März 2027 ohne neue offizielle Termine"
     },
     {
       "id": "mashiko-db",
@@ -151,9 +151,9 @@
       "cadence": "monthly",
       "method": "fetch",
       "url": "https://toukiichi.oribe-hills.com/",
-      "last_checked": null,
-      "last_status": null,
-      "last_note": ""
+      "last_checked": "2026-12-22",
+      "last_status": "new_found",
+      "last_note": "über kankou-gifu: Herbstmarkt, 2026 am 24. und 25.10., ins Radar"
     },
     {
       "id": "open-factory-suche",
@@ -250,9 +250,9 @@
       "cadence": "biweekly",
       "method": "fetch",
       "url": "https://www.kankou-gifu.jp/event/",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "last_status": "new_found",
-      "last_note": ""
+      "last_note": "Seki Uchizome bestätigt, Oribe Hills neu im Radar"
     },
     {
       "id": "sensoji",
@@ -261,9 +261,9 @@
       "cadence": "quarterly",
       "method": "fetch",
       "url": "https://www.senso-ji.jp/annual_event/",
-      "last_checked": "2026-12-15",
-      "last_status": "new_found",
-      "last_note": ""
+      "last_checked": "2026-12-22",
+      "last_status": "no_new",
+      "last_note": "Nadelgedenken 8.2. bestätigt"
     },
     {
       "id": "mingeikan",
@@ -272,9 +272,9 @@
       "cadence": "monthly",
       "method": "fetch",
       "url": "https://mingeikan.or.jp/schedule/",
-      "last_checked": "2026-12-15",
-      "last_status": "new_found",
-      "last_note": "Ausstellung Januar 2027 noch prüfen"
+      "last_checked": "2026-12-22",
+      "last_status": "no_new",
+      "last_note": "Seite zeigt keine Daten; Termin des Mingeikan-Ten 2027 fehlt"
     },
     {
       "id": "kaufhaus-suche",
@@ -283,9 +283,9 @@
       "cadence": "biweekly",
       "method": "search",
       "query": "<Kaufhaus> 伝統工芸 催事 | 職人展 | 実演販売 伝統工芸",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "last_status": "no_new",
-      "last_note": "Treffer nur 2026 vergangen, Januar 2027 noch dünn"
+      "last_note": "Mitsukoshi, Takashimaya, Hankyu, Daimaru: keine neuen Handwerkstermine Januar und Februar gefunden"
     },
     {
       "id": "mistore",
@@ -305,9 +305,9 @@
       "cadence": "monthly",
       "method": "fetch",
       "url": "https://www.tougei.museum.ibk.ed.jp/",
-      "last_checked": "2026-12-15",
-      "last_status": "new_found",
-      "last_note": ""
+      "last_checked": "2026-12-22",
+      "last_status": "no_new",
+      "last_note": "Seite nennt keine Laufzeit, Vorträge 9.1. bis 20.2."
     },
     {
       "id": "museum-suche",
@@ -327,9 +327,9 @@
       "cadence": "monthly",
       "method": "fetch",
       "url": "https://www.jetro.go.jp/j-messe/",
-      "last_checked": null,
-      "last_status": null,
-      "last_note": ""
+      "last_checked": "2026-12-22",
+      "last_status": "unreachable",
+      "last_note": "Seiten am 22.12. nicht abrufbar (Client-Fehler); Ersatz: Veranstaltungskalender j-net21.smrj.go.jp"
     },
     {
       "id": "giftshow",
@@ -371,9 +371,9 @@
       "cadence": "monthly",
       "method": "fetch",
       "url": "https://www.bigsight.jp/visitor/event/",
-      "last_checked": null,
-      "last_status": null,
-      "last_note": ""
+      "last_checked": "2026-12-22",
+      "last_status": "no_new",
+      "last_note": "Kalender 1.11.2026 bis 31.1.2027 ohne Handwerksmesse"
     },
     {
       "id": "walkerplus",
@@ -415,9 +415,9 @@
       "cadence": "biweekly",
       "method": "search",
       "query": "site:instagram.com 陶器市 2027 | 手づくり市",
-      "last_checked": null,
-      "last_status": null,
-      "last_note": ""
+      "last_checked": "2026-12-22",
+      "last_status": "no_new",
+      "last_note": "keine Browser-Werkzeuge in der Sitzung; nur Websuche site:instagram.com, ohne Instagram-Treffer"
     },
     {
       "id": "english-portale",
@@ -471,8 +471,19 @@
       "method": "fetch",
       "url": "http://www.ishikawa-densankan.jp/demonstration/",
       "last_checked": "2026-12-22",
+      "last_status": "no_new",
+      "last_note": "Vorführplan Januar bis März 2027 bestätigt"
+    },
+    {
+      "id": "wako-ginza",
+      "name": "銀座 和光 セイコーハウスホール (Kunsthandwerk-Ausstellungen)",
+      "block": "F",
+      "cadence": "monthly",
+      "method": "search",
+      "query": "和光 セイコーハウスホール 工芸 展",
+      "last_checked": "2026-12-22",
       "last_status": "new_found",
-      "last_note": ""
+      "last_note": "Ishikawa-Ausstellung 14. bis 24.1.2027"
     }
   ]
 }

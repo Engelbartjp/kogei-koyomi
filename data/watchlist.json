@@ -305,8 +305,8 @@
       "kind": "open_factory",
       "region": "Tokyo",
       "typical": "Mai",
-      "status": "open",
-      "last_checked": "2026-12-15",
+      "status": "none:keine Ausgabe 2026 oder 2027 auffindbar, dritte Suche ohne Treffer, als pausiert geführt, 2026-12-22",
+      "last_checked": "2026-12-22",
       "note": "zweite Suche ohne Treffer zu 2026 und 2027"
     },
     {
@@ -404,8 +404,8 @@
       "kind": "open_factory",
       "region": "Kyoto",
       "typical": "Frühjahr oder Herbst",
-      "status": "open",
-      "last_checked": "2026-12-15",
+      "status": "none:kein Termin 2026 oder 2027 auffindbar, dritte Suche ohne Treffer, als pausiert geführt, 2026-12-22",
+      "last_checked": "2026-12-22",
       "note": "Organisation aktiv, aber kein Termin 2026 oder 2027 gefunden"
     },
     {
@@ -426,8 +426,8 @@
       "kind": "craft_fair",
       "region": "Toyama",
       "typical": "Juni",
-      "status": "open",
-      "last_checked": "2026-12-15",
+      "status": "none:keine Ausgabe 2026 oder 2027 auffindbar, dritte Suche ohne Treffer, als pausiert geführt, 2026-12-22",
+      "last_checked": "2026-12-22",
       "note": "zweite Suche ohne Treffer"
     },
     {
@@ -492,8 +492,8 @@
       "kind": "craft_fair",
       "region": "Iwate",
       "typical": "unregelmäßig",
-      "status": "open",
-      "last_checked": "2026-12-15",
+      "status": "none:unregelmäßig, keine Ankündigung auffindbar, 2026-12-22",
+      "last_checked": "2026-12-22",
       "note": "keine Ankündigung gefunden"
     },
     {
@@ -514,8 +514,8 @@
       "kind": "craft_fair",
       "region": "Tochigi",
       "typical": "unregelmäßig",
-      "status": "open",
-      "last_checked": "2026-12-15",
+      "status": "none:unregelmäßig, keine Ankündigung auffindbar, 2026-12-22",
+      "last_checked": "2026-12-22",
       "note": "keine Ankündigung gefunden"
     },
     {
@@ -558,8 +558,8 @@
       "kind": "exhibition",
       "region": "Tokyo",
       "typical": "unregelmäßig",
-      "status": "open",
-      "last_checked": "2026-12-15",
+      "status": "none:als eigenes Event beim Mingeikan nicht auffindbar, 2026-12-22",
+      "last_checked": "2026-12-22",
       "note": "nicht gefunden; Mingeikan-Sonderausstellung Januar bis März 2027 eingetragen"
     },
     {
@@ -768,7 +768,7 @@
       "region": "Gifu",
       "typical": "2.1.",
       "status": "event:seki-uchizome-2027",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "note": ""
     },
     {
@@ -789,8 +789,8 @@
       "kind": "festival",
       "region": "Kochi",
       "typical": "November",
-      "status": "open",
-      "last_checked": "2026-12-15",
+      "status": "none:keine aktuelle Ankündigung auffindbar, nächste Suche im Sommer, 2026-12-22",
+      "last_checked": "2026-12-22",
       "note": "keine Ankündigung gefunden"
     },
     {
@@ -801,7 +801,7 @@
       "region": "Fukui",
       "typical": "Herbst",
       "status": "event:takefu-hatsuuchi-2027",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "note": "eigenes Messerfest nicht gefunden; Neujahrsschmieden in Takefu eingetragen"
     },
     {
@@ -812,7 +812,7 @@
       "region": "Tokyo",
       "typical": "8.2.",
       "status": "event:hari-kuyo-asakusa-2027",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "note": ""
     },
     {
@@ -823,7 +823,7 @@
       "region": "Kyoto",
       "typical": "8.2. und 8.12.",
       "status": "event:hari-kuyo-horinji-2027",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "note": ""
     },
     {
@@ -844,8 +844,8 @@
       "kind": "ritual",
       "region": "Aichi",
       "typical": "unregelmäßig",
-      "status": "open",
-      "last_checked": "2026-12-15",
+      "status": "none:auf den Jahresplänen des Schreins nicht vorhanden, 2026-12-22",
+      "last_checked": "2026-12-22",
       "note": "auf den Jahresplänen des Schreins nicht gefunden"
     },
     {
@@ -878,7 +878,7 @@
       "region": "Niigata",
       "typical": "Februar und März",
       "status": "radar:ojiya-yukisarashi-2027",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "note": ""
     },
     {
@@ -889,7 +889,7 @@
       "region": "landesweit",
       "typical": "Sept. Tokyo, dann Tournee",
       "status": "event:dento-kogeiten-73-fukuoka",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "note": "Stationen Matsue, Fukuoka, Hiroshima im Kalender; 74. Tokyo im Radar"
     },
     {
@@ -899,8 +899,8 @@
       "kind": "exhibition",
       "region": "Tokyo",
       "typical": "Nov. und Dez.",
-      "status": "event:nihon-mingeikan-ten-2026",
-      "last_checked": "2026-12-15",
+      "status": "radar:nihon-mingeikan-ten-2027",
+      "last_checked": "2026-12-22",
       "note": ""
     },
     {
@@ -911,7 +911,7 @@
       "region": "Tokyo",
       "typical": "Januar",
       "status": "event:tokyo-dento-kogeihin-ten-70",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "note": ""
     },
     {
@@ -922,7 +922,7 @@
       "region": "Tokyo",
       "typical": "Februar",
       "status": "radar:ginza-meishoichi-2027",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "note": ""
     },
     {
@@ -944,8 +944,8 @@
       "region": "Tokyo",
       "typical": "alle zwei Jahre",
       "status": "open",
-      "last_checked": "2026-12-15",
-      "note": "nicht gefunden; Ceramics Japan in Tajimi und Keramikausstellung Mino 2027 eingetragen"
+      "last_checked": "2026-12-22",
+      "note": "dritte Suche ohne Termin 2027, bleibt offen"
     },
     {
       "id": "kokuten-kogei",
@@ -1075,8 +1075,8 @@
       "kind": "exhibition",
       "region": "Tokyo",
       "typical": "unregelmäßig",
-      "status": "open",
-      "last_checked": "2026-12-15",
+      "status": "none:kein aktuelles Format auffindbar, 2026-12-22",
+      "last_checked": "2026-12-22",
       "note": "nicht gefunden; Takaoka Craft Competition 2027 eingetragen"
     },
     {
@@ -1087,8 +1087,8 @@
       "region": "wechselnd",
       "typical": "November",
       "status": "open",
-      "last_checked": "2026-12-15",
-      "note": "2026 als KOUGEI EXPO in Kanagawa (7. bis 9.11.), Ort 2027 noch nicht bekannt"
+      "last_checked": "2026-12-22",
+      "note": "Austragungsort 2027 weiter nicht veröffentlicht, bleibt offen"
     },
     {
       "id": "kyoto-taikenkai",
@@ -1098,7 +1098,7 @@
       "region": "Kyoto",
       "typical": "monatlich",
       "status": "event:kyoto-dento-kogei-taikenkai-34",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "note": ""
     },
     {
@@ -1109,7 +1109,7 @@
       "region": "Fukuoka",
       "typical": "wechselnd",
       "status": "event:takumi-gallery-oshogatsu-2026",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "note": ""
     },
     {
@@ -1120,7 +1120,7 @@
       "region": "landesweit",
       "typical": "Tournee",
       "status": "event:shiga-tabisuru-kogei-fukuoka-2027",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "note": ""
     },
     {
@@ -1153,7 +1153,7 @@
       "region": "Nagano",
       "typical": "Januar",
       "status": "radar:nagano-dento-kogeihin-ten-2027",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "note": ""
     },
     {
@@ -1208,7 +1208,7 @@
       "region": "Gifu",
       "typical": "wechselnd",
       "status": "event:ceramics-japan-gifu-2026",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "note": ""
     },
     {
@@ -1219,7 +1219,7 @@
       "region": "Tokyo",
       "typical": "Februar",
       "status": "radar:ishikawa-craft-pride-2027",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-22",
       "note": ""
     },
     {
@@ -1287,6 +1287,28 @@
       "status": "radar:osafune-token-matsuri-2027",
       "last_checked": "2026-12-15",
       "note": ""
+    },
+    {
+      "id": "oribe-hills",
+      "name_ja": "織部ヒルズ陶器市",
+      "name_de": "Keramikmarkt Oribe Hills",
+      "kind": "pottery_fair",
+      "region": "Gifu",
+      "typical": "Ende Oktober",
+      "status": "radar:oribe-hills-toukiichi-2027",
+      "last_checked": "2026-12-22",
+      "note": "neu 2026-12-22"
+    },
+    {
+      "id": "wako-ishikawa",
+      "name_ja": "いしかわの工芸(銀座・和光)",
+      "name_de": "Kunsthandwerk aus Ishikawa im Wako",
+      "kind": "exhibition",
+      "region": "Tokyo",
+      "typical": "Januar",
+      "status": "event:wako-ishikawa-kogei-2027",
+      "last_checked": "2026-12-22",
+      "note": "neu 2026-12-22, 3. Ausgabe"
     }
   ]
 }
