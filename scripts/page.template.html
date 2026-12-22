@@ -10,72 +10,101 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.Default.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css">
 <style>
-:root{--ink:#1d1b19;--mute:#6b665f;--line:#e7e2da;--soft:#f7f4ef;--shu:#c8402f;--shu2:#9d2d20;--gold:#a6802d}
+@font-face{font-family:"Fraunces";font-weight:100 900;font-display:swap;src:url(fonts/fraunces-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Inter Tight";font-weight:400;font-display:swap;src:url(fonts/inter-tight-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Inter Tight";font-weight:500;font-display:swap;src:url(fonts/inter-tight-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Inter Tight";font-weight:600;font-display:swap;src:url(fonts/inter-tight-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Fraunces";font-weight:100 900;font-display:swap;src:url(fonts/fraunces-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Inter Tight";font-weight:400;font-display:swap;src:url(fonts/inter-tight-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Inter Tight";font-weight:500;font-display:swap;src:url(fonts/inter-tight-latin-ext-500-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Inter Tight";font-weight:600;font-display:swap;src:url(fonts/inter-tight-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Craftkai Kanji";font-weight:400 600;font-display:swap;src:url(fonts/noto-serif-jp-logo.woff2) format("woff2")}
+:root{--ink:#1f1b18;--mute:#5b5952;--line:#b7aea2;--bg:#dfd9cf;--soft:#f3eee5;--shu:#8d4a3a;--shu2:#8d4a3a;--gold:#a96f45;--night:#2a2723;--serif:"Fraunces","Noto Serif JP","Hiragino Mincho ProN","Yu Mincho","Times New Roman",serif;--sans:"Inter Tight","Noto Sans JP","Hiragino Sans","Yu Gothic",system-ui,sans-serif}
 *{box-sizing:border-box}
-html,body{margin:0;background:#fff;color:var(--ink);font:16px/1.7 "Noto Sans JP","Hiragino Sans","Yu Gothic",system-ui,-apple-system,"Segoe UI",sans-serif}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans)}
 a{color:var(--shu2)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 18px}
-header{border-bottom:1px solid var(--line)}
-.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0 14px}
-.brand{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-.brand h1{margin:0;font-size:clamp(24px,4vw,34px);font-weight:800;letter-spacing:.02em}
-.brand h1 span{color:var(--shu)}
-.brand p{margin:0;color:var(--mute);font-size:14px}
-.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;flex:none}
-.lang button{border:0;background:#fff;padding:6px 14px;font:600 13px system-ui;cursor:pointer;color:var(--mute)}
-.lang button.on{background:var(--ink);color:#fff}
-#map{height:55vh;min-height:340px;max-height:620px;border-bottom:1px solid var(--line);background:#fff}
+.site{border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:14px 28px;padding-top:18px;padding-bottom:16px;flex-wrap:wrap}
+.logo{color:var(--ink);text-decoration:none;line-height:1;display:block}
+.logo small{display:block;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.logo b{font:500 34px/1 var(--serif);letter-spacing:-.025em}
+.logo i{font:400 25px/1 "Craftkai Kanji",var(--serif);color:var(--gold);margin-left:8px}
+.nav{display:flex;gap:6px 26px;flex-wrap:wrap}
+.nav a{color:var(--ink);text-decoration:none;font-size:12px;letter-spacing:.24em;text-transform:uppercase;padding:6px 0}
+.nav a:hover{color:var(--shu)}
+.nav a.on{color:var(--shu)}
+:lang(ja) .nav a,:lang(ja) .legal a,:lang(ja) .logo small{letter-spacing:.06em}
+.lang{display:flex;border:1px solid var(--line);flex:none}
+.lang button{border:0;background:transparent;padding:7px 13px;font:500 13px var(--sans);cursor:pointer;color:var(--mute)}
+.lang button.on{background:var(--ink);color:var(--soft)}
+.intro{padding-top:30px;padding-bottom:24px}
+.intro .eye{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--shu)}
+.intro h1{margin:0;font:400 clamp(32px,5vw,48px)/1.15 var(--serif);letter-spacing:-.02em}
+.intro h1 span{font-family:"Craftkai Kanji",var(--serif);color:var(--gold);margin-right:.15em;letter-spacing:0}
+.intro p.tl{margin:8px 0 0;color:var(--mute)}
+a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+#map{height:55vh;min-height:340px;max-height:620px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--soft);position:relative;z-index:0}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0;scrollbar-width:thin}
-.chips select,.chips button{flex:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 12px;font:14px system-ui;color:var(--ink);cursor:pointer}
+.chips select,.chips button{flex:none;border:1px solid var(--line);background:var(--soft);border-radius:2px;padding:7px 12px;font:14px var(--sans);color:var(--ink);cursor:pointer}
 .chips button.on{background:var(--shu);border-color:var(--shu);color:#fff}
 .count{color:var(--mute);font-size:13px;padding:0 0 8px}
-h2{font-size:20px;margin:28px 0 12px}
-h2 small{color:var(--mute);font-weight:400;font-size:14px;margin-left:8px}
+h2{font:400 26px/1.25 var(--serif);letter-spacing:-.02em;margin:38px 0 14px}
+h2 small{color:var(--mute);font:400 14px var(--sans);letter-spacing:0;margin-left:8px}
 .hl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.card{border:1px solid var(--line);border-radius:14px;padding:16px;background:#fff;display:flex;flex-direction:column;gap:6px}
-.card .tag{font:700 12px system-ui;letter-spacing:.06em;text-transform:uppercase;color:var(--shu)}
-.card h3{margin:0;font-size:17px;line-height:1.4}
+.card{border:1px solid var(--line);border-radius:2px;padding:18px;background:var(--soft);display:flex;flex-direction:column;gap:6px}
+.card .tag{font:600 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--shu)}
+.card h3{margin:0;font:400 20px/1.3 var(--serif);letter-spacing:-.01em}
 .meta{color:var(--mute);font-size:13px}
 .why{font-size:14px}
-.note{background:var(--soft);border-left:4px solid var(--shu);padding:10px 14px;border-radius:0 10px 10px 0;margin:14px 0 0;font-size:14px}
+.note{background:var(--soft);border-left:4px solid var(--shu);padding:10px 14px;border-radius:0;margin:14px 0 0;font-size:14px}
 .month{margin-top:22px}
-.month h3{font-size:15px;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:6px;margin:0 0 4px}
+.month h3{font:400 19px/1.4 var(--serif);color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:6px;margin:0 0 4px}
 details.ev{border-bottom:1px solid var(--line)}
 details.ev summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:104px 1fr auto;gap:12px;padding:12px 4px;align-items:start}
 details.ev summary::-webkit-details-marker{display:none}
-.d{font:700 14px system-ui;color:var(--ink)}
+.d{font:600 14px var(--sans);color:var(--ink)}
 .d small{display:block;color:var(--mute);font-weight:400}
-.t b{display:block;font-size:15px;line-height:1.45}
-.t span{font-size:13px;color:var(--mute)}
+.t b{display:block;font:500 17px/1.4 var(--serif)}
+.t>span{font-size:13px;color:var(--mute)}
 .badges{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
-.b{font:600 11px system-ui;border-radius:999px;padding:2px 8px;border:1px solid var(--line);color:var(--mute);white-space:nowrap}
-.b.gem{border-color:var(--gold);color:var(--gold)}
+.b{background:var(--soft);font:600 11px var(--sans);border-radius:2px;padding:2px 8px;border:1px solid var(--line);color:var(--mute);white-space:nowrap}
+.b.gem{border-color:var(--gold);color:#7d4e2c}
 .b.hand{border-color:var(--shu);color:var(--shu)}
 .body{padding:0 4px 16px 120px;font-size:14px}
 .body p{margin:6px 0}
-.body .k{color:var(--mute);font-size:12px;font-weight:700;display:block;margin-top:10px}
+.body .k{color:var(--mute);font-size:12px;font-weight:600;display:block;margin-top:10px}
 .body a.map{font-size:13px}
 .list2 .row{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:10px 4px;border-bottom:1px solid var(--line);font-size:14px}
 .list2 .row span{color:var(--mute)}
-footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line);margin-top:40px;padding:20px 0 40px}
-.leaflet-popup-content{font:14px/1.5 system-ui;margin:12px 14px}
+.foot{color:var(--mute);font-size:13px;border-top:1px solid var(--line);margin-top:44px;padding:20px 0 28px}
+.legal{background:var(--night);color:#f3eee5}
+.legal .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px 28px;flex-wrap:wrap;padding-top:24px;padding-bottom:24px}
+.legal b{font:400 17px var(--serif)}
+.legal nav{display:flex;flex-wrap:wrap;gap:6px 24px}
+.legal nav a{color:#d8cfc0;text-decoration:none;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:5px 0}
+.legal nav a:hover{color:#fff;text-decoration:underline}
+.legal span{font-size:12px;color:#b7aea2}
+.leaflet-popup-content{font:14px/1.5 var(--sans);margin:12px 14px}
 .leaflet-popup-content b{display:block;font-size:15px;margin-bottom:2px}
 .pin{width:16px;height:16px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
 .pin.star{width:20px;height:20px;box-shadow:0 0 0 3px var(--gold)}
 .pin.radar{background:#fff!important;border:2px dashed #888}
 .pin.rec{background:#fff!important;border:3px solid #555}
-.marker-cluster-small,.marker-cluster-medium,.marker-cluster-large{background:rgba(200,64,47,.22)!important}
-.marker-cluster-small div,.marker-cluster-medium div,.marker-cluster-large div{background:#c8402f!important;color:#fff!important;font:700 12px system-ui!important}
+.marker-cluster-small,.marker-cluster-medium,.marker-cluster-large{background:rgba(141,74,58,.22)!important}
+.marker-cluster-small div,.marker-cluster-medium div,.marker-cluster-large div{background:#8d4a3a!important;color:#fff!important;font:600 12px var(--sans)!important}
 .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mute);padding:8px 0 0}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
-@media(max-width:820px){.hl{grid-template-columns:1fr}details.ev summary{grid-template-columns:78px 1fr}.badges{grid-column:2;justify-content:flex-start}.body{padding-left:4px}.list2 .row{grid-template-columns:1fr}}
+@media(max-width:820px){.nav{order:3;width:100%;gap:4px 18px}.nav a{letter-spacing:.14em}.logo b{font-size:29px}.intro{padding-top:22px;padding-bottom:18px}.logo small{letter-spacing:.1em;font-size:9px}.top{gap:10px 12px}.lang button{padding:7px 10px}.hl{grid-template-columns:1fr}details.ev summary{grid-template-columns:78px 1fr}.badges{grid-column:2;justify-content:flex-start}.body{padding-left:4px}.list2 .row{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header><div class="wrap top">
-  <div class="brand"><h1><span>工芸暦</span> KŌGEI-KOYOMI</h1><p data-i18n="tagline"></p></div>
+<header class="site"><div class="wrap top">
+  <a class="logo" href="https://craftkai.com/"><small data-i18n="club"></small><b>Craftkai</b><i>会</i></a>
+  <nav class="nav" id="nav"></nav>
   <div class="lang"><button data-l="de">DE</button><button data-l="en">EN</button><button data-l="ja">日本語</button></div>
 </div></header>
+<div class="wrap intro"><p class="eye" data-i18n="eye"></p><h1><span>工芸暦</span> Kōgei-Koyomi</h1><p class="tl" data-i18n="tagline"></p></div>
 <div id="map" role="region" aria-label="Map"></div>
 <main class="wrap">
   <div class="chips" id="filters"></div>
@@ -86,7 +115,8 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line);margin-
   <section id="radar"></section>
   <section id="rec"></section>
 </main>
-<footer><div class="wrap" id="foot"></div></footer>
+<div class="foot"><div class="wrap" id="foot"></div></div>
+<footer class="legal"><div class="wrap"><b>Craftkai.com</b><nav id="legal"></nav><span id="copy"></span></div></footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
@@ -96,7 +126,11 @@ var FALLBACK=/*__FALLBACK__*/;
 var LIVE="https://raw.githubusercontent.com/__GITHUB_USER__/kogei-koyomi/main/data/events.json";
 var LANGS=["de","en","ja"];
 var L_=(function(){var q=new URLSearchParams(location.search).get("lang");if(LANGS.indexOf(q)>=0)return q;try{var v=localStorage.getItem("kk-lang");if(LANGS.indexOf(v)>=0)return v}catch(e){}return "de"})();
+var SITE="https://craftkai.com";
+var NAV=[["/",{de:"Start",en:"Home",ja:"ホーム"}],["/articles",{de:"Artikel",en:"Articles",ja:"記事"}],["/workshops",{de:"Workshops",en:"Workshops",ja:"ワークショップ"}],["/products",{de:"Produkte",en:"Products",ja:"商品"}],["/services",{de:"Dienste",en:"Services",ja:"サービス"}],["",{de:"Kalender",en:"Calendar",ja:"カレンダー"}]];
+var LEGAL=[["/impressum",{de:"Impressum",en:"Imprint",ja:"運営者情報"}],["/datenschutz",{de:"Datenschutz",en:"Privacy",ja:"プライバシーポリシー"}]];
 var I={
+ club:{de:"Gemeinschaft der Handwerker",en:"Community for Craftsmen",ja:"職人のコミュニティ"},eye:{de:"Kalender",en:"Calendar",ja:"カレンダー"},rights:{de:"Alle Rechte vorbehalten.",en:"All rights reserved.",ja:"All rights reserved."},
  tagline:{de:"Handwerk erleben in Japan. Kuratiert von Craftkai",en:"Experience Japanese crafts in Japan. Curated by Craftkai",ja:"日本で工芸を体験する。Craftkai が厳選"},
  hl:{de:"Highlights",en:"Highlights",ja:"今回のおすすめ"},soon:{de:"Bald",en:"Coming up",ja:"もうすぐ"},plan:{de:"Jetzt planen",en:"Plan ahead",ja:"今から計画"},
  all:{de:"Alle Termine",en:"All dates",ja:"すべての予定"},radar:{de:"Termine folgen",en:"Dates to be announced",ja:"日程発表待ち"},radarS:{de:"wiederkehrend, Datum noch nicht veröffentlicht",en:"held every year, date not yet published",ja:"例年開催、今年の日程は未発表"},
@@ -109,7 +143,7 @@ var I={
  lg_ev:{de:"Termin",en:"Event",ja:"予定"},lg_hl:{de:"Highlight",en:"Highlight",ja:"おすすめ"},lg_r:{de:"Termin folgt",en:"Date to follow",ja:"日程未発表"},lg_c:{de:"regelmäßig",en:"Regular",ja:"定期"},
  mapc:{de:"Karte",en:"Map",ja:"地図"},until:{de:"bis ",en:"to ",ja:"〜"}
 };
-var TYPES={pottery_fair:{de:"Keramikmarkt",en:"Pottery fair",ja:"陶器市",c:"#c8402f"},open_factory:{de:"Offene Werkstätten",en:"Open workshops",ja:"オープンファクトリー",c:"#2b6cb0"},craft_fair:{de:"Craft-Fair",en:"Craft fair",ja:"クラフトフェア",c:"#2f855a"},market:{de:"Markt",en:"Market",ja:"市",c:"#8a6d3b"},festival:{de:"Fest",en:"Festival",ja:"祭り",c:"#b7791f"},ritual:{de:"Ritual",en:"Ritual",ja:"行事",c:"#6b46c1"},exhibition:{de:"Ausstellung",en:"Exhibition",ja:"展覧会",c:"#4a5568"},department_store:{de:"Kaufhaus",en:"Department store",ja:"百貨店催事",c:"#c05621"},trade_fair:{de:"Messe",en:"Trade fair",ja:"見本市",c:"#285e61"},design_week:{de:"Design-Woche",en:"Design week",ja:"デザインウィーク",c:"#2c7a7b"},workshop_day:{de:"Mitmachtag",en:"Hands-on day",ja:"体験会",c:"#d53f8c"}};
+var TYPES={pottery_fair:{de:"Keramikmarkt",en:"Pottery fair",ja:"陶器市",c:"#8d4a3a"},open_factory:{de:"Offene Werkstätten",en:"Open workshops",ja:"オープンファクトリー",c:"#2b6cb0"},craft_fair:{de:"Craft-Fair",en:"Craft fair",ja:"クラフトフェア",c:"#2f855a"},market:{de:"Markt",en:"Market",ja:"市",c:"#8a6d3b"},festival:{de:"Fest",en:"Festival",ja:"祭り",c:"#b7791f"},ritual:{de:"Ritual",en:"Ritual",ja:"行事",c:"#6b46c1"},exhibition:{de:"Ausstellung",en:"Exhibition",ja:"展覧会",c:"#4a5568"},department_store:{de:"Kaufhaus",en:"Department store",ja:"百貨店催事",c:"#c05621"},trade_fair:{de:"Messe",en:"Trade fair",ja:"見本市",c:"#285e61"},design_week:{de:"Design-Woche",en:"Design week",ja:"デザインウィーク",c:"#2c7a7b"},workshop_day:{de:"Mitmachtag",en:"Hands-on day",ja:"体験会",c:"#d53f8c"}};
 var CRAFTS={keramik:["Keramik","陶芸","Ceramics"],porzellan:["Porzellan","磁器","Porcelain"],lack:["Lack","漆","Lacquer"],holz:["Holz","木工","Wood"],zimmerei:["Zimmerei","大工","Carpentry"],bambus:["Bambus","竹","Bamboo"],klingen:["Klingen","刃物","Blades"],metall:["Metall","金工","Metal"],textil:["Textil","染織","Textiles"],papier:["Papier","和紙","Paper"],glas:["Glas","ガラス","Glass"],puppen:["Puppen","人形","Dolls"],kalligrafie_werkzeug:["Pinsel und Tusche","筆・墨","Brush and ink"],stein:["Stein","石","Stone"],leder:["Leder","革","Leather"],mingei:["Mingei","民藝","Mingei"],kogei_kunst:["Kunsthandwerk","工芸","Fine crafts"],sonstiges:["Sonstiges","その他","Other"]};
 var REG={hokkaido:["Hokkaidō","北海道","Hokkaido"],tohoku:["Tōhoku","東北","Tohoku"],kanto:["Kantō","関東","Kanto"],chubu:["Chūbu","中部","Chubu"],kansai:["Kansai","関西","Kansai"],chugoku:["Chūgoku","中国","Chugoku"],shikoku:["Shikoku","四国","Shikoku"],kyushu:["Kyūshū","九州","Kyushu"],okinawa:["Okinawa","沖縄","Okinawa"]};
 var PREF={hokkaido:["北海道"],tohoku:["青森県","岩手県","宮城県","秋田県","山形県","福島県"],kanto:["茨城県","栃木県","群馬県","埼玉県","千葉県","東京都","神奈川県"],chubu:["新潟県","富山県","石川県","福井県","山梨県","長野県","岐阜県","静岡県","愛知県"],kansai:["三重県","滋賀県","京都府","大阪府","兵庫県","奈良県","和歌山県"],chugoku:["鳥取県","島根県","岡山県","広島県","山口県"],shikoku:["徳島県","香川県","愛媛県","高知県"],kyushu:["福岡県","佐賀県","長崎県","熊本県","大分県","宮崎県","鹿児島県"],okinawa:["沖縄県"]};
@@ -155,7 +189,7 @@ function filters(){
  var el=document.getElementById("filters");el.innerHTML=h;
  el.querySelectorAll("select").forEach(function(s){s.value=F[s.dataset.f];s.onchange=function(){F[s.dataset.f]=s.value;render(false)}});
  el.querySelectorAll("button").forEach(function(b){b.classList.toggle("on",F[b.dataset.b]);b.onclick=function(){F[b.dataset.b]=!F[b.dataset.b];b.classList.toggle("on");render(false)}});
- document.getElementById("legend").innerHTML="<span><i style='background:#c8402f'></i>"+tx("lg_ev")+"</span><span><i style='background:#c8402f;box-shadow:0 0 0 2px #a6802d'></i>"+tx("lg_hl")+"</span><span><i style='border:1px dashed #888'></i>"+tx("lg_r")+"</span><span><i style='border:2px solid #555'></i>"+tx("lg_c")+"</span>"}
+ document.getElementById("legend").innerHTML="<span><i style='background:#8d4a3a'></i>"+tx("lg_ev")+"</span><span><i style='background:#8d4a3a;box-shadow:0 0 0 2px #a96f45'></i>"+tx("lg_hl")+"</span><span><i style='border:1px dashed #888'></i>"+tx("lg_r")+"</span><span><i style='border:2px solid #555'></i>"+tx("lg_c")+"</span>"}
 function badges(e){var b="<span class='b' style='border-color:"+(TYPES[e.type]||{}).c+";color:"+(TYPES[e.type]||{}).c+"'>"+tyName(e.type)+"</span>";if(e.hands_on)b+="<span class='b hand'>"+tx("hands")+"</span>";if(e.hidden_gem)b+="<span class='b gem'>"+tx("gem")+"</span>";if(e.date_status!=="confirmed")b+="<span class='b'>"+tx("tent")+"</span>";return b}
 function row(e){
  var s=pd(e.start);
@@ -168,7 +202,7 @@ function pin(color,cls){return L.divIcon({className:"",html:"<div class='pin "+(
 function popup(e,kind){var h="<b>"+esc(t(e.title))+"</b>";if(kind==="ev")h+=esc(when(e))+"<br>"+esc(t(e.city))+" · "+esc(crafts(e.crafts))+"<br><i>"+esc(t(e.why))+"</i><br><a href='#e-"+esc(e.id)+"' data-open='"+esc(e.id)+"'>"+tx("det")+"</a> · <a href='"+esc(e.url)+"' target='_blank' rel='noopener'>"+tx("src")+"</a>";else if(kind==="r")h+=esc(t(e.typical))+"<br>"+esc(t(e.city))+"<br><a href='"+esc(e.url)+"' target='_blank' rel='noopener'>"+tx("src")+"</a>";else h+=esc(t(e.rule))+"<br>"+esc(t(e.city))+"<br><a href='"+esc(e.url)+"' target='_blank' rel='noopener'>"+tx("src")+"</a>";return h}
 function drawMap(list,fit){
  cluster.clearLayers();markers={};var hl=hlIds()||{},star=[hl.soon].concat(hl.plan||[]);var pts=[];
- list.forEach(function(e){var m=L.marker([e.lat,e.lng],{icon:pin((TYPES[e.type]||{}).c||"#c8402f",star.indexOf(e.id)>=0?"star":"")}).bindPopup(popup(e,"ev"));cluster.addLayer(m);markers[e.id]=m;pts.push([e.lat,e.lng])});
+ list.forEach(function(e){var m=L.marker([e.lat,e.lng],{icon:pin((TYPES[e.type]||{}).c||"#8d4a3a",star.indexOf(e.id)>=0?"star":"")}).bindPopup(popup(e,"ev"));cluster.addLayer(m);markers[e.id]=m;pts.push([e.lat,e.lng])});
  if(!F.hands&&!F.gem){(D.radar||[]).forEach(function(r){if((F.craft&&(r.crafts||[]).indexOf(F.craft)<0)||(F.region&&regionOf(r)!==F.region)||(F.type&&r.type!==F.type))return;cluster.addLayer(L.marker([r.lat,r.lng],{icon:pin("#fff","radar")}).bindPopup(popup(r,"r")))});
  (D.recurring||[]).forEach(function(r){if(F.craft&&(r.crafts||[]).indexOf(F.craft)<0)return;cluster.addLayer(L.marker([r.lat,r.lng],{icon:pin("#fff","rec")}).bindPopup(popup(r,"c")))})}
  if(fit){if(pts.length>1)map.fitBounds(pts,{padding:[28,28],maxZoom:F.region?9:7});else if(pts.length===1)map.setView(pts[0],8);else map.fitBounds(JP,{padding:[10,10]})}}
@@ -176,6 +210,9 @@ function render(fitAll){
  document.documentElement.lang=L_;document.getElementById("map").setAttribute("aria-label",tx("mapc"));
  document.querySelectorAll("[data-i18n]").forEach(function(n){n.textContent=tx(n.dataset.i18n)});
  document.querySelectorAll(".lang button").forEach(function(b){b.classList.toggle("on",b.dataset.l===L_)});
+ document.getElementById("nav").innerHTML=NAV.map(function(n){return n[0]?"<a href='"+SITE+n[0]+"'>"+t(n[1])+"</a>":"<a class='on' href='#map' aria-current='page'>"+t(n[1])+"</a>"}).join("");
+ document.getElementById("legal").innerHTML=LEGAL.map(function(n){return "<a href='"+SITE+n[0]+"'>"+t(n[1])+"</a>"}).join("");
+ document.getElementById("copy").textContent="© "+new Date().getFullYear()+" Craftkai. "+tx("rights");
  var list=(D.events||[]).filter(pass).sort(function(a,b){return a.start<b.start?-1:a.start>b.start?1:0});
  drawMap(list,true);
  document.getElementById("count").textContent=list.length+tx("n");
