@@ -257,7 +257,7 @@ var X={
  fMajor:["Nur Großereignisse","Major events only","大型のみ"],hands:["Mitmachen","Hands-on","体験できる"],gem:["Geheimtipp","Hidden gem","穴場"],
  legDot:["Zahl = Termine am Ort","Number = events at the place","数字＝その場所の件数"],legArea:["Dunkler = mehr Termine","Darker = more events","濃いほど件数が多い"],legStar:["mit Großereignis","with a major event","大型イベントあり"],
  more:["Weitere anzeigen","Show more","もっと見る"],yearT:["Das Jahr auf einen Blick","The year at a glance","一年の絵巻"],yearHint:["Seitlich scrollen. Balken antippen zeigt den Termin in der Liste. Gestrichelt: Datum noch offen.","Scroll sideways. Tap a bar to see the event in the list. Dashed: date still open.","横にスクロールできます。帯を押すと下の一覧で開きます。点線は日程未定。"],
- radarT:["Radar: Termine folgen","Radar: dates to follow","予告：日程はこれから"],radarS:["Diese Termine erwarten wir, sie sind aber noch nicht offiziell bestätigt. Sobald das Datum feststeht, wandern sie in den Kalender.","We expect these events, but they are not officially confirmed yet. Once the date is set, they move into the calendar.","開催が見込まれるものの、まだ正式に確定していない催し。決まり次第カレンダーに移します。"],
+ radarT:["Radar: Termine folgen","Radar: dates to follow","予告：日程はこれから"],radarS:["Diese Veranstaltungen finden regelmäßig statt, den nächsten Termin hat der Veranstalter noch nicht genannt. Sobald er feststeht, wandern sie in den Kalender.","These events take place regularly, but the organiser has not announced the next date yet. Once it is set, they move into the calendar.","定期的に開かれている催しで、次回の日程が未発表のものです。日程が決まり次第、カレンダーに移します。"],
  later:["Zeitpunkt offen","Date open","時期未定"],
  markets:["Regelmäßige Märkte und Vorführungen","Regular markets and demonstrations","定例の市と実演"],places:["Museen und Werkstätten","Museums and workshops","美術館・工房"],
  tent:["vorläufig","provisional","予定"],dayOpen:["Termin folgt","date to follow","日程未定"],
@@ -343,6 +343,8 @@ function spot(e,k){
 /* ---------- Laden ---------- */
 function use(d){DATA=d;var a=ADAPT[C.adapter](d);DATA._a=a;
  ALL=a.events.filter(function(e){return e.id&&e.title&&/^\d{4}-\d\d-\d\d/.test(e.start)&&!e.cancelled;}).sort(function(p,q){return p.start<q.start?-1:p.start>q.start?1:p.end<q.end?-1:1;});
+ /* Radar-Regel 5: vier Wochen vor dem üblichen Monat ohne Termin, dann nicht mehr zeigen */
+ a.radar=a.radar.filter(function(r){var q=/^(\d{4})-(\d\d)$/.exec(r.exp||"");return !q||TODAY<new Date(+q[1],+q[2]-1,1-28);});
  BY={};ALL.forEach(function(e){locate(e);BY[e.id]=e;});a.radar.concat(a.perm,a.rec).forEach(locate);
  var ti=iso(TODAY);EV=ALL.filter(function(e){return e.end>=ti;});MEV=EV.concat(a.radar.slice().sort(function(p,q){return(p.exp||"9")<(q.exp||"9")?-1:1;}));syncSaved();}
 function country(k){

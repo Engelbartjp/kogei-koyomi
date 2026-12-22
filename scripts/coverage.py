@@ -15,7 +15,7 @@ import json
 import pathlib
 import re
 import sys
-from datetime import date
+from datetime import date, timedelta
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CADENCE_DAYS = {"biweekly": 15, "monthly": 31, "quarterly": 92}
@@ -51,6 +51,10 @@ def main():
     radar = {r["id"] for r in data.get("radar", [])}
     recurring = {r["id"] for r in data.get("recurring", [])}
 
+    for r in data.get("radar", []):  # Radar-Regel 5: Verfall vier Wochen vor dem üblichen Monat
+        m = re.match(r"^(\d{4})-(\d\d)$", str(r.get("expected_month") or ""))
+        if m and today >= date(int(m[1]), int(m[2]), 1) - timedelta(days=28):
+            gaps.append(f"radar expired: {r['id']} (confirm the date or remove it)")
     seen = set()
     for s in sources:
         sid = s.get("id")

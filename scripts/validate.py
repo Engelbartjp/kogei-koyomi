@@ -27,6 +27,9 @@ BILINGUAL_REQ = ("title", "summary", "why", "practical", "prefecture", "city", "
 BILINGUAL_OPT = ("combine", "time", "admission")
 
 
+PORTALS = ("event21.", "activityjapan.", "hankyu-travel.", "rurubu.", "tabi-mag.", "iwafu.", "matcha-jp.", "japantravel.",
+           "jalan.net", "walkerplus.", "enjoytokyo.")
+
 def d(s):
     try:
         return date.fromisoformat(s)
@@ -135,6 +138,8 @@ def main():
             errors.append(f"radar {rid}: expected_month YYYY-MM")
         if r.get("type") not in TYPES:
             errors.append(f"radar {rid}: bad type")
+        if any(h in str(r.get("url", "")) for h in PORTALS):  # Radar-Regel 3 (AGENT.md)
+            errors.append(f"radar {rid}: portal is not a valid source")
         geo(r, errors)
 
     for r in data.get("recurring", []):

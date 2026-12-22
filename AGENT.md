@@ -40,6 +40,18 @@ Deutsche planen Japanreisen meist 3 bis 9 Monate im Voraus. Deshalb:
 - **Bestätigte Termine** kommen nach `events`. **Erwartete Termine** (wiederkehrend, nächstes Datum noch nicht veröffentlicht) kommen ins **Radar** mit dem üblichen Zeitraum („üblich: 29. April bis 5. Mai“). So sieht der Leser schon heute, was im nächsten Herbst lohnt.
 - Ein Radar-Eintrag wird bei jedem Lauf geprüft und nach `events` verschoben, sobald der Veranstalter das Datum veröffentlicht.
 
+### Radar: fünf Regeln (seit 23.12.2026, von Gerd freigegeben)
+
+Ins Radar kommt nur, was **alle** Regeln erfüllt. `scripts/validate.py` prüft Regel 2 und 3, `scripts/coverage.py` meldet Regel 5.
+
+1. **Wiederkehrend:** Es fand 2025 oder später statt und wird wieder erwartet. Einmalige Konzerte und Auftritte gehören nicht hinein.
+2. **Klarer Bezug:** Handwerk ist zu sehen oder zu kaufen. Volksfeste nur, wenn das Handwerk selbst im Mittelpunkt steht, zum Beispiel die Festwagen des Gion Matsuri. Kein Hobbymarkt, keine reine Kunst- oder Designmesse.
+3. **Gute Quelle:** Veranstalter, Stadt, Spielort, Tourismusverband oder amtliche Stelle. Keine Portale.
+4. **Kein Datum genannt:** Nennt irgendwer ein Datum, prüfst Du es beim Veranstalter. Bestätigt: in den Kalender. Nicht bestätigt: Datum nicht in den sichtbaren Text schreiben.
+5. **Verfall:** Vier Wochen vor dem üblichen Monat noch nichts angekündigt: Eintrag löschen. Die Seite blendet ihn ab diesem Tag selbst aus.
+
+Gelöschte Einträge bleiben mit `none:<Grund>` in der Stammliste und werden weiter geprüft. Sobald ein Datum feststeht, kommen sie direkt in den Kalender.
+
 ## Dateien
 
 | Datei | Zweck |

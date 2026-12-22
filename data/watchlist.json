@@ -613,7 +613,7 @@
       "kind": "festival",
       "region": "Shiga",
       "typical": "April",
-      "status": "radar:nagahama-hikiyama-2027",
+      "status": "none:nicht mehr im Radar, Volksfest ohne Handwerk im Mittelpunkt, 2026-12-23",
       "last_checked": "2026-12-15",
       "note": ""
     },
@@ -635,7 +635,7 @@
       "kind": "festival",
       "region": "Osaka",
       "typical": "September",
-      "status": "radar:kishiwada-danjiri-2027",
+      "status": "none:nicht mehr im Radar, Volksfest ohne Handwerk im Mittelpunkt, 2026-12-23",
       "last_checked": "2026-12-15",
       "note": ""
     },
@@ -646,7 +646,7 @@
       "kind": "festival",
       "region": "Ishikawa",
       "typical": "August",
-      "status": "radar:wajima-taisai-2027",
+      "status": "none:nicht mehr im Radar, Volksfest ohne Handwerk im Mittelpunkt, 2026-12-23",
       "last_checked": "2026-12-15",
       "note": ""
     },
@@ -657,7 +657,7 @@
       "kind": "festival",
       "region": "Ishikawa",
       "typical": "Sommer",
-      "status": "radar:wajima-taisai-2027",
+      "status": "none:nicht mehr im Radar, Volksfest ohne Handwerk im Mittelpunkt, 2026-12-23",
       "last_checked": "2026-12-15",
       "note": ""
     },
@@ -668,7 +668,7 @@
       "kind": "festival",
       "region": "Aomori",
       "typical": "2. bis 7.8.",
-      "status": "radar:aomori-nebuta-2027",
+      "status": "none:nicht mehr im Radar, Volksfest ohne Handwerk im Mittelpunkt, 2026-12-23",
       "last_checked": "2026-12-15",
       "note": ""
     },
@@ -690,7 +690,7 @@
       "kind": "festival",
       "region": "Fukuoka",
       "typical": "Juli",
-      "status": "radar:hakata-yamakasa-2027",
+      "status": "none:nicht mehr im Radar, Volksfest ohne Handwerk im Mittelpunkt, 2026-12-23",
       "last_checked": "2026-12-15",
       "note": ""
     },
@@ -701,7 +701,7 @@
       "kind": "festival",
       "region": "Saitama",
       "typical": "Oktober",
-      "status": "radar:kawagoe-matsuri-2027",
+      "status": "none:nicht mehr im Radar, Volksfest ohne Handwerk im Mittelpunkt, 2026-12-23",
       "last_checked": "2026-12-15",
       "note": ""
     },
@@ -712,7 +712,7 @@
       "kind": "festival",
       "region": "Chiba",
       "typical": "Juli und Oktober",
-      "status": "radar:sawara-taisai-2027",
+      "status": "none:nicht mehr im Radar, Volksfest ohne Handwerk im Mittelpunkt, 2026-12-23",
       "last_checked": "2026-12-15",
       "note": ""
     },
@@ -954,7 +954,7 @@
       "kind": "exhibition",
       "region": "Tokyo",
       "typical": "Frühjahr",
-      "status": "radar:kokuten-2027",
+      "status": "none:nicht mehr im Radar, Hobby-, Kunst- oder Designmesse, 2026-12-23",
       "last_checked": "2026-12-15",
       "note": ""
     },
@@ -987,7 +987,7 @@
       "kind": "craft_fair",
       "region": "Tokyo",
       "typical": "Mai und November",
-      "status": "radar:design-festa-2027",
+      "status": "none:nicht mehr im Radar, Hobby-, Kunst- oder Designmesse, 2026-12-23",
       "last_checked": "2026-12-15",
       "note": ""
     },
@@ -1009,7 +1009,7 @@
       "kind": "craft_fair",
       "region": "landesweit",
       "typical": "unregelmäßig",
-      "status": "radar:hmj-fes-sommer-2027",
+      "status": "none:nicht mehr im Radar, Hobby-, Kunst- oder Designmesse, 2026-12-23",
       "last_checked": "2026-12-15",
       "note": "läuft heute als HandMade In Japan Fes"
     },
@@ -1042,7 +1042,7 @@
       "kind": "design_week",
       "region": "Tokyo",
       "typical": "Oktober",
-      "status": "radar:designart-tokyo-2027",
+      "status": "none:nicht mehr im Radar, Hobby-, Kunst- oder Designmesse, 2026-12-23",
       "last_checked": "2026-12-15",
       "note": ""
     },
@@ -1152,7 +1152,7 @@
       "kind": "department_store",
       "region": "Nagano",
       "typical": "Januar",
-      "status": "radar:nagano-dento-kogeihin-ten-2027",
+      "status": "none:nicht mehr im Radar (Regel 5), im Januar üblich und noch nichts angekündigt. Mit Datum sofort in den Kalender, 2026-12-23",
       "last_checked": "2026-12-22",
       "note": ""
     },
@@ -1361,7 +1361,7 @@
       "kind": "exhibition",
       "region": "Miyagi",
       "typical": "Ende Januar",
-      "status": "radar:miyagi-dento-kurashi-ten-2027",
+      "status": "none:nicht mehr im Radar (Regel 5), im Januar üblich und noch nichts angekündigt. Mit Datum sofort in den Kalender, 2026-12-23",
       "last_checked": "2026-12-22",
       "note": "neu 2026-12-22, zweiter Lauf"
     },
@@ -1386,6 +1386,17 @@
       "status": "radar:okinawa-kogei-koboten-2027",
       "last_checked": "2026-12-22",
       "note": "neu 2026-12-22, zweiter Lauf"
+    },
+    {
+      "id": "hmj-fes-winter",
+      "name_ja": "HandMade In Japan Fes 冬",
+      "name_de": "HandMade In Japan Fes Winter",
+      "kind": "craft_fair",
+      "region": "Tokyo",
+      "typical": "Januar",
+      "status": "none:nicht mehr im Radar, Hobby-, Kunst- oder Designmesse, 2026-12-23",
+      "last_checked": "2026-12-22",
+      "note": ""
     }
   ]
 }
