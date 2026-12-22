@@ -526,7 +526,7 @@ function all(){frame();render();}
 function keepFocus(fn){var a=document.activeElement,s=null;if(a&&a!==document.body)["data-ev","data-pl","data-reg","data-f","data-t","data-w","data-m","data-day","data-a","data-tab","data-l","data-cty"].forEach(function(k){if(!s&&a.hasAttribute&&a.hasAttribute(k))s="["+k+'="'+CSS.escape(a.getAttribute(k))+'"]';});
  var rs=document.querySelector(".regs"),sl=rs?rs.scrollLeft:0;fn();rs=document.querySelector(".regs");if(rs&&sl)rs.scrollLeft=sl;var n=s&&document.querySelector(s);if(n&&n!==document.activeElement)n.focus({preventScroll:true});}
 function tab(k,focus){S.tab=k;S.open=null;S.sel=null;S.lim=40;S.day=null;if(k!=="map")S.reg=null;frame();render();hash();var b=$("tab-"+k);var T=$("tabs");T.scrollLeft=Math.max(0,b.offsetLeft-T.offsetLeft-50);if(focus)b.focus();if(T.getBoundingClientRect().top<0)T.scrollIntoView({block:"start"});}
-function fromHash(){var q=location.hash.replace("#","").split("/"),k=q[0];if(k==="main")return;S.tab=TABS.indexOf(k)>=0?k:"map";S.sel=null;S.open=null;S.reg=S.tab==="map"&&regDef(q[1])?q[1]:null;}
+function fromHash(){var q=location.hash.replace("#","").split("/"),k=q[0];if(C.alias&&C.alias[q[1]])q[1]=C.alias[q[1]];if(k==="main")return;S.tab=TABS.indexOf(k)>=0?k:"map";S.sel=null;S.open=null;S.reg=S.tab==="map"&&regDef(q[1])?q[1]:null;}
 document.addEventListener("click",function(ev){
  var b=ev.target.closest("button,a,.dot,.ar,.bar,svg.map"),z;if(!b)return;var d=b.dataset||{};
  if(b.id==="mapsvg"||d.pl!=null||d.ar!=null){ /* nächster Punkt gewinnt, damit kleine Punkte am Handy treffbar sind */

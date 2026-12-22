@@ -101,6 +101,28 @@ b["pl"] = {n: [*(round(v, 1) for v in P(b, *g.representative_point().coords[0]))
 for k in BZ: b["pl"].setdefault(k, [*b["lab"][k], k])
 b["pl"]["Treptow"] = b["pl"]["Alt-Treptow"]; b["pl"]["Hohenschönhausen"] = b["pl"]["Alt-Hohenschönhausen"]
 de["berlin"] = b
+# Rhein-Ruhr aus Kreisen; die Stadtbezirke von Düsseldorf aus koyomi-events werden hier nicht gebraucht
+RR = {"05111": "Düsseldorf", "05112": "Duisburg", "05113": "Essen", "05114": "Krefeld", "05116": "Mönchengladbach", "05117": "Mülheim an der Ruhr", "05119": "Oberhausen", "05120": "Remscheid",
+ "05122": "Solingen", "05124": "Wuppertal", "05158": "Kreis Mettmann", "05162": "Rhein-Kreis Neuss", "05166": "Kreis Viersen", "05170": "Kreis Wesel", "05314": "Bonn", "05315": "Köln", "05316": "Leverkusen",
+ "05362": "Rhein-Erft-Kreis", "05378": "Rheinisch-Bergischer Kreis", "05382": "Rhein-Sieg-Kreis", "05512": "Bottrop", "05513": "Gelsenkirchen", "05562": "Kreis Recklinghausen", "05911": "Bochum", "05913": "Dortmund",
+ "05914": "Hagen", "05915": "Hamm", "05916": "Herne", "05954": "Ennepe-Ruhr-Kreis", "05978": "Kreis Unna"}
+rr = {}
+for x in load("lk.json"):
+    n = RR.get(x["properties"]["AGS"])
+    if n: rr.setdefault(n, []).append(clean(shape(x["geometry"])))
+assert len(rr) == len(RR)
+rr = {n: unary_union(v) for n, v in rr.items()}; rrall = unary_union(list(rr.values())).buffer(.01)
+def rivers(f):
+    out = ""
+    for x in load("ne_10m_rivers_lake_centerlines.geojson") + load("ne_10m_rivers_europe.geojson"):
+        if not x["geometry"]: continue
+        g = shape(x["geometry"])
+        if not g.intersects(rrall): continue
+        g = g.intersection(rrall); print("Fluss", x["properties"].get("name"), round(g.length, 2))
+        for l in getattr(g, "geoms", [g]):
+            if l.geom_type == "LineString": out += "M" + "L".join("%.1f,%.1f" % P(f, *q[:2]) for q in l.coords)
+    return {"riv": out}
+de["rheinruhr"] = build(rr, .003, .0004, extra=rivers); de.pop("duesseldorf", None)
 (OUT / "maps_de.json").write_text(json.dumps(de, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 for t, m in (("jp", jp), ("de", de)):
     for k, v in m.items(): print(t, k, v["W"], v["H"], len(json.dumps(v)) // 1024, "KB", len(v["poly"]))

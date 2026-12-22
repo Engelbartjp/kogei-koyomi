@@ -82,17 +82,16 @@
    }
   },
   {
-   "k": "duesseldorf",
-   "city": "Düsseldorf",
+   "k": "rheinruhr",
    "name": {
-    "de": "Düsseldorf",
-    "en": "Düsseldorf",
-    "ja": "デュッセルドルフ"
+    "de": "Rhein-Ruhr",
+    "en": "Rhine-Ruhr",
+    "ja": "ライン＝ルール"
    },
    "src": {
-    "de": "Grenzen: © OpenStreetMap-Mitwirkende (ODbL)",
-    "en": "Boundaries: © OpenStreetMap contributors (ODbL)",
-    "ja": "境界データ：© OpenStreetMap contributors (ODbL)"
+    "de": "Grenzen: © GeoBasis-DE / BKG 2019 (Daten verändert). Flüsse: Natural Earth",
+    "en": "Boundaries: © GeoBasis-DE / BKG 2019 (data modified). Rivers: Natural Earth",
+    "ja": "境界データ：© GeoBasis-DE / BKG 2019（加工）。河川：Natural Earth"
    }
   },
   {
@@ -1028,6 +1027,69 @@
   },
   "Bilk": {
    "ja": "ビルク"
+  },
+  "Duisburg": {
+   "ja": "デュースブルク"
+  },
+  "Krefeld": {
+   "ja": "クレーフェルト"
+  },
+  "Mönchengladbach": {
+   "ja": "メンヒェングラートバッハ"
+  },
+  "Oberhausen": {
+   "ja": "オーバーハウゼン"
+  },
+  "Solingen": {
+   "ja": "ゾーリンゲン"
+  },
+  "Wuppertal": {
+   "ja": "ヴッパータール"
+  },
+  "Bottrop": {
+   "ja": "ボトロップ"
+  },
+  "Gelsenkirchen": {
+   "ja": "ゲルゼンキルヒェン"
+  },
+  "Hagen": {
+   "ja": "ハーゲン"
+  },
+  "Hamm": {
+   "ja": "ハム"
+  },
+  "Herne": {
+   "ja": "ヘルネ"
+  },
+  "Kreis Mettmann": {
+   "ja": "メットマン郡"
+  },
+  "Rhein-Kreis Neuss": {
+   "ja": "ライン郡ノイス"
+  },
+  "Kreis Viersen": {
+   "ja": "フィーアゼン郡"
+  },
+  "Kreis Wesel": {
+   "ja": "ヴェーゼル郡"
+  },
+  "Rhein-Erft-Kreis": {
+   "ja": "ライン＝エルフト郡"
+  },
+  "Rheinisch-Bergischer Kreis": {
+   "ja": "ライン＝ベルク郡"
+  },
+  "Rhein-Sieg-Kreis": {
+   "ja": "ライン＝ジーク郡"
+  },
+  "Kreis Recklinghausen": {
+   "ja": "レックリングハウゼン郡"
+  },
+  "Ennepe-Ruhr-Kreis": {
+   "ja": "エネペ＝ルール郡"
+  },
+  "Kreis Unna": {
+   "ja": "ウナ郡"
   }
  },
  "places": {
@@ -1670,6 +1732,353 @@
   "Wernigerode": [
    10.785,
    51.835
+  ],
+  "Erkrath": [
+   6.928,
+   51.218
+  ],
+  "Haan": [
+   7.017,
+   51.21
+  ],
+  "Heiligenhaus": [
+   6.971,
+   51.329
+  ],
+  "Langenfeld (Rhld.)": [
+   6.95,
+   51.109
+  ],
+  "Monheim am Rhein": [
+   6.902,
+   51.101
+  ],
+  "Velbert": [
+   7.077,
+   51.338
+  ],
+  "Wülfrath": [
+   7.047,
+   51.291
+  ],
+  "Dormagen": [
+   6.79,
+   51.108
+  ],
+  "Grevenbroich": [
+   6.585,
+   51.084
+  ],
+  "Jüchen": [
+   6.489,
+   51.093
+  ],
+  "Korschenbroich": [
+   6.539,
+   51.185
+  ],
+  "Rommerskirchen": [
+   6.697,
+   51.064
+  ],
+  "Brüggen": [
+   6.17,
+   51.262
+  ],
+  "Grefrath": [
+   6.347,
+   51.338
+  ],
+  "Kempen": [
+   6.423,
+   51.376
+  ],
+  "Nettetal": [
+   6.237,
+   51.309
+  ],
+  "Niederkrüchten": [
+   6.149,
+   51.206
+  ],
+  "Tönisvorst": [
+   6.458,
+   51.313
+  ],
+  "Viersen": [
+   6.34,
+   51.271
+  ],
+  "Alpen": [
+   6.483,
+   51.594
+  ],
+  "Dinslaken": [
+   6.763,
+   51.571
+  ],
+  "Hamminkeln": [
+   6.629,
+   51.755
+  ],
+  "Hünxe": [
+   6.777,
+   51.651
+  ],
+  "Kamp-Lintfort": [
+   6.519,
+   51.52
+  ],
+  "Neukirchen-Vluyn": [
+   6.55,
+   51.438
+  ],
+  "Rheinberg": [
+   6.611,
+   51.56
+  ],
+  "Schermbeck": [
+   6.839,
+   51.693
+  ],
+  "Sonsbeck": [
+   6.371,
+   51.615
+  ],
+  "Voerde (Niederrhein)": [
+   6.656,
+   51.6
+  ],
+  "Wesel": [
+   6.593,
+   51.672
+  ],
+  "Xanten": [
+   6.426,
+   51.685
+  ],
+  "Bedburg": [
+   6.557,
+   51.015
+  ],
+  "Erftstadt": [
+   6.778,
+   50.795
+  ],
+  "Frechen": [
+   6.793,
+   50.911
+  ],
+  "Hürth": [
+   6.85,
+   50.871
+  ],
+  "Kerpen": [
+   6.67,
+   50.874
+  ],
+  "Pulheim": [
+   6.798,
+   51.002
+  ],
+  "Wesseling": [
+   6.981,
+   50.817
+  ],
+  "Burscheid": [
+   7.119,
+   51.09
+  ],
+  "Kürten": [
+   7.25,
+   51.035
+  ],
+  "Leichlingen (Rhld.)": [
+   7.071,
+   51.111
+  ],
+  "Odenthal": [
+   7.145,
+   51.041
+  ],
+  "Overath": [
+   7.294,
+   50.946
+  ],
+  "Rösrath": [
+   7.184,
+   50.904
+  ],
+  "Wermelskirchen": [
+   7.221,
+   51.113
+  ],
+  "Alfter": [
+   6.996,
+   50.71
+  ],
+  "Bad Honnef": [
+   7.281,
+   50.656
+  ],
+  "Eitorf": [
+   7.444,
+   50.765
+  ],
+  "Hennef (Sieg)": [
+   7.322,
+   50.753
+  ],
+  "Königswinter": [
+   7.251,
+   50.706
+  ],
+  "Lohmar": [
+   7.236,
+   50.871
+  ],
+  "Much": [
+   7.406,
+   50.893
+  ],
+  "Neunkirchen-Seelscheid": [
+   7.342,
+   50.858
+  ],
+  "Niederkassel": [
+   7.06,
+   50.807
+  ],
+  "Rheinbach": [
+   6.956,
+   50.616
+  ],
+  "Ruppichteroth": [
+   7.435,
+   50.829
+  ],
+  "Sankt Augustin": [
+   7.188,
+   50.772
+  ],
+  "Siegburg": [
+   7.234,
+   50.807
+  ],
+  "Swisttal": [
+   6.932,
+   50.685
+  ],
+  "Troisdorf": [
+   7.143,
+   50.819
+  ],
+  "Wachtberg": [
+   7.119,
+   50.621
+  ],
+  "Windeck": [
+   7.584,
+   50.791
+  ],
+  "Castrop-Rauxel": [
+   7.294,
+   51.575
+  ],
+  "Datteln": [
+   7.337,
+   51.666
+  ],
+  "Dorsten": [
+   7.005,
+   51.711
+  ],
+  "Gladbeck": [
+   6.974,
+   51.578
+  ],
+  "Haltern am See": [
+   7.179,
+   51.758
+  ],
+  "Herten": [
+   7.14,
+   51.592
+  ],
+  "Oer-Erkenschwick": [
+   7.234,
+   51.664
+  ],
+  "Waltrop": [
+   7.408,
+   51.625
+  ],
+  "Breckerfeld": [
+   7.465,
+   51.267
+  ],
+  "Ennepetal": [
+   7.373,
+   51.287
+  ],
+  "Gevelsberg": [
+   7.355,
+   51.335
+  ],
+  "Hattingen": [
+   7.19,
+   51.368
+  ],
+  "Herdecke": [
+   7.422,
+   51.414
+  ],
+  "Schwelm": [
+   7.294,
+   51.281
+  ],
+  "Sprockhövel": [
+   7.263,
+   51.34
+  ],
+  "Wetter (Ruhr)": [
+   7.354,
+   51.378
+  ],
+  "Bergkamen": [
+   7.63,
+   51.627
+  ],
+  "Bönen": [
+   7.766,
+   51.594
+  ],
+  "Fröndenberg/Ruhr": [
+   7.769,
+   51.499
+  ],
+  "Holzwickede": [
+   7.634,
+   51.487
+  ],
+  "Kamen": [
+   7.671,
+   51.579
+  ],
+  "Selm": [
+   7.495,
+   51.688
+  ],
+  "Unna": [
+   7.734,
+   51.536
+  ],
+  "Werne": [
+   7.634,
+   51.681
   ]
+ },
+ "alias": {
+  "duesseldorf": "rheinruhr"
  }
 }

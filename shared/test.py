@@ -31,7 +31,7 @@ class H(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *x): pass
 srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(H, directory=str(tmp))); threading.Thread(target=srv.serve_forever, daemon=True).start()
 B = f"http://127.0.0.1:{srv.server_port}"; DAY = "today=2026-12-22"
-RG = {"": ["kansai", "kanto", "kyushu", "hokuriku", "chubu", "setouchi"], "deutschland/": ["berlin", "hamburg", "muenchen", "duesseldorf", "rheinmain", "dresden-leipzig"]}
+RG = {"": ["kansai", "kanto", "kyushu", "hokuriku", "chubu", "setouchi"], "deutschland/": ["berlin", "hamburg", "muenchen", "rheinruhr", "rheinmain", "dresden-leipzig"]}
 TABS = ["map", "always", "week", "month", "year", "radar"]
 CONTRAST = """()=>{const L=c=>{const f=v=>(v/=255)<=.03928?v/12.92:((v+.055)/1.055)**2.4;return .2126*f(c[0])+.7152*f(c[1])+.0722*f(c[2])};
 const P=s=>(s.match(/[\\d.]+/g)||[]).map(Number);const out=new Set();
@@ -117,6 +117,8 @@ with sync_playwright() as p:
     ok(g.evaluate("KKtest.ALL.some(e=>e.id==='t-jp')"), "Neue events.json wird ohne Neubau übernommen"); ok("23.12.2026" in g.locator("#upd").inner_text(), "Zeile Stand folgt den neuen Daten", g.locator("#upd").inner_text()); c.close()
     g = page("?x=1"); ok(g.evaluate("KKtest.EV.length") > 20, "Eingebaute Fassung, wenn GitHub ausfällt"); g.context.close()
     c = br.new_context(); g = c.new_page(); g.route("**/raw.githubusercontent.com/**", lambda r: r.abort()); g.goto(f"{B}/site/?today=2027-02-10"); ok(g.locator("#stale").is_visible(), "Hinweis bei Daten älter als 21 Tage"); c.close()
+    g = page("deutschland/#map/duesseldorf"); z = g.evaluate("[...document.querySelectorAll('[data-rpl]')].map(e=>e.dataset.rpl)") if g.locator("[data-rpl]").count() else g.evaluate("KKtest.EV.filter(e=>e.reg==='rheinruhr').map(e=>e.city)")
+    ok(g.locator('[data-reg="rheinruhr"][aria-pressed="true"]').count() == 1, "Alter Link Düsseldorf öffnet Rhein-Ruhr"); ok({"Düsseldorf", "Köln", "Remscheid", "Essen", "Dortmund", "Neuss"} <= set(z), "Rhein-Ruhr zeigt alle gewünschten Städte", z); g.context.close()
     # 7 Leere Zustände
     g = page("deutschland/#map/hamburg", 390, 844); g.select_option('[data-f="cat"]', index=1); g.click('[data-t="major"]'); ok(g.locator(".empty").count() == 1 or g.locator(".it").count() > 0, "Leerer Zustand mit Ausweg"); g.context.close()
     # 8 Sprachen: kein Deutsch in EN/JA-Oberfläche
