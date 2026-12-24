@@ -15,6 +15,16 @@ GitHub: data/events.json ──(push auf main)──► raw.githubusercontent.co
 GitHub Pages: docs/index.html lädt die Daten live (Fallback: eingebettete Kopie)
 ```
 
+## Suchmaschinen und KI-Suchen
+
+Der Kalender braucht JavaScript, viele Crawler führen das nicht aus. `shared/lesbar.py` schreibt deshalb alle Termine zusätzlich als HTML:
+
+- unsichtbar für Besucher in `docs/index.html` und `docs/deutschland/index.html`, der Kalender ersetzt die Liste beim Start,
+- als Listenseiten je Sprache, Region und Monat, zum Beispiel `/deutschland/termine/berlin/`, `/en/january/`, `/ja/kansai/`, mit strukturierten Daten (Schema.org `Event`, nur bestätigte Termine),
+- dazu `sitemap.xml` und `robots.txt`.
+
+`.github/workflows/seiten.yml` baut das täglich und nach jeder Änderung an `data/events.json` oder `shared/` neu, prüft es mit `shared/test_lesbar.py` und veröffentlicht nur bei `OK`. Von Hand starten: Actions > seiten > Run workflow.
+
 ## Ordner
 
 | Pfad | Inhalt |
@@ -42,5 +52,6 @@ python3 scripts/validate.py --today 2026-12-15
 python3 scripts/coverage.py --due --today 2026-12-15
 python3 shared/build.py --de ../koyomi-events/data/events.json
 python3 shared/test.py --de ../koyomi-events/data/events.json
+python3 shared/test_lesbar.py --de ../koyomi-events/data/events.json
 python3 -m http.server   # dann http://localhost:8000/docs/?today=2026-12-15
 ```

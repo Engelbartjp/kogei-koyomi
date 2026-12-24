@@ -6,6 +6,8 @@ Lauf: am 1. und 15. jedes Monats früh (Europe/Berlin).
 
 Die Seite entsteht zusammen mit dem Deutschland-Kalender (`docs/deutschland/index.html`, Daten aus `Engelbartjp/koyomi-events`) aus **einer** Vorlage in `shared/`. Reiter: Karte, Immer da, diese Woche, aktueller Monat, Jahr, Radar.
 
+Dazu gibt es eine **lesbare Fassung** für Suchmaschinen und KI-Suchen (`shared/lesbar.py`): alle Termine im HTML und Listenseiten je Sprache, Region und Monat (`docs/termine/`, `docs/deutschland/termine/`, `docs/en/`, `docs/ja/`), `sitemap.xml`, `robots.txt`. Du baust sie nicht selbst: `.github/workflows/seiten.yml` erledigt das täglich und nach jedem Push von `data/events.json`. Weil dabei Commits auf `main` entstehen, vor jedem Push `git pull --rebase` ausführen.
+
 **Reihenfolge bei knappem Webkontingent:** 1. Termine der nächsten 10 Wochen nachprüfen, 2. offene Punkte aus dem letzten Protokoll, 3. fällige Quellen und Neues, 4. Empfehlungen für vier Wochen, 5. prüfen, veröffentlichen, Bericht.
 
 ## Redaktion, Protokoll und Straßenkarte (seit 23.12.2026, gilt für jeden Lauf und jeden Nachlauf)
@@ -101,6 +103,7 @@ Gelöschte Einträge bleiben mit `none:<Grund>` in der Stammliste und werden wei
 | `scripts/coverage.py` | Quellen im Rhythmus geprüft, Stammliste aufgelöst, Protokoll vorhanden. Muss mit `OK` enden |
 | `shared/template.html`, `shared/config_*.json`, `shared/maps_*.json` | Gemeinsame Vorlage, Unterschiede je Land, Grenzen der Karten |
 | `shared/build.py`, `shared/test.py` | Bau beider Seiten und Browser-Prüfung (nur bei Änderungen an Aussehen, Regionen oder Karten) |
+| `shared/lesbar.py`, `shared/test_lesbar.py` | Lesbare Fassung für Suchmaschinen und KI-Suchen, Bau und Prüfung (läuft automatisch über `.github/workflows/seiten.yml`) |
 | `docs/index.html` | Fertige Seite mit Karte, über GitHub Pages ausgeliefert (Quelle: Branch main, Ordner /docs) |
 
 ## Erstaufbau (nur wenn das Repository leer ist)
@@ -270,7 +273,7 @@ Weil nur alle zwei Wochen ein Lauf stattfindet, legst Du die Empfehlungen für *
 3. **Veröffentlicht wird nur, wenn `validate.py` mit `OK` endet.** Sonst nichts pushen: Die letzte gute Fassung bleibt online, und Gerd bekommt den Grund im Bericht. Meldet nur `coverage.py` Lücken, weil das Webkontingent verbraucht ist, die geprüften Änderungen veröffentlichen und das Offene unter `## Offen` dokumentieren.
 
 ### 11. Veröffentlichen
-`meta.updated` (ISO-Zeit mit +01:00 oder +02:00, echte Uhrzeit aus `TZ=Europe/Berlin date -Iseconds`, nie in der Zukunft), `meta.updated_by` = "biweekly agent", `meta.next_update` = nächster 1. oder 15. Commit mit `data/events.json`, `data/sources.json`, `data/watchlist.json`, `data/runs/<heute>.md` und ggf. Archiv. Push auf `main`. Die Seiten in `docs/` nicht neu bauen; das geschieht nur bei Änderungen in `shared/` und erst nach `shared/test.py`.
+`meta.updated` (ISO-Zeit mit +01:00 oder +02:00, echte Uhrzeit aus `TZ=Europe/Berlin date -Iseconds`, nie in der Zukunft), `meta.updated_by` = "biweekly agent", `meta.next_update` = nächster 1. oder 15. Commit mit `data/events.json`, `data/sources.json`, `data/watchlist.json`, `data/runs/<heute>.md` und ggf. Archiv. Push auf `main`. Die Seiten in `docs/` nicht von Hand neu bauen, das macht `.github/workflows/seiten.yml`. Ausnahme: Änderungen in `shared/`, dann erst nach `shared/test.py` und `shared/test_lesbar.py`.
 
 ### 12. Protokoll-Vorlage `data/runs/YYYY-MM-DD.md`
 ```markdown

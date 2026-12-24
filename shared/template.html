@@ -6,6 +6,7 @@
 <title>__TITLE__</title>
 <meta name="description" content="__DESC__">
 __HEADLINKS__
+<script>document.documentElement.classList.add("js")</script>
 <style>
 /*__FONTS__*/
 :root{--paper:#dfd9cf;--card:#f3eee5;--ink:#1f1b18;--ink2:#514e47;--line:#b7aea2;--edge:#857b6e;--wash:#e9e2d6;--shu:#8d4a3a;--shu2:#733a2d;--soft:#eadbd1;--gold:#a96f45;--gold2:#7f4d20;--night:#2a2723;
@@ -182,6 +183,8 @@ details.mon summary:hover{background:var(--wash)}
 .legal span{font-size:13px;color:#c9c0b2}
 .legal :focus-visible{outline-color:#e2ab3f}
 noscript p{padding:20px;background:var(--card)}
+/* Lesbare Liste für Suchmaschinen und Browser ohne JavaScript, siehe shared/lesbar.py */
+.js #lesbar{display:none}#lesbar h2,#lesbar h3{font:400 24px/1.3 var(--serif);margin:26px 0 8px}#lesbar li{padding:4px 0}
 body.ja .logo small,body.ja .sitenav a{letter-spacing:.05em}
 @media(max-width:1000px){.top{flex-wrap:wrap}.sitenav{order:3;width:100%;margin:0;overflow-x:auto;scrollbar-width:none;gap:0 22px}.sitenav a{letter-spacing:.12em;white-space:nowrap}.lang{margin-left:auto}}
 @media(max-width:900px){.mg{grid-template-columns:minmax(0,1fr);gap:20px}.mapbox{position:static}.jump{display:flex;position:sticky;bottom:10px;margin:12px auto 0;background:var(--ink);color:#fff;border-color:var(--ink);max-width:100%;box-shadow:0 2px 10px rgba(31,27,24,.3)}.jump:hover{color:#fff}.map{max-height:none;max-width:620px;margin:0 auto}.three{grid-template-columns:minmax(0,1fr)}}
@@ -218,13 +221,13 @@ body.ja .logo small,body.ja .sitenav a{letter-spacing:.05em}
  <div class="intro"><h1><i lang="ja">暦</i>Koyomi</h1><nav class="sw" id="sw"></nav><p class="tl" id="tl"></p><button class="mk" id="mk" data-go="saved"></button></div>
  <div class="tabs" id="tabs" role="tablist"></div>
  <p class="stale" id="stale" hidden></p>
- <main class="panel" id="main" role="tabpanel" tabindex="-1"></main>
+ <main class="panel" id="main" role="tabpanel" tabindex="-1">__LESBAR__</main>
  <div id="nl"></div>
  <div class="upd" id="upd"></div>
 </div>
 <footer class="legal"><div class="wrap"><b>Craftkai.com</b><nav id="legal"></nav><span>© 2026 Craftkai</span></div></footer>
 <div class="toast" id="toast" role="status" hidden></div>
-<noscript><p>Dieser Kalender braucht JavaScript. This calendar needs JavaScript.</p></noscript>
+<noscript><p>Karte, Filter und Merkliste brauchen JavaScript. Alle Termine stehen oben als Liste. The map, filters and saved list need JavaScript. All dates are listed above.</p></noscript>
 <script>window.KK=/*__BUNDLE__*/null;</script>
 <script>
 (function(){
