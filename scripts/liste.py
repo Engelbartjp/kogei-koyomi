@@ -38,9 +38,10 @@ if a.herkunft:
     i, w = a.herkunft
     if i not in Z or w not in ("Agent", "Redaktion", "Besucher", "Partner"): sys.exit("FEHLER: unbekannte ID oder Herkunft (Agent, Redaktion, Besucher, Partner)")
     Z[i]["Gemeldet von"] = w
-on = {e["id"]: e for e in D["events"]}
+on = {e["id"]: e for e in D["events"]}; archiv = {e["id"]: e for p in sorted((R / "data/archive").glob("20*.json")) for e in json.loads(p.read_text(encoding="utf-8")).get("events", []) if e["id"] not in on and e.get("start")}
+for e in archiv.values(): nimm(e, e.get("last_checked") or e["start"])   # letzter Stand aus dem Archiv, auch bei Absagen
 for i, z in Z.items():
-    e = on.get(i); z["Status"] = "ausgeblendet" if i in aus else "abgesagt" if e and e.get("status") == "cancelled" else "vergangen" if (z["Ende"] or z["Beginn"]) < tag else "entfernt" if not e else "vorläufig" if e.get("date_status") not in (None, "confirmed") else "im Kalender"
+    e = on.get(i) or archiv.get(i); z["Status"] = "ausgeblendet" if i in aus else "abgesagt" if e and e.get("status") == "cancelled" else "vergangen" if (z["Ende"] or z["Beginn"]) < tag else "entfernt" if not e else "vorläufig" if e.get("date_status") not in (None, "confirmed") else "im Kalender"
 with F.open("w", encoding="utf-8", newline="") as f:
     w = csv.DictWriter(f, SP, lineterminator="\n"); w.writeheader(); w.writerows(sorted(Z.values(), key=lambda z: (z["Beginn"], z["ID"])))
 n = {}; [n.__setitem__(z["Status"], n.get(z["Status"], 0) + 1) for z in Z.values()]; print(len(Z), "Termine:", ", ".join(f"{v} {k}" for k, v in sorted(n.items()))); print("OK")

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prüft Straßenkarte, „Was ist neu“ und „Termin melden“ im echten Browser, ohne Internet (Kartenbilder sind gesperrt, die Orte müssen trotzdem erscheinen).
+"""Prüft Straßenkarte, „Was ist neu“, „Vergangene und abgesagte Termine“ und „Termin melden“ im echten Browser, ohne Internet (Kartenbilder sind gesperrt, die Orte müssen trotzdem erscheinen).
 
     python3 shared/test_seiten.py --de <Ordner koyomi-events> [--bilder <Ordner>]
 """
@@ -11,7 +11,9 @@ class H(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *x): pass
 srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(H, directory=str(ROOT / "docs"))); threading.Thread(target=srv.serve_forever, daemon=True).start(); B = f"http://127.0.0.1:{srv.server_port}/"
 def raw(r):
-    u = r.request.url.split("?")[0]; p = (pathlib.Path(a.de) if "koyomi-events" in u else ROOT) / u.split("/main/")[1]; r.fulfill(body=p.read_text(encoding="utf-8"), content_type="application/json", headers={"Access-Control-Allow-Origin": "*"})
+    u = r.request.url.split("?")[0]; p = (pathlib.Path(a.de) if "koyomi-events" in u else ROOT) / u.split("/main/")[1]
+    if not p.exists(): r.fulfill(status=404, headers={"Access-Control-Allow-Origin": "*"}); return
+    r.fulfill(body=p.read_text(encoding="utf-8"), content_type="application/json", headers={"Access-Control-Allow-Origin": "*"})
 STIL = json.dumps({"version": 8, "sources": {}, "layers": [{"id": "b", "type": "background", "paint": {"background-color": "#e9e2d6"}}]})
 with sync_playwright() as p:
     br = p.chromium.launch(args=["--use-gl=swiftshader", "--enable-webgl", "--ignore-gpu-blocklist"])
@@ -27,6 +29,11 @@ with sync_playwright() as p:
                 if a.bilder and l == "de": g.screenshot(path=f"{a.bilder}/sk-{land}-{w}-ort.png")
                 g.goto(f"{B}neu/?land={land}&lang={l}"); g.wait_for_selector("#o li"); ok(g.evaluate("document.documentElement.scrollWidth<=innerWidth"), f"{land} {l} {w}: Was ist neu, {g.locator('#o li').count()} Einträge")
                 if a.bilder and l == "de": g.screenshot(path=f"{a.bilder}/neu-{land}-{w}.png")
+                g.goto(f"{B}archiv/?land={land}&lang={l}&today=2027-02-15"); g.wait_for_selector("#o li")
+                while g.locator("#mo").count(): g.click("#mo")
+                E = {e["id"]: e for f in [*sorted(((pathlib.Path(a.de) if land == "de" else ROOT) / "data/archive").glob("20*.json")), (pathlib.Path(a.de) if land == "de" else ROOT) / "data/events.json"] for e in json.loads(f.read_text())["events"]}
+                soll = sum(1 for e in E.values() if e.get("status") == "cancelled" or (e.get("end") or e["start"]) < "2027-02-15"); ok(g.locator("#o li").count() == soll and g.evaluate("document.documentElement.scrollWidth<=innerWidth"), f"{land} {l} {w}: Vergangene und abgesagte, {soll} Einträge", g.locator("#o li").count())
+                if a.bilder and l == "de": g.goto(f"{B}archiv/?land={land}&lang={l}"); g.wait_for_selector("#o li"); g.screenshot(path=f"{a.bilder}/archiv-{land}-{w}.png")
                 g.goto(f"{B}melden/?land={land}&lang={l}"); g.click("#f .p"); leer = g.locator("#err").is_visible(); [g.fill("#" + k, v) for k, v in dict(titel="Test", beginn="2027-05-01", stadt="Kassel", link="https://example.org/a").items()]; g.click("#f .p"); g.wait_for_timeout(150)
                 ok(leer and "https://example.org/a" in g.input_value("#tx") and g.evaluate("document.documentElement.scrollWidth<=innerWidth"), f"{land} {l} {w}: Termin melden")
                 ok(not er, "keine Skriptfehler", er); c.close()

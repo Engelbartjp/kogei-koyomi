@@ -2,6 +2,12 @@
 
 Automatisch erzeugt von scripts/protokoll.py, neueste zuerst. Nicht von Hand ändern.
 
+## 2026-12-25 00:40 · Claude
+
+Liste vergangener und abgesagter Termine
+
+- Seite: Neue Seite „Vergangene und abgesagte Termine“, klein verlinkt am Seitenende
+
 ## 2026-12-23 00:50 · Claude
 
 Gesamtliste mit Quellen und Meldeformular für Besucher

@@ -24,7 +24,7 @@ class P(HTMLParser):
         if s.off and s.off[1] == "application/ld+json": s.ld.append(json.loads(d))
         elif not s.off: s.t.append(d)
 D = {"de": json.load(open(a.de)), "jp": json.load(open(ROOT / "data/events.json"))}
-G = {f.relative_to(DOCS).parent.as_posix().replace(".", "", 1): P(f) for f in DOCS.rglob("index.html") if f.relative_to(DOCS).parts[0] not in ("melden", "neu", "strassenkarte")}
+G = {f.relative_to(DOCS).parent.as_posix().replace(".", "", 1): P(f) for f in DOCS.rglob("index.html") if f.relative_to(DOCS).parts[0] not in ("archiv", "melden", "neu", "strassenkarte")}
 G = {(k + "/" if k else ""): v for k, v in G.items()}; LIST = {k: v for k, v in G.items() if k not in ("", "deutschland/")}
 HOME = {"jp": {"de": "termine/", "en": "en/", "ja": "ja/"}, "de": {"de": "deutschland/termine/", "en": "en/germany/", "ja": "ja/germany/"}}
 sq = lambda s: re.sub(r"\s+", " ", s).strip()

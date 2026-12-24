@@ -2,6 +2,14 @@
  "stand": "b6f1b05ceb4cf45afe68693615c121a14dce6428",
  "eintraege": [
   {
+   "zeit": "2026-12-25T00:40",
+   "wer": "Claude",
+   "grund": "Liste vergangener und abgesagter Termine",
+   "seite": [
+    "Neue Seite „Vergangene und abgesagte Termine“, klein verlinkt am Seitenende"
+   ]
+  },
+  {
    "zeit": "2026-12-23T00:50",
    "wer": "Claude",
    "grund": "Gesamtliste mit Quellen und Meldeformular für Besucher",
