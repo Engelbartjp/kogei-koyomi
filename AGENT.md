@@ -34,7 +34,7 @@ python3 scripts/liste.py                # Gesamtliste mit Quelle, data/alle_term
 python3 scripts/validate.py
 ```
 
-`data/alle_termine.csv` enthält jeden Termin, der je im Kalender stand, mit Quelle. Nichts daraus löschen, nicht von Hand ändern. Keine Namen oder Adressen von Einsendern. Besucher melden Termine über `calendar.craftkai.com/melden/` per E-Mail an Gerd; erst wenn er sie in der Redaktion einreicht, sind sie für einen Lauf bestimmt.
+`data/alle_termine.csv` enthält jeden Termin, der je im Kalender stand, mit Quelle. Nichts daraus löschen, nicht von Hand ändern. Keine Namen oder Adressen von Einsendern. Besucher melden Termine über `calendar.craftkai.com/melden/`. Das Formular schickt sie direkt an support@craftkai.com (Google Apps Script, Quelltext in `shared/meldung/Code.gs`, in Tests nie echt senden); erst wenn er sie in der Redaktion einreicht, sind sie für einen Lauf bestimmt.
 
 `validate.py` endet nur mit OK, wenn alle Eingriffe angewendet und alle Änderungen im Protokoll stehen. `data/aenderungen.json` und `AENDERUNGEN.md` nie von Hand ändern. Bei Eingaben von Gerd `--wer Gerd` in einem eigenen Commit.
 

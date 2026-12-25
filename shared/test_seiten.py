@@ -3,7 +3,7 @@
 
     python3 shared/test_seiten.py --de <Ordner koyomi-events> [--bilder <Ordner>]
 """
-import argparse, functools, http.server, json, pathlib, sys, threading
+import argparse, functools, http.server, json, pathlib, sys, threading, urllib.parse
 from playwright.sync_api import sync_playwright
 ROOT = pathlib.Path(__file__).resolve().parent.parent; ap = argparse.ArgumentParser(); ap.add_argument("--de", required=True); ap.add_argument("--bilder"); a = ap.parse_args(); bad = []
 def ok(c, t, i=""): print("OK    " if c else "FEHLER", t, "" if c else i); c or bad.append(t)
@@ -34,8 +34,9 @@ with sync_playwright() as p:
                 E = {e["id"]: e for f in [*sorted(((pathlib.Path(a.de) if land == "de" else ROOT) / "data/archive").glob("20*.json")), (pathlib.Path(a.de) if land == "de" else ROOT) / "data/events.json"] for e in json.loads(f.read_text())["events"]}
                 soll = sum(1 for e in E.values() if e.get("status") == "cancelled" or (e.get("end") or e["start"]) < "2027-02-15"); ok(g.locator("#o li").count() == soll and g.evaluate("document.documentElement.scrollWidth<=innerWidth"), f"{land} {l} {w}: Vergangene und abgesagte, {soll} Einträge", g.locator("#o li").count())
                 if a.bilder and l == "de": g.goto(f"{B}archiv/?land={land}&lang={l}"); g.wait_for_selector("#o li"); g.screenshot(path=f"{a.bilder}/archiv-{land}-{w}.png")
-                g.goto(f"{B}melden/?land={land}&lang={l}"); g.click("#f .p"); leer = g.locator("#err").is_visible(); [g.fill("#" + k, v) for k, v in dict(titel="Test", beginn="2027-05-01", stadt="Kassel", link="https://example.org/a").items()]; g.click("#f .p"); g.wait_for_timeout(150)
-                ok(leer and "https://example.org/a" in g.input_value("#tx") and g.evaluate("document.documentElement.scrollWidth<=innerWidth"), f"{land} {l} {w}: Termin melden")
+                post = []; gut = [False]; c.route("**/script.google.com/**", lambda r: (post.append(dict(urllib.parse.parse_qsl(r.request.post_data or ""))), r.fulfill(body=json.dumps({"ok": gut[0]}), content_type="application/json", headers={"Access-Control-Allow-Origin": "*"})))   # nie echt senden
+                g.goto(f"{B}melden/?land={land}&lang={l}"); g.click("#f .p"); leer = g.locator("#err").is_visible() and not post; [g.fill("#" + k, v) for k, v in dict(titel="Test", beginn="2027-05-01", stadt="Kassel", link="https://example.org/a").items()]; g.click("#f .p"); g.wait_for_selector("#tx"); notfall = "https://example.org/a" in g.input_value("#tx")
+                gut[0] = True; g.click("#f .p"); g.wait_for_selector("#ne"); ok(leer and notfall and len(post) == 2 and post[1]["link"] == "https://example.org/a" and post[1]["land"] == land and post[1]["sprache"] == l and "zeit" in post[1] and g.evaluate("document.documentElement.scrollWidth<=innerWidth"), f"{land} {l} {w}: Termin melden", post)
                 ok(not er, "keine Skriptfehler", er); c.close()
     PNG = __import__("base64").b64decode("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mN88eLFfwAJcAPYbcVgfwAAAABJRU5ErkJggg==")
     for land in ("de", "jp"):   # Ersatzkarte ohne WebGL
