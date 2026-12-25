@@ -1,6 +1,92 @@
 {
- "stand": "b6f1b05ceb4cf45afe68693615c121a14dce6428",
+ "stand": "6262a64951f62fc68d409a8dac59b956d1db1efe",
  "eintraege": [
+  {
+   "zeit": "2026-12-25T03:51",
+   "wer": "Claude",
+   "grund": "Auf Wunsch von Gerd: Volksfeste und die großen Feuerwerke des Sommers gehören jetzt dazu",
+   "neu": [
+    {
+     "id": "hakata-yamakasa-2027",
+     "titel": {
+      "ja": "博多祇園山笠",
+      "de": "Hakata Gion Yamakasa",
+      "en": "Hakata Gion Yamakasa"
+     },
+     "start": "2027-07-01",
+     "ende": "2027-07-15",
+     "ort": "Fukuoka",
+     "url": "https://www.hakatayamakasa.com/"
+    },
+    {
+     "id": "aomori-nebuta-2027",
+     "titel": {
+      "ja": "青森ねぶた祭",
+      "de": "Nebuta Aomori",
+      "en": "Aomori Nebuta"
+     },
+     "start": "2027-08-02",
+     "ende": "2027-08-07",
+     "ort": "Aomori",
+     "url": "https://www.nebuta.jp/"
+    },
+    {
+     "id": "nagaoka-hanabi-2027",
+     "titel": {
+      "ja": "長岡まつり大花火大会",
+      "de": "Großes Feuerwerk von Nagaoka",
+      "en": "Nagaoka Fireworks"
+     },
+     "start": "2027-08-02",
+     "ende": "2027-08-03",
+     "ort": "Nagaoka",
+     "url": "https://nagaokamatsuri.com/"
+    },
+    {
+     "id": "suwako-hanabi-2027",
+     "titel": {
+      "ja": "諏訪湖祭湖上花火大会",
+      "de": "Feuerwerk auf dem Suwa-See",
+      "en": "Lake Suwa Fireworks"
+     },
+     "start": "2027-08-15",
+     "ende": "2027-08-15",
+     "ort": "Suwa",
+     "url": "https://suwako-hanabi.com/kojyou/"
+    },
+    {
+     "id": "kumano-hanabi-2027",
+     "titel": {
+      "ja": "熊野大花火大会",
+      "de": "Großes Feuerwerk von Kumano",
+      "en": "Kumano Fireworks"
+     },
+     "start": "2027-08-17",
+     "ende": "2027-08-17",
+     "ort": "Kumano",
+     "url": "https://www.kankomie.or.jp/event/detail_5207.html"
+    },
+    {
+     "id": "omagari-hanabi-2027",
+     "titel": {
+      "ja": "第99回 全国花火競技大会「大曲の花火」",
+      "de": "Ōmagari: Wettbewerb der Feuerwerksmeister",
+      "en": "Ōmagari: National Fireworks Competition"
+     },
+     "start": "2027-08-28",
+     "ende": "2027-08-28",
+     "ort": "Daisen",
+     "url": "https://www.city.daisen.lg.jp/archive/contents-10406"
+    }
+   ],
+   "radar": {
+    "neu": 5,
+    "weg": 0
+   },
+   "seite": [
+    "Neuer Filter nach Thema, zum Beispiel Volksfest oder Feuerwerk"
+   ]
+  },
   {
    "zeit": "2026-12-25T00:40",
    "wer": "Claude",

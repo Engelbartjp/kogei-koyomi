@@ -14,11 +14,12 @@ from datetime import date, timedelta
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DASHES = re.compile("[–—―]")
-TYPES = {"pottery_fair", "open_factory", "craft_fair", "market", "festival", "ritual",
+TYPES = {"pottery_fair", "open_factory", "craft_fair", "market", "festival", "fireworks", "ritual",
          "exhibition", "department_store", "trade_fair", "design_week", "workshop_day"}
 CRAFTS = {"keramik", "porzellan", "lack", "holz", "zimmerei", "bambus", "klingen", "metall",
           "textil", "papier", "glas", "puppen", "kalligrafie_werkzeug", "stein", "leder",
           "mingei", "kogei_kunst", "sonstiges"}
+OHNE_HANDWERK = {"festival", "fireworks"}   # Volksfeste und Feuerwerke dürfen ohne Gewerk stehen (AGENT.md, seit 25.12.2026)
 DATE_STATUS = {"confirmed", "tentative", "month", "season"}
 SCALES = {"major", "medium", "small"}
 ENGLISH = {"yes", "partly", "no", "unknown"}
@@ -109,10 +110,13 @@ def main():
         if ev.get("type") not in TYPES:
             errors.append(f"{eid}: bad type {ev.get('type')}")
         cr = ev.get("crafts") or []
-        if not cr or any(c not in CRAFTS for c in cr):
+        frei = ev.get("type") in OHNE_HANDWERK
+        if not cr and not frei or any(c not in CRAFTS for c in cr):
             errors.append(f"{eid}: crafts must be non-empty and from the fixed list")
-        if ev.get("kogei") not in (1, 2, 3):
-            errors.append(f"{eid}: kogei must be 1, 2 or 3")
+        if ev.get("kogei") not in ((0, 1, 2, 3) if frei else (1, 2, 3)):
+            errors.append(f"{eid}: kogei must be 1, 2 or 3 (0 only for festival and fireworks)")
+        if (ev.get("kogei") == 0) != (not cr):
+            errors.append(f"{eid}: kogei 0 and empty crafts belong together")
         if ev.get("scale") not in SCALES:
             errors.append(f"{eid}: bad scale")
         if ev.get("english") not in ENGLISH:

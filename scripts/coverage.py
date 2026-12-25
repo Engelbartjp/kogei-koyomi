@@ -20,7 +20,7 @@ from datetime import date, timedelta
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CADENCE_DAYS = {"biweekly": 15, "monthly": 31, "quarterly": 92}
 SOURCE_STATUS = {"new_found", "no_new", "unreachable", "moved"}
-KINDS = {"pottery_fair", "open_factory", "craft_fair", "market", "festival", "ritual", "department_store",
+KINDS = {"pottery_fair", "open_factory", "craft_fair", "market", "festival", "fireworks", "ritual", "department_store",
          "exhibition", "trade_fair", "design_week", "social", "sonstiges"}
 ITEM_STATUS = re.compile(r"^(event|radar|recurring):[a-z0-9][a-z0-9-]*$|^none:.+$|^open$")
 WATCH_DAYS = 20

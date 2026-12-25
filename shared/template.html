@@ -639,7 +639,10 @@ document.addEventListener("click",function(ev){
 });
 document.addEventListener("keydown",function(ev){if(ev.key==="Tab"||ev.key.indexOf("Arrow")===0||ev.key==="Enter"||ev.key===" "||ev.key==="Escape")document.documentElement.dataset.kb=1;},true);
 document.addEventListener("pointerdown",function(){delete document.documentElement.dataset.kb;},true);
-document.addEventListener("change",function(ev){if(ev.target.id==="wh"){S.when=ev.target.value;S.sel=S.open=null;S.grp={};keepFocus(render);hash();return;}var k=ev.target.dataset&&ev.target.dataset.f;if(k){S.f[k]=ev.target.value;S.lim=40;S.sel=null;keepFocus(render);}});
+document.addEventListener("change",function(ev){if(ev.target.id==="wh"){S.when=ev.target.value;S.sel=S.open=null;S.grp={};keepFocus(render);hash();return;}var k=ev.target.dataset&&ev.target.dataset.f;if(k){S.f[k]=ev.target.value;S.lim=40;S.sel=null;
+ /* Karte: Treffer nur außerhalb des Zeitraums (zum Beispiel Sommerfeuerwerke im Winter), dann alle Termine zeigen */
+ if(S.tab==="map"&&S.when!=="all"&&S.f[k]){var hit=MEV.filter(function(e){return pass(e,true)&&(!S.reg||e.reg===S.reg);});if(hit.length&&!hit.some(inT)){S.when="all";keepFocus(render);hash();return;}}
+ keepFocus(render);}});
 document.addEventListener("toggle",function(ev){var k=ev.target.dataset&&ev.target.dataset.mon;if(k){S.mon=S.mon||{};S.mon[k]=ev.target.open;}},true);
 document.addEventListener("keydown",function(ev){
  var e=document.activeElement;if(e&&e.dataset&&e.dataset.pl!=null&&(ev.key==="Enter"||ev.key===" ")){ev.preventDefault();var pl=e.dataset.pl,kz=e.dataset.ks;keepFocus(function(){pickPlace(pl,null,kz);});return;}

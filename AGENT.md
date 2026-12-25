@@ -53,9 +53,9 @@ Der Hauptlauf ist am 1. und 15., der Nachlauf am 8. und 22.. Beide haben je höc
 
 ## Der Anspruch
 
-KŌGEI-KOYOMI ist das Gegenstück zu KOYOMI, nur in Japan: ein **vollständiges Kompendium aller öffentlichen Veranstaltungen in Japan, bei denen Handwerk im Mittelpunkt steht**, kuratiert für **erlebnisorientierte Deutsche**, die nach Japan reisen oder eine Reise planen.
+KŌGEI-KOYOMI ist das Gegenstück zu KOYOMI, nur in Japan: ein **vollständiges Kompendium aller öffentlichen Veranstaltungen in Japan, bei denen Handwerk im Mittelpunkt steht**, dazu Volksfeste und die großen Feuerwerke des Sommers (seit 25.12.2026, von Gerd entschieden), kuratiert für **erlebnisorientierte Deutsche**, die nach Japan reisen oder eine Reise planen.
 
-Das Stichwort ist **Handwerk**. Der Leser will nicht den zehnten Tempel sehen, sondern dabei sein, wenn in Mashiko 500 Töpfer ihre Stände aufbauen, wenn in Tsubame-Sanjō die Schmieden ihre Tore öffnen, wenn in Takayama die geschnitzten Festwagen durch die Altstadt rollen oder wenn in einem Kaufhaus in Nihonbashi ein Lackmeister aus Wajima vorführt.
+Das Stichwort bleibt **Handwerk**. Volksfeste und Feuerwerke kommen dazu, weil Reisende sie erleben wollen; sie verdrängen das Handwerk nicht. Der Leser will nicht den zehnten Tempel sehen, sondern dabei sein, wenn in Mashiko 500 Töpfer ihre Stände aufbauen, wenn in Tsubame-Sanjō die Schmieden ihre Tore öffnen, wenn in Takayama die geschnitzten Festwagen durch die Altstadt rollen oder wenn in einem Kaufhaus in Nihonbashi ein Lackmeister aus Wajima vorführt.
 
 **Der Mehrwert ist das, was Deutschen sonst durch die Finger rutscht:** Veranstaltungen, die nur auf Japanisch angekündigt werden, in Kleinstädten stattfinden, nur zwei Tage dauern oder keine englische Webseite haben. Große Klassiker (Gion Matsuri, Takayama Matsuri) gehören dazu, aber der Kalender lebt von den Funden, die in keinem deutschen Reiseführer stehen.
 
@@ -80,7 +80,7 @@ Deutsche planen Japanreisen meist 3 bis 9 Monate im Voraus. Deshalb:
 Ins Radar kommt nur, was **alle** Regeln erfüllt. `scripts/validate.py` prüft Regel 2 und 3, `scripts/coverage.py` meldet Regel 5.
 
 1. **Wiederkehrend:** Es fand 2025 oder später statt und wird wieder erwartet. Einmalige Konzerte und Auftritte gehören nicht hinein.
-2. **Klarer Bezug:** Handwerk ist zu sehen oder zu kaufen. Volksfeste nur, wenn das Handwerk selbst im Mittelpunkt steht, zum Beispiel die Festwagen des Gion Matsuri. Kein Hobbymarkt, keine reine Kunst- oder Designmesse.
+2. **Klarer Bezug:** Handwerk ist zu sehen oder zu kaufen, oder es ist ein Volksfest oder ein großes Sommerfeuerwerk (seit 25.12.2026 auch ohne Handwerk). Kein Hobbymarkt, keine reine Kunst- oder Designmesse.
 3. **Gute Quelle:** Veranstalter, Stadt, Spielort, Tourismusverband oder amtliche Stelle. Keine Portale.
 4. **Kein Datum genannt:** Nennt irgendwer ein Datum, prüfst Du es beim Veranstalter. Bestätigt: in den Kalender. Nicht bestätigt: Datum nicht in den sichtbaren Text schreiben.
 5. **Verfall:** Vier Wochen vor dem üblichen Monat noch nichts angekündigt: Eintrag löschen. Die Seite blendet ihn ab diesem Tag selbst aus.
@@ -123,13 +123,15 @@ Aufnehmen, wenn die Veranstaltung **in Japan** stattfindet, **öffentlich zugän
 - **Handwerk ist das Thema:** Ausstellung, Verkaufsausstellung, Vorführung (実演), Wettbewerb, Werkstattöffnung, Handwerkermarkt, Keramikmarkt, Messe.
 - **Ein Fest, das vom Handwerk lebt:** Festwagen mit Schnitzerei, Lack und Metallarbeit (Takayama, Chichibu, Karatsu Kunchi, Nagahama), Papier- und Lichtkunst (Nebuta, Minoer Lichtkunst), Feste in Handwerksorten, die vom örtlichen Gewerk geprägt sind.
 - **Ein Handwerker-Ritual:** 針供養 (Nadelgedenken), ふいご祭り (Blasebalgfest der Schmiede, 8. November), 包丁供養, 筆供養, 人形供養, Neujahrs-Rituale der Schmiede und Zimmerleute (手斧始め, 鍛錬始め), 釿始め.
+- **Volksfeste** (`type: festival`), auch ohne Handwerksbezug (seit 25.12.2026): traditionelle Feste (祭り), für die sich eine Reise lohnt und die Besucher von außerhalb willkommen heißen. Keine Stadtteil- und Vereinsfeste, keine reinen Imbiss- oder Einkaufsveranstaltungen.
+- **Große Feuerwerke des Sommers** (`type: fireworks`, seit 25.12.2026): 花火大会 von Juni bis September mit überregionaler Bedeutung, höchstens die zwei bis drei wichtigsten je Präfektur. Gehört ein Feuerwerk zu einem Volksfest (zum Beispiel Nebuta Aomori), nur ein Eintrag als `festival`, das Feuerwerk steht im Text.
 - **Mitmachen ist möglich:** Aktionstage mit offenen Werkstätten, Workshops im Rahmen eines Fests oder Markts. Normale Dauerangebote von Werkstätten (täglich buchbar) sind kein Event; sie gehören höchstens nach `recurring`, wenn sie einen festen Rhythmus haben.
 
 **Gewerke** (feste Liste für das Feld `crafts`): `keramik`, `porzellan`, `lack`, `holz`, `zimmerei`, `bambus`, `klingen` (Messer, Schwerter), `metall` (Guss, Kupfer, Zinn, Eisen), `textil` (Weben, Färben, Indigo, Kimono), `papier` (Washi), `glas`, `puppen`, `kalligrafie_werkzeug` (Pinsel, Tusche), `stein`, `leder`, `mingei` (Volkskunst allgemein), `kogei_kunst` (zeitgenössisches Kunsthandwerk), `sonstiges`.
 
-**Nicht aufnehmen:** reine Online-Veranstaltungen, allgemeine Flohmärkte ohne Handwerksschwerpunkt, Feste ohne Handwerksbezug (reine Feuerwerke, Tanzfeste ohne Handwerk), Großkaufhaus-Ausverkäufe ohne Handwerker vor Ort, geschlossene Fachveranstaltungen ohne Zugang für Besucher. Fachmessen nur aufnehmen, wenn Besucher mit Registrierung hineinkommen oder ein Publikumstag existiert (sonst ins Protokoll als B2B-Hinweis für Craftkai).
+**Nicht aufnehmen:** reine Online-Veranstaltungen, allgemeine Flohmärkte ohne Handwerksschwerpunkt, kleine Orts- und Vereinsfeste, kleine Feuerwerke ohne überregionale Bedeutung, Großkaufhaus-Ausverkäufe ohne Handwerker vor Ort, geschlossene Fachveranstaltungen ohne Zugang für Besucher. Fachmessen nur aufnehmen, wenn Besucher mit Registrierung hineinkommen oder ein Publikumstag existiert (sonst ins Protokoll als B2B-Hinweis für Craftkai).
 
-Im Zweifel: **aufnehmen** mit `kogei: 1` und den Fall im Protokoll notieren.
+Im Zweifel: **aufnehmen** mit `kogei: 1` und den Fall im Protokoll notieren. Volksfeste und Feuerwerke ohne Handwerk: `kogei: 0` und `crafts: []`. In `practical` immer nennen: Tickets oder kostenpflichtige Plätze, Verhalten bei Regen und Sturm, Gedränge.
 
 ## Ablauf
 
@@ -171,8 +173,10 @@ Der klassische Geheimtipp: Werkstätten, die sonst geschlossen sind, öffnen ein
 #### Block D: Handwerker- und Kunsthandwerksmärkte (クラフトフェア, 手づくり市)
 Große Craft-Fairs und regelmäßige Märkte in Tempeln und Schreinen. Suche: `クラフトフェア <Jahr>`, `手づくり市 <Monat>`, `手作り市 寺 神社`, `工芸 マルシェ`, `骨董市 工芸`, `民藝 市`, `クラフト市 出展者`.
 
-#### Block E: Feste und Rituale mit Handwerksbezug
+#### Block E: Volksfeste, Feuerwerke und Rituale
 Festwagen-Feste (山車, 曳山, 屋台, だんじり, くんち), Lichtfeste aus Papier, Feste in Handwerksorten, Handwerker-Rituale. Suche: `曳山 祭り <Monat>`, `屋台 彫刻 祭り`, `山車 漆 祭り`, `針供養 <Jahr>`, `ふいご祭り`, `鞴祭`, `包丁供養`, `刃物まつり <Jahr>`, `和紙 祭り`, `<Handwerksort> 祭り <Jahr>`.
+
+**Volksfeste und Sommerfeuerwerke (Quelle `hanabi-suche`):** `花火大会 <Jahr> 開催日 公式`, `花火大会 <Präfektur> 日程 <Jahr>`, `夏祭り <Jahr> 日程 公式`, `祭り <Präfektur> <Monat>`. Viele Termine werden erst zwischen Januar und Mai veröffentlicht, dann gezielt nachsehen. Feuerwerksportale (Walkerplus, Jorudan, Weathernews) sind Hinweise, als Beleg zählt der Veranstalter, die Stadt oder der Tourismusverband.
 
 #### Block F: Ausstellungen, Museen und Kaufhäuser
 Museen mit Handwerksschwerpunkt (日本民藝館, 国立工芸館, 東京国立近代美術館, 京都国立近代美術館, 金沢21世紀美術館, 大阪日本民芸館, 河井寛次郎記念館, 益子陶芸美術館, 岐阜県現代陶芸美術館, 九州陶磁文化館, 茨城県陶芸美術館). **Kaufhaus-Veranstaltungen** mit Handwerkern vor Ort (三越日本橋, 高島屋, 松屋銀座, 伊勢丹, 大丸, 阪急うめだ, 名鉄, 天満屋 usw.): Suche `<Kaufhaus> 伝統工芸 催事`, `職人展`, `実演販売 伝統工芸`, `日本の職人展`, `全国伝統工芸品 展`. Galerien für Kunsthandwerk: Tokyo Art Beat Kategorie Kunsthandwerk.
@@ -372,8 +376,8 @@ Kurz, Deutsch, Du-Anrede (Du, Dir, Dein großgeschrieben), keine Gedankenstriche
 }
 ```
 
-- `type`: `pottery_fair`, `open_factory`, `craft_fair`, `market`, `festival`, `ritual`, `exhibition`, `department_store`, `trade_fair`, `design_week`, `workshop_day`.
-- `kogei`: 3 = Handwerk ist das Thema, 2 = deutlicher Handwerksanteil, 1 = Handwerk kommt vor.
+- `type`: `pottery_fair`, `open_factory`, `craft_fair`, `market`, `festival` (auf der Seite „Volksfest“), `fireworks` („Feuerwerk“), `ritual`, `exhibition`, `department_store`, `trade_fair`, `design_week`, `workshop_day`.
+- `kogei`: 3 = Handwerk ist das Thema, 2 = deutlicher Handwerksanteil, 1 = Handwerk kommt vor, 0 = kein Handwerk (nur bei `festival` und `fireworks`, dann `crafts: []`).
 - `scale`: `major`, `medium`, `small`.
 - `id`: kebab-case in Romaji, mit Jahr bei wiederkehrenden Events.
 - Alle Textfelder für die Seite immer `{ "ja": ..., "de": ..., "en": ... }`. Japanisch natürlich und knapp wie ein japanisches Reisemagazin, Deutsch lebendig, konkret, ohne Werbesprech, Englisch klar und natürlich für internationale Reisende (britische Schreibweise, Daten wie „2 to 5 May“, Uhrzeiten wie „9:00 to 17:00“). Die Seite hat drei Reiter: DE, EN und 日本語. Craftkai immer so geschrieben.
@@ -385,6 +389,7 @@ Kurz, Deutsch, Du-Anrede (Du, Dir, Dein großgeschrieben), keine Gedankenstriche
 - Eine Vorlage für beide Länder. Unterschiede nur in `shared/config_de.json` und `shared/config_jp.json`. Keine zweite Kopie anlegen.
 - Bauen: `python3 shared/build.py --de <koyomi-events>/data/events.json`. Prüfen: `python3 shared/test.py --de <koyomi-events>/data/events.json` muss mit `OK` enden.
 - Eigene SVG-Karten, keine externen Kartendienste. Quellen und Lizenzen der Grenzen stehen unter jeder Karte und in `shared/geo/build_maps.py`.
+- Filter für Japan: Region, Thema (`type`, seit 25.12.2026), Gewerk, Mitmachen, Geheimtipp. Ein Thema erscheint in der Auswahl, sobald es dazu einen Eintrag gibt. Neue `type`-Werte brauchen Namen und Farbe in `shared/config_jp.json` und einen Eintrag in `scripts/validate.py`.
 - Parameter: `?lang=de|en|ja`, `?today=YYYY-MM-DD` (Test), Direktlinks wie `#map/kansai`, `#week`, `#radar`.
 
 ## Was `validate.py` mindestens prüft

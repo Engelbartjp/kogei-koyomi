@@ -3,7 +3,7 @@
 
     python3 shared/test.py --de <koyomi-events/data/events.json>
 """
-import argparse, functools, http.server, json, re, pathlib, shutil, subprocess, sys, tempfile, threading
+import argparse, datetime, functools, http.server, json, re, pathlib, shutil, subprocess, sys, tempfile, threading
 from playwright.sync_api import sync_playwright
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ap = argparse.ArgumentParser(); ap.add_argument("--de", required=True); a = ap.parse_args()
@@ -113,8 +113,9 @@ with sync_playwright() as p:
     g = page("deutschland/", site="site2"); x = [g.evaluate(q, i) for i in ("t-de", "t-de-rm", "t-de-noloc", "t-de-old")]
     ok(x[0]["ov"] and x[0]["reg"] is None, "Neuer Termin in Zwiesel auf der Deutschlandkarte", x[0]); ok(x[1]["reg"] == "rheinmain" and x[1]["rg"], "Bad Homburg landet automatisch auf Rhein-Main", x[1]); ok(x[2]["in"] and not x[2]["ov"], "Unbekannter Ort ohne Koordinate bleibt in der Liste"); ok(not x[3]["in"], "Abgelaufener Termin verschwindet"); g.context.close()
     # 6 Neue Daten live, ohne Neubau
-    c = br.new_context(); g = c.new_page(); j3 = json.loads(json.dumps(j2)); j3["meta"]["updated"] = "2026-12-23T09:00:00+01:00"; g.route("**/raw.githubusercontent.com/**", lambda r: r.fulfill(body=json.dumps(j3), content_type="application/json", headers={"Access-Control-Allow-Origin": "*"})); g.goto(f"{B}/site/?{DAY}"); g.wait_for_timeout(500)
-    ok(g.evaluate("KKtest.ALL.some(e=>e.id==='t-jp')"), "Neue events.json wird ohne Neubau übernommen"); ok("23.12.2026" in g.locator("#upd").inner_text(), "Zeile Stand folgt den neuen Daten", g.locator("#upd").inner_text()); c.close()
+    c = br.new_context(); g = c.new_page(); j3 = json.loads(json.dumps(j2)); mo = datetime.datetime.fromisoformat(J["meta"]["updated"]) + datetime.timedelta(days=1); j3["meta"]["updated"] = mo.isoformat();   # immer einen Tag neuer als die eingebaute Fassung
+    g.route("**/raw.githubusercontent.com/**", lambda r: r.fulfill(body=json.dumps(j3), content_type="application/json", headers={"Access-Control-Allow-Origin": "*"})); g.goto(f"{B}/site/?{DAY}"); g.wait_for_timeout(500)
+    ok(g.evaluate("KKtest.ALL.some(e=>e.id==='t-jp')"), "Neue events.json wird ohne Neubau übernommen"); ok(f"{mo.day}.{mo.month}.{mo.year}" in g.locator("#upd").inner_text(), "Zeile Stand folgt den neuen Daten", g.locator("#upd").inner_text()); c.close()
     g = page("?x=1"); ok(g.evaluate("KKtest.EV.length") > 20, "Eingebaute Fassung, wenn GitHub ausfällt"); g.context.close()
     c = br.new_context(); g = c.new_page(); g.route("**/raw.githubusercontent.com/**", lambda r: r.abort()); g.goto(f"{B}/site/?today=2027-02-10"); ok(g.locator("#stale").is_visible(), "Hinweis bei Daten älter als 21 Tage"); c.close()
     g = page("deutschland/#map/duesseldorf"); z = g.evaluate("[...document.querySelectorAll('[data-rpl]')].map(e=>e.dataset.rpl)") if g.locator("[data-rpl]").count() else g.evaluate("KKtest.EV.filter(e=>e.reg==='rheinruhr').map(e=>e.city)")
@@ -159,6 +160,11 @@ with sync_playwright() as p:
     g = page("deutschland/", 390, 844); g.select_option("#wh", "90"); u0 = g.url; g.goto("about:blank"); g.goto(u0); g.wait_for_timeout(120); ok("/zeit/90" in u0 and g.evaluate("KKtest.S.when") == "90", "Zeitraum steht in der Adresse", u0)
     k = g.locator("#lst .it").count(); g.locator("[data-grp]").first.click(); ok(g.locator("#lst .it").count() > k, "Gruppe lässt sich ganz aufklappen"); g.context.close()
     # 7 Leere Zustände
+    for w in (390, 1280):   # Themenfilter Japan: Volksfest und Feuerwerk, auch wenn die Termine außerhalb des Zeitraums liegen
+        g = page("", w, 844); g.select_option("#wh", "90"); o = g.locator('[data-f="cat"] option').all_inner_texts(); ok("Volksfest" in o and "Feuerwerk" in o, "Themenfilter Japan nennt Volksfest und Feuerwerk", o)
+        g.select_option('[data-f="cat"]', "fireworks"); z = g.evaluate("[...document.querySelectorAll('#lst [data-row]')].map(e=>KKtest.MEV.find(q=>q.id===e.dataset.row).cat)")
+        ok(len(z) >= 3 and set(z) == {"fireworks"} and g.evaluate("KKtest.S.when") == "all" and g.locator("#wh").input_value() == "all", f"Feuerwerk gewählt: nur Feuerwerke, Zeitraum öffnet sich ({w} px)", z)
+        ok(g.evaluate("document.documentElement.scrollWidth<=innerWidth"), f"Themenfilter Japan ohne Überlauf ({w} px)"); g.context.close()
     g = page("deutschland/#map/hamburg", 390, 844); g.select_option('[data-f="cat"]', index=1); g.click('[data-t="major"]'); ok(g.locator(".empty").count() == 1 or g.locator(".it").count() > 0, "Leerer Zustand mit Ausweg"); g.context.close()
     # 8 Sprachen: kein Deutsch in EN/JA-Oberfläche
     import re

@@ -3,7 +3,7 @@
     "name": "KŌGEI-KOYOMI 工芸暦",
     "brand": "Craftkai",
     "schema_version": 1,
-    "updated": "2026-12-23T00:01:49+01:00",
+    "updated": "2026-12-25T03:51:07+01:00",
     "updated_by": "biweekly agent",
     "next_update": "2027-01-01",
     "note": {
@@ -7211,6 +7211,385 @@
       "sources": [],
       "craftkai_note": "",
       "last_checked": "2026-12-22"
+    },
+    {
+      "id": "hakata-yamakasa-2027",
+      "title": {
+        "ja": "博多祇園山笠",
+        "de": "Hakata Gion Yamakasa",
+        "en": "Hakata Gion Yamakasa"
+      },
+      "prefecture": {
+        "ja": "福岡県",
+        "de": "Fukuoka",
+        "en": "Fukuoka"
+      },
+      "city": {
+        "ja": "福岡市",
+        "de": "Fukuoka",
+        "en": "Fukuoka"
+      },
+      "lat": 33.593,
+      "lng": 130.41,
+      "geo_precision": "city",
+      "type": "festival",
+      "crafts": [
+        "puppen"
+      ],
+      "summary": {
+        "ja": "博多人形師が手がける高さ約10メートルの飾り山笠が市内各所に並ぶ。最終日の早朝、男たちが重さ約1トンの山笠を担ぎ、約5キロを駆け抜ける。",
+        "de": "Rund zehn Meter hohe Schmuckwagen, gestaltet von den Puppenmachern Hakatas, stehen zwei Wochen lang in der ganzen Stadt. Am letzten Morgen rennen Männer mit tonnenschweren Wagen auf den Schultern rund fünf Kilometer durch die Straßen.",
+        "en": "Decorated floats around ten metres tall, made by Hakata's doll makers, stand across the city for two weeks. On the last morning, teams of men race about five kilometres through the streets with one-tonne floats on their shoulders."
+      },
+      "why": {
+        "ja": "夜明け前、太鼓の合図で街が一気に動き出す。",
+        "de": "Um 4:59 Uhr schlägt die Trommel, und eine ganze Stadt rennt los.",
+        "en": "At 4:59 in the morning the drum sounds and a whole city starts to run."
+      },
+      "practical": {
+        "ja": "毎年7月1日〜15日に開催。追い山笠は15日午前4時59分、櫛田神社から。周辺は大変混雑する。2027年の詳細は公式サイトで確認を。",
+        "de": "Jedes Jahr vom 1. bis 15. Juli. Das große Rennen startet am 15. Juli um 4:59 Uhr am Kushida-Schrein, dort wird es sehr voll. Einzelheiten für 2027 bitte auf der Website prüfen.",
+        "en": "Held every year from 1 to 15 July. The big race starts on 15 July at 4:59 at Kushida Shrine, where it gets very crowded. Please check the website for 2027 details."
+      },
+      "start": "2027-07-01",
+      "end": "2027-07-15",
+      "date_status": "tentative",
+      "venue": {
+        "ja": "櫛田神社と福岡市内各所",
+        "de": "Kushida-Schrein und Innenstadt",
+        "en": "Kushida Shrine and city centre"
+      },
+      "stops": [],
+      "kogei": 2,
+      "scale": "major",
+      "hands_on": false,
+      "english": "unknown",
+      "hidden_gem": false,
+      "organizer": "",
+      "url": "https://www.hakatayamakasa.com/",
+      "sources": [
+        "https://www.crossroadfukuoka.jp/event/11429"
+      ],
+      "craftkai_note": "",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "id": "aomori-nebuta-2027",
+      "title": {
+        "ja": "青森ねぶた祭",
+        "de": "Nebuta Aomori",
+        "en": "Aomori Nebuta"
+      },
+      "prefecture": {
+        "ja": "青森県",
+        "de": "Aomori",
+        "en": "Aomori"
+      },
+      "city": {
+        "ja": "青森市",
+        "de": "Aomori",
+        "en": "Aomori"
+      },
+      "lat": 40.824,
+      "lng": 140.74,
+      "geo_precision": "city",
+      "type": "festival",
+      "crafts": [
+        "papier"
+      ],
+      "summary": {
+        "ja": "歌舞伎や神話を題材にした巨大な灯籠人形が、跳人の掛け声とともに街を進む。最終日の夜は受賞ねぶたが船で港を巡り、花火大会で締めくくる。",
+        "de": "Riesige leuchtende Figuren aus Kabuki und Mythologie ziehen durch Aomori, begleitet von tanzenden Haneto in bunten Kostümen. Am letzten Abend fahren die prämierten Wagen auf Booten durch den Hafen, darüber das Feuerwerk.",
+        "en": "Giant illuminated figures from kabuki and mythology move through Aomori, accompanied by haneto dancers in bright costumes. On the final evening the prize-winning floats cross the harbour on boats beneath a fireworks display."
+      },
+      "why": {
+        "ja": "見るだけでなく、跳人の衣装で踊りの輪に入れる。",
+        "de": "Wer ein Haneto-Kostüm trägt, darf mittanzen.",
+        "en": "Wear a haneto costume and you can join the dancing."
+      },
+      "practical": {
+        "ja": "曜日にかかわらず毎年8月2日〜7日に開催。会場は青森駅から徒歩圏。7日は昼の運行と夜の花火。2027年の詳細は公式サイトで確認を。",
+        "de": "Jedes Jahr vom 2. bis 7. August, unabhängig vom Wochentag. Die Strecke liegt nahe am Bahnhof Aomori. Am 7. August Umzug am Tag, Feuerwerk am Abend. Einzelheiten für 2027 bitte auf der Website prüfen.",
+        "en": "Held every year from 2 to 7 August, whatever the weekday. The route is close to Aomori Station. On 7 August the parade is in the daytime, with fireworks in the evening. Please check the website for 2027 details."
+      },
+      "start": "2027-08-02",
+      "end": "2027-08-07",
+      "date_status": "tentative",
+      "venue": {
+        "ja": "青森市中心部",
+        "de": "Innenstadt Aomori",
+        "en": "Aomori city centre"
+      },
+      "stops": [],
+      "kogei": 2,
+      "scale": "major",
+      "hands_on": false,
+      "english": "unknown",
+      "hidden_gem": false,
+      "organizer": "",
+      "url": "https://www.nebuta.jp/",
+      "sources": [
+        "https://aomori-tourism.com/event/detail_15.html"
+      ],
+      "craftkai_note": "",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "id": "nagaoka-hanabi-2027",
+      "title": {
+        "ja": "長岡まつり大花火大会",
+        "de": "Großes Feuerwerk von Nagaoka",
+        "en": "Nagaoka Fireworks"
+      },
+      "prefecture": {
+        "ja": "新潟県",
+        "de": "Niigata",
+        "en": "Niigata"
+      },
+      "city": {
+        "ja": "長岡市",
+        "de": "Nagaoka",
+        "en": "Nagaoka"
+      },
+      "lat": 37.445,
+      "lng": 138.832,
+      "geo_precision": "city",
+      "type": "fireworks",
+      "crafts": [],
+      "summary": {
+        "ja": "信濃川の河川敷で二夜続く花火大会。直径約650メートルに開く正三尺玉と、幅約2キロの「復興祈願花火フェニックス」で知られる。1945年の長岡空襲の犠牲者への慰霊と平和への願いが込められている。",
+        "de": "Zwei Abende Feuerwerk am Fluss Shinano. Bekannt sind die Riesenkugeln, die sich auf rund 650 Meter öffnen, und der etwa zwei Kilometer breite „Phönix“. Das Feuerwerk erinnert an die Opfer des Luftangriffs von 1945.",
+        "en": "Two evenings of fireworks on the Shinano River, known for giant shells that open to around 650 metres and for the \"Phoenix\", about two kilometres wide. The display remembers the victims of the 1945 air raid."
+      },
+      "why": {
+        "ja": "追悼と平和への祈りから生まれた、日本を代表する花火。",
+        "de": "Ein Feuerwerk, das aus dem Gedenken entstand und für Frieden steht.",
+        "en": "Fireworks born of remembrance, and a wish for peace."
+      },
+      "practical": {
+        "ja": "毎年8月2日と3日に開催。会場はJR長岡駅から徒歩約30分。観覧にはチケットが必要で、抽選販売は例年春から初夏。2027年の詳細は公式サイトで確認を。",
+        "de": "Jedes Jahr am 2. und 3. August. Vom Bahnhof Nagaoka etwa 30 Minuten zu Fuß. Einlass nur mit Ticket, 2026 lief der Verkauf per Verlosung im Frühling und Frühsommer. Einzelheiten für 2027 bitte auf der Website prüfen.",
+        "en": "Held every year on 2 and 3 August, about 30 minutes on foot from Nagaoka Station. Entry by ticket only; in 2026 tickets were sold by lottery in spring and early summer. Please check the website for 2027 details."
+      },
+      "start": "2027-08-02",
+      "end": "2027-08-03",
+      "date_status": "tentative",
+      "venue": {
+        "ja": "信濃川河川敷(長生橋下流)",
+        "de": "Ufer des Shinano",
+        "en": "Shinano riverbank"
+      },
+      "time": {
+        "ja": "19:20〜21:25ごろ",
+        "de": "etwa 19:20 bis 21:25 Uhr",
+        "en": "about 19:20 to 21:25"
+      },
+      "stops": [],
+      "kogei": 0,
+      "scale": "major",
+      "hands_on": false,
+      "english": "unknown",
+      "hidden_gem": false,
+      "organizer": "長岡花火財団",
+      "url": "https://nagaokamatsuri.com/",
+      "sources": [
+        "https://www.city.nagaoka.niigata.jp/kankou/event/nagaokamatsuri.html"
+      ],
+      "craftkai_note": "",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "id": "suwako-hanabi-2027",
+      "title": {
+        "ja": "諏訪湖祭湖上花火大会",
+        "de": "Feuerwerk auf dem Suwa-See",
+        "en": "Lake Suwa Fireworks"
+      },
+      "prefecture": {
+        "ja": "長野県",
+        "de": "Nagano",
+        "en": "Nagano"
+      },
+      "city": {
+        "ja": "諏訪市",
+        "de": "Suwa",
+        "en": "Suwa"
+      },
+      "lat": 36.047,
+      "lng": 138.113,
+      "geo_precision": "city",
+      "type": "fireworks",
+      "crafts": [],
+      "summary": {
+        "ja": "湖上の打上台から上がる、全国でも有数の規模の花火大会。名物は水上スターマイン。四方の山に音がこだまする。",
+        "de": "Eines der größten Feuerwerke Japans, gezündet von Plattformen auf dem See. Berühmt sind die Garben, die direkt über dem Wasser aufgehen. Die Berge ringsum werfen den Donner zurück.",
+        "en": "One of Japan's largest fireworks displays, launched from platforms on the lake. It is famous for bursts that open right above the water, while the surrounding mountains echo the sound."
+      },
+      "why": {
+        "ja": "水面と山に囲まれ、体の芯まで響く。",
+        "de": "Licht auf dem Wasser und ein Echo, das Du im Bauch spürst.",
+        "en": "Light on the water and an echo you can feel in your chest."
+      },
+      "practical": {
+        "ja": "毎年8月15日に開催、雨天決行。会場は諏訪市湖畔公園前。有料観覧エリアあり。宿は早めの予約を。2027年の詳細は公式サイトで確認を。",
+        "de": "Jedes Jahr am 15. August, auch bei Regen. Am Seeufer in Suwa, mit kostenpflichtigen Bereichen. Unterkunft früh buchen. Einzelheiten für 2027 bitte auf der Website prüfen.",
+        "en": "Held every year on 15 August, rain or shine, on the lakeshore in Suwa, with paid viewing areas. Book your stay early. Please check the website for 2027 details."
+      },
+      "start": "2027-08-15",
+      "end": "2027-08-15",
+      "date_status": "tentative",
+      "venue": {
+        "ja": "諏訪市湖畔公園前",
+        "de": "Seeufer am Kohan-Park",
+        "en": "Lakeside Park"
+      },
+      "time": {
+        "ja": "19:00から",
+        "de": "ab 19 Uhr",
+        "en": "from 19:00"
+      },
+      "combine": {
+        "ja": "7月下旬から8月下旬は、ほぼ毎晩小さな花火も上がる。",
+        "de": "Von Ende Juli bis Ende August gibt es hier fast jeden Abend ein kleines Feuerwerk.",
+        "en": "From late July to late August there is a small display almost every evening."
+      },
+      "stops": [],
+      "kogei": 0,
+      "scale": "major",
+      "hands_on": false,
+      "english": "unknown",
+      "hidden_gem": false,
+      "organizer": "",
+      "url": "https://suwako-hanabi.com/kojyou/",
+      "sources": [
+        "https://www.suwakanko.jp/story/hanabi-suwako/",
+        "https://www.city.suwa.lg.jp/site/enjoy/49748.html"
+      ],
+      "craftkai_note": "",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "id": "kumano-hanabi-2027",
+      "title": {
+        "ja": "熊野大花火大会",
+        "de": "Großes Feuerwerk von Kumano",
+        "en": "Kumano Fireworks"
+      },
+      "prefecture": {
+        "ja": "三重県",
+        "de": "Mie",
+        "en": "Mie"
+      },
+      "city": {
+        "ja": "熊野市",
+        "de": "Kumano",
+        "en": "Kumano"
+      },
+      "lat": 33.888,
+      "lng": 136.1,
+      "geo_precision": "city",
+      "type": "fireworks",
+      "crafts": [],
+      "summary": {
+        "ja": "世界遺産の鬼ヶ城と七里御浜を舞台に、約1万発が上がる。走る船から花火玉を海に投げ入れる「海上自爆」と、岩場や洞窟に響く大仕掛けが名物。",
+        "de": "Rund 10.000 Feuerwerkskörper vor den Felsen von Onigajō und dem Strand Shichiri-Mihama. Von fahrenden Booten werden Kugeln ins Meer geworfen, die als Halbkreise über dem Wasser aufgehen.",
+        "en": "Around 10,000 fireworks in front of the Onigajō cliffs and Shichiri-Mihama beach. Shells are thrown into the sea from moving boats and open as half circles above the water."
+      },
+      "why": {
+        "ja": "三百年を超える伝統。お盆の供養の花火が始まりとされる。",
+        "de": "Über 300 Jahre Tradition, entstanden aus dem Totengedenken zu Obon.",
+        "en": "More than 300 years of tradition, which grew out of Obon memorial rites."
+      },
+      "practical": {
+        "ja": "2025年、2026年とも8月17日に開催。荒天や高波の場合は延期。会場は七里御浜海岸。2027年の日程は公式サイトで確認を。",
+        "de": "2025 und 2026 jeweils am 17. August. Bei Sturm oder hohen Wellen wird verschoben, plane also einen Puffer ein. Das Datum für 2027 bitte auf der Website prüfen.",
+        "en": "Held on 17 August in both 2025 and 2026. Postponed in storms or high waves, so allow some spare days. Please check the website for the 2027 date."
+      },
+      "start": "2027-08-17",
+      "end": "2027-08-17",
+      "date_status": "tentative",
+      "venue": {
+        "ja": "七里御浜海岸",
+        "de": "Strand Shichiri-Mihama",
+        "en": "Shichiri-Mihama beach"
+      },
+      "time": {
+        "ja": "19:00〜21:00ごろ",
+        "de": "etwa 19 bis 21 Uhr",
+        "en": "about 19:00 to 21:00"
+      },
+      "stops": [],
+      "kogei": 0,
+      "scale": "major",
+      "hands_on": false,
+      "english": "unknown",
+      "hidden_gem": false,
+      "organizer": "",
+      "url": "https://www.kankomie.or.jp/event/detail_5207.html",
+      "sources": [
+        "https://www.kankomie.or.jp/topic/1309"
+      ],
+      "craftkai_note": "",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "id": "omagari-hanabi-2027",
+      "title": {
+        "ja": "第99回 全国花火競技大会「大曲の花火」",
+        "de": "Ōmagari: Wettbewerb der Feuerwerksmeister",
+        "en": "Ōmagari: National Fireworks Competition"
+      },
+      "prefecture": {
+        "ja": "秋田県",
+        "de": "Akita",
+        "en": "Akita"
+      },
+      "city": {
+        "ja": "大仙市",
+        "de": "Daisen",
+        "en": "Daisen"
+      },
+      "lat": 39.4535,
+      "lng": 140.463,
+      "geo_precision": "city",
+      "type": "fireworks",
+      "crafts": [],
+      "summary": {
+        "ja": "全国から選ばれた花火師が、自ら作った玉を自ら打ち上げて日本一を競う。最高賞は内閣総理大臣賞。約1万8千発、昼花火の部もある。",
+        "de": "Ausgewählte Feuerwerksmeister aus ganz Japan treten gegeneinander an und zünden ihre selbst gebauten Kugeln. Der höchste Preis kommt vom Premierminister. Rund 18.000 Schuss, dazu ein eigener Wettbewerb bei Tageslicht.",
+        "en": "Selected fireworks masters from all over Japan compete with shells they have made themselves. The top award is the Prime Minister's Prize. Around 18,000 shots, plus a separate daytime contest."
+      },
+      "why": {
+        "ja": "花火師の技そのものを見る、最も権威ある大会。",
+        "de": "Hier zeigt sich Feuerwerk als Handwerk: Wer baut, der zündet.",
+        "en": "Fireworks as a craft: those who make them also launch them."
+      },
+      "practical": {
+        "ja": "2027年は8月28日(土)に決定。会場はJR大曲駅から徒歩約25分。2026年は全席有料。観覧席の販売は公式サイトで順次案内。",
+        "de": "Der 28. August 2027 ist offiziell bestätigt. Vom Bahnhof Ōmagari etwa 25 Minuten zu Fuß. 2026 waren alle Plätze kostenpflichtig, der Verkauf für 2027 wird noch angekündigt.",
+        "en": "28 August 2027 is officially confirmed. About 25 minutes on foot from Ōmagari Station. All seats were ticketed in 2026; sales for 2027 are still to be announced."
+      },
+      "start": "2027-08-28",
+      "end": "2027-08-28",
+      "date_status": "confirmed",
+      "venue": {
+        "ja": "「大曲の花火」公園(雄物川河畔)",
+        "de": "Ufer des Omono",
+        "en": "Omono riverbank"
+      },
+      "stops": [],
+      "kogei": 0,
+      "scale": "major",
+      "hands_on": false,
+      "english": "unknown",
+      "hidden_gem": false,
+      "organizer": "大仙市、大曲商工会議所",
+      "url": "https://www.city.daisen.lg.jp/archive/contents-10406",
+      "sources": [
+        "https://daisenkankou.com/near/omagarinohanabi"
+      ],
+      "craftkai_note": "",
+      "last_checked": "2026-12-25"
     }
   ],
   "radar": [
@@ -8798,6 +9177,176 @@
       ],
       "url": "https://www.pref.okinawa.jp/shigoto/kogyo/1011626/1011638/1034090/1040776.html",
       "last_checked": "2026-12-22"
+    },
+    {
+      "id": "nagahama-hikiyama-2027",
+      "title": {
+        "ja": "長浜曳山まつり",
+        "de": "Hikiyama-Fest Nagahama",
+        "en": "Nagahama Hikiyama festival"
+      },
+      "typical": {
+        "ja": "例年4月中旬、曳山の上で子ども歌舞伎",
+        "de": "üblich Mitte April, mit Kinderkabuki auf den Festwagen",
+        "en": "usually mid April, with children's kabuki on the floats"
+      },
+      "expected_month": "2027-04",
+      "prefecture": {
+        "ja": "滋賀県",
+        "de": "Shiga",
+        "en": "Shiga"
+      },
+      "city": {
+        "ja": "長浜市",
+        "de": "Nagahama",
+        "en": "Nagahama"
+      },
+      "lat": 35.381,
+      "lng": 136.27,
+      "geo_precision": "city",
+      "type": "festival",
+      "crafts": [
+        "holz",
+        "lack",
+        "metall",
+        "textil"
+      ],
+      "url": "https://www.pref.shiga.lg.jp/ab00/24211.html",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "sawara-taisai-2027",
+      "title": {
+        "ja": "佐原の大祭(夏・秋)",
+        "de": "Großes Fest von Sawara",
+        "en": "Sawara Grand Festival"
+      },
+      "typical": {
+        "ja": "夏は7月中旬、秋は10月上旬の金土日",
+        "de": "Sommer Mitte Juli, Herbst Anfang Oktober",
+        "en": "summer mid July, autumn early October"
+      },
+      "expected_month": "2027-07",
+      "prefecture": {
+        "ja": "千葉県",
+        "de": "Chiba",
+        "en": "Chiba"
+      },
+      "city": {
+        "ja": "香取市",
+        "de": "Katori",
+        "en": "Katori"
+      },
+      "lat": 35.892,
+      "lng": 140.499,
+      "geo_precision": "city",
+      "type": "festival",
+      "crafts": [
+        "holz",
+        "puppen"
+      ],
+      "url": "https://www.city.katori.lg.jp/sightseeing/matsuri/introduction/aki.html",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "kishiwada-danjiri-2027",
+      "title": {
+        "ja": "岸和田だんじり祭",
+        "de": "Danjiri-Fest Kishiwada",
+        "en": "Kishiwada Danjiri festival"
+      },
+      "typical": {
+        "ja": "9月中旬の土日と10月",
+        "de": "ein Wochenende Mitte September und eines im Oktober",
+        "en": "a weekend in mid September and one in October"
+      },
+      "expected_month": "2027-09",
+      "prefecture": {
+        "ja": "大阪府",
+        "de": "Osaka",
+        "en": "Osaka"
+      },
+      "city": {
+        "ja": "岸和田市",
+        "de": "Kishiwada",
+        "en": "Kishiwada"
+      },
+      "lat": 34.46,
+      "lng": 135.371,
+      "geo_precision": "city",
+      "type": "festival",
+      "crafts": [
+        "holz",
+        "zimmerei"
+      ],
+      "url": "https://www.city.kishiwada.lg.jp/site/danjiri/",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "kawagoe-matsuri-2027",
+      "title": {
+        "ja": "川越まつり",
+        "de": "Kawagoe-Fest",
+        "en": "Kawagoe festival"
+      },
+      "typical": {
+        "ja": "例年10月第3土日",
+        "de": "üblich drittes Oktoberwochenende",
+        "en": "usually the third weekend of October"
+      },
+      "expected_month": "2027-10",
+      "prefecture": {
+        "ja": "埼玉県",
+        "de": "Saitama",
+        "en": "Saitama"
+      },
+      "city": {
+        "ja": "川越市",
+        "de": "Kawagoe",
+        "en": "Kawagoe"
+      },
+      "lat": 35.925,
+      "lng": 139.485,
+      "geo_precision": "city",
+      "type": "festival",
+      "crafts": [
+        "holz",
+        "puppen",
+        "textil"
+      ],
+      "url": "https://kawagoematsuri.jp",
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "sumidagawa-hanabi-2027",
+      "title": {
+        "ja": "隅田川花火大会",
+        "de": "Feuerwerk am Sumida-Fluss",
+        "en": "Sumida River Fireworks"
+      },
+      "typical": {
+        "ja": "例年7月最終土曜",
+        "de": "üblich am letzten Samstag im Juli",
+        "en": "usually the last Saturday in July"
+      },
+      "expected_month": "2027-07",
+      "prefecture": {
+        "ja": "東京都",
+        "de": "Tokyo",
+        "en": "Tokyo"
+      },
+      "city": {
+        "ja": "東京都墨田区",
+        "de": "Tokyo, Sumida",
+        "en": "Tokyo, Sumida"
+      },
+      "lat": 35.7137,
+      "lng": 139.803,
+      "geo_precision": "city",
+      "type": "fireworks",
+      "crafts": [],
+      "url": "https://www.sumidagawa-hanabi.com/",
+      "last_checked": "2026-12-25"
     }
   ],
   "recurring": [

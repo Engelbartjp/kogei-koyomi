@@ -2,6 +2,19 @@
 
 Automatisch erzeugt von scripts/protokoll.py, neueste zuerst. Nicht von Hand ändern.
 
+## 2026-12-25 03:51 · Claude
+
+Auf Wunsch von Gerd: Volksfeste und die großen Feuerwerke des Sommers gehören jetzt dazu
+
+- Seite: Neuer Filter nach Thema, zum Beispiel Volksfest oder Feuerwerk
+- **Neu:** Hakata Gion Yamakasa (2027-07-01, Fukuoka)
+- **Neu:** Nebuta Aomori (2027-08-02, Aomori)
+- **Neu:** Großes Feuerwerk von Nagaoka (2027-08-02, Nagaoka)
+- **Neu:** Feuerwerk auf dem Suwa-See (2027-08-15, Suwa)
+- **Neu:** Großes Feuerwerk von Kumano (2027-08-17, Kumano)
+- **Neu:** Ōmagari: Wettbewerb der Feuerwerksmeister (2027-08-28, Daisen)
+- Radar: 5 dazu, 0 weniger
+
 ## 2026-12-25 00:40 · Claude
 
 Liste vergangener und abgesagter Termine

@@ -528,6 +528,17 @@
       "last_checked": "2026-12-22",
       "last_status": "new_found",
       "last_note": "neu im zweiten Lauf 22.12."
+    },
+    {
+      "id": "hanabi-suche",
+      "name": "Suche Volksfeste und große Sommerfeuerwerke",
+      "block": "E",
+      "cadence": "biweekly",
+      "method": "search",
+      "query": "花火大会 <Jahr> 開催日 公式 | 花火大会 <Präfektur> 日程 <Jahr> | 夏祭り <Jahr> 日程 公式 | 祭り <Präfektur> <Monat>",
+      "last_checked": "2026-12-25",
+      "last_status": "new_found",
+      "last_note": "Nagaoka, Suwa-See, Kumano, Ōmagari (28.8.2027 bestätigt), Sumida im Radar"
     }
   ]
 }

@@ -613,7 +613,7 @@
       "kind": "festival",
       "region": "Shiga",
       "typical": "April",
-      "status": "none:nicht mehr im Radar, Volksfest ohne Handwerk im Mittelpunkt, 2026-12-23",
+      "status": "radar:nagahama-hikiyama-2027",
       "last_checked": "2026-12-15",
       "note": ""
     },
@@ -635,7 +635,7 @@
       "kind": "festival",
       "region": "Osaka",
       "typical": "September",
-      "status": "none:nicht mehr im Radar, Volksfest ohne Handwerk im Mittelpunkt, 2026-12-23",
+      "status": "radar:kishiwada-danjiri-2027",
       "last_checked": "2026-12-15",
       "note": ""
     },
@@ -646,9 +646,9 @@
       "kind": "festival",
       "region": "Ishikawa",
       "typical": "August",
-      "status": "none:nicht mehr im Radar, Volksfest ohne Handwerk im Mittelpunkt, 2026-12-23",
+      "status": "open",
       "last_checked": "2026-12-15",
-      "note": ""
+      "note": "seit 25.12.2026 wieder zugelassen, offizielle Quelle und Termin 2027 suchen"
     },
     {
       "id": "noto-kiriko",
@@ -657,9 +657,9 @@
       "kind": "festival",
       "region": "Ishikawa",
       "typical": "Sommer",
-      "status": "none:nicht mehr im Radar, Volksfest ohne Handwerk im Mittelpunkt, 2026-12-23",
+      "status": "open",
       "last_checked": "2026-12-15",
-      "note": ""
+      "note": "seit 25.12.2026 wieder zugelassen, offizielle Quelle und Termin 2027 suchen"
     },
     {
       "id": "aomori-nebuta",
@@ -668,8 +668,8 @@
       "kind": "festival",
       "region": "Aomori",
       "typical": "2. bis 7.8.",
-      "status": "none:nicht mehr im Radar, Volksfest ohne Handwerk im Mittelpunkt, 2026-12-23",
-      "last_checked": "2026-12-15",
+      "status": "event:aomori-nebuta-2027",
+      "last_checked": "2026-12-25",
       "note": ""
     },
     {
@@ -690,8 +690,8 @@
       "kind": "festival",
       "region": "Fukuoka",
       "typical": "Juli",
-      "status": "none:nicht mehr im Radar, Volksfest ohne Handwerk im Mittelpunkt, 2026-12-23",
-      "last_checked": "2026-12-15",
+      "status": "event:hakata-yamakasa-2027",
+      "last_checked": "2026-12-25",
       "note": ""
     },
     {
@@ -701,7 +701,7 @@
       "kind": "festival",
       "region": "Saitama",
       "typical": "Oktober",
-      "status": "none:nicht mehr im Radar, Volksfest ohne Handwerk im Mittelpunkt, 2026-12-23",
+      "status": "radar:kawagoe-matsuri-2027",
       "last_checked": "2026-12-15",
       "note": ""
     },
@@ -712,7 +712,7 @@
       "kind": "festival",
       "region": "Chiba",
       "typical": "Juli und Oktober",
-      "status": "none:nicht mehr im Radar, Volksfest ohne Handwerk im Mittelpunkt, 2026-12-23",
+      "status": "radar:sawara-taisai-2027",
       "last_checked": "2026-12-15",
       "note": ""
     },
@@ -1397,6 +1397,61 @@
       "status": "none:nicht mehr im Radar, Hobby-, Kunst- oder Designmesse, 2026-12-23",
       "last_checked": "2026-12-22",
       "note": ""
+    },
+    {
+      "id": "nagaoka-hanabi",
+      "name_ja": "長岡まつり大花火大会",
+      "name_de": "Feuerwerk Nagaoka",
+      "kind": "fireworks",
+      "region": "Niigata",
+      "typical": "2. und 3.8.",
+      "status": "event:nagaoka-hanabi-2027",
+      "last_checked": "2026-12-25",
+      "note": "neu 2026-12-25"
+    },
+    {
+      "id": "suwako-hanabi",
+      "name_ja": "諏訪湖祭湖上花火大会",
+      "name_de": "Feuerwerk Suwa-See",
+      "kind": "fireworks",
+      "region": "Nagano",
+      "typical": "15.8.",
+      "status": "event:suwako-hanabi-2027",
+      "last_checked": "2026-12-25",
+      "note": "neu 2026-12-25"
+    },
+    {
+      "id": "kumano-hanabi",
+      "name_ja": "熊野大花火大会",
+      "name_de": "Feuerwerk Kumano",
+      "kind": "fireworks",
+      "region": "Mie",
+      "typical": "17.8.",
+      "status": "event:kumano-hanabi-2027",
+      "last_checked": "2026-12-25",
+      "note": "neu 2026-12-25"
+    },
+    {
+      "id": "omagari-hanabi",
+      "name_ja": "大曲の花火",
+      "name_de": "Feuerwerk Ōmagari",
+      "kind": "fireworks",
+      "region": "Akita",
+      "typical": "letzter Samstag im August",
+      "status": "event:omagari-hanabi-2027",
+      "last_checked": "2026-12-25",
+      "note": "neu 2026-12-25"
+    },
+    {
+      "id": "sumidagawa-hanabi",
+      "name_ja": "隅田川花火大会",
+      "name_de": "Feuerwerk Sumida",
+      "kind": "fireworks",
+      "region": "Tokyo",
+      "typical": "letzter Samstag im Juli",
+      "status": "radar:sumidagawa-hanabi-2027",
+      "last_checked": "2026-12-25",
+      "note": "neu 2026-12-25"
     }
   ]
 }

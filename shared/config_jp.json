@@ -19,9 +19,9 @@
   "ja": "暦 Koyomi：日本の工芸カレンダー · Craftkai"
  },
  "tagline": {
-  "de": "Handwerk in Japan erleben: Keramikmärkte, offene Werkstätten, Feste und Ausstellungen.",
-  "en": "Experience craft in Japan: pottery fairs, open workshops, festivals and exhibitions.",
-  "ja": "日本の手仕事に出会う。陶器市、オープンファクトリー、祭り、展覧会。"
+  "ja": "日本の手仕事と祭りに出会う。陶器市、オープンファクトリー、祭り、花火大会、展覧会。",
+  "de": "Handwerk und Feste in Japan erleben: Keramikmärkte, offene Werkstätten, Volksfeste, Feuerwerke und Ausstellungen.",
+  "en": "Experience craft and festivals in Japan: pottery fairs, open workshops, matsuri, fireworks and exhibitions."
  },
  "short": {
   "de": "Handwerk: Märkte, Werkstätten, Feste",
@@ -139,10 +139,16 @@
    "c": "#75591f"
   },
   "festival": {
-   "de": "Fest",
+   "de": "Volksfest",
    "en": "Festival",
    "ja": "祭り",
    "c": "#8d5a10"
+  },
+  "fireworks": {
+   "de": "Feuerwerk",
+   "en": "Fireworks",
+   "ja": "花火大会",
+   "c": "#8a1f3d"
   },
   "ritual": {
    "de": "Ritual",
@@ -275,6 +281,7 @@
  },
  "filters": [
   "region",
+  "cat",
   "craft",
   "hands",
   "gem"
