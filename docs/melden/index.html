@@ -23,7 +23,7 @@
 <div class="w"><p id="in"></p><form class="f" id="f" novalidate></form><section class="d" id="d" tabindex="-1" hidden></section></div>
 <script>
 (function(){"use strict";
-var Q=new URLSearchParams(location.search),LI={de:0,en:1,ja:2},L=LI[Q.get("lang")]!=null?Q.get("lang"):"de",K=Q.get("land")==="jp"?"jp":"de",AN="support@craftkai.com",ZIEL=document.documentElement.dataset.ziel||"",V={},$=function(i){return document.getElementById(i);};
+var Q=new URLSearchParams(location.search),LI={de:0,en:1,ja:2},L=LI[Q.get("lang")]!=null?Q.get("lang"):"de",K=Q.get("land")==="jp"?"jp":"de",AN="support@craftkai.com",ZIEL=document.documentElement.dataset.ziel||"",V={},T0=Date.now(),$=function(i){return document.getElementById(i);};
 var X={ti:["Termin melden","Suggest an event","催しを知らせる"],back:["← Zum Kalender","← To the calendar","← カレンダーへ"],
 intro:["Fehlt eine Veranstaltung mit Japanbezug? Trag sie hier ein. Wir prüfen jede Meldung, bevor sie im Kalender erscheint.","Is an event missing? Enter it here. We check every suggestion before it appears in the calendar.","掲載されていない催しがあれば、お知らせください。確認のうえ、カレンダーに掲載します。"],
 land:["Wo findet sie statt?","Where does it take place?","開催国"],de:["Deutschland","Germany","ドイツ"],jp:["Japan","Japan","日本"],
@@ -44,14 +44,14 @@ function show(){document.documentElement.lang=L;document.title=x("ti")+" · Craf
 function merk(){FE.forEach(function(k){if($(k))V[k]=$(k).value.trim();});}
 function text(){return[["land",x(K)]].concat(FE.map(function(k){return[k,(V[k]||"").replace(/\s*\n\s*/g," ")];})).filter(function(z){return z[1];}).map(function(z){return(z[0]==="land"?["Land","Country","国"][LI[L]]:x(z[0]))+": "+z[1];}).join("\n");}
 function mail(){location.href="mailto:"+AN+"?subject="+encodeURIComponent(x("sub")+": "+V.titel)+"&body="+encodeURIComponent(text().replace(/\n/g,"\r\n"));}
-function direkt(){var g=$("go");if(g.disabled)return;g.disabled=true;g.textContent=x("busy");$("d").hidden=true;var q=new URLSearchParams({land:K,sprache:L,website:$("website").value});FE.forEach(function(k){q.set(k,V[k]||"");});
+function direkt(){var g=$("go");if(g.disabled)return;g.disabled=true;g.textContent=x("busy");$("d").hidden=true;var q=new URLSearchParams({land:K,sprache:L,website:$("website").value,zeit:Date.now()-T0});FE.forEach(function(k){q.set(k,V[k]||"");});
  var ab=new AbortController(),uhr=setTimeout(function(){ab.abort();},25000);
  fetch(ZIEL,{method:"POST",body:q,signal:ab.signal}).then(function(r){return r.json();}).then(function(j){if(!j.ok)throw 0;V={};$("f").hidden=true;$("in").hidden=true;$("d").innerHTML="<h2>"+x("okH")+"</h2><p>"+x("okT")+'</p><div class="r"><button class="btn" id="ne">'+x("neu")+"</button></div>";}).catch(function(){g.disabled=false;g.textContent=x("sendD");$("d").innerHTML="<h2>"+x("fail")+"</h2><p>"+x("failT")+" <b>"+AN+'</b></p><textarea readonly id="tx" aria-label="'+x("copy")+'">'+esc(text())+'</textarea><div class="r"><button class="btn" id="co">'+x("copy")+"</button></div>";}).then(function(){clearTimeout(uhr);$("d").hidden=false;$("d").focus();});}
 $("f").addEventListener("submit",function(ev){ev.preventDefault();merk();var b=[],m="";["titel","beginn","stadt","link"].forEach(function(k){if(!V[k])b.push(k);});if(b.length)m=x("miss");else if(!/^https?:\/\/[^\s.]+\.\S+/.test(V.link)){b=["link"];m=x("badL");}else if(V.ende&&V.ende<V.beginn){b=["ende"];m=x("badD");}else if(V.mail&&!/^[^\s@<>,;]+@[^\s@<>,;]+\.[^\s@<>,;]+$/.test(V.mail)){b=["mail"];m=x("badM");}
  FE.forEach(function(k){$(k).setAttribute("aria-invalid",b.indexOf(k)>=0);});$("err").hidden=!m;$("err").textContent=m;if(m){$(b[0]).focus();return;}
  if(ZIEL){direkt();return;}
  $("d").innerHTML="<h2>"+x("done")+"</h2><p>"+x("alt")+" <b>"+AN+'</b></p><textarea readonly id="tx" aria-label="'+x("copy")+'">'+esc(text())+'</textarea><div class="r"><button class="btn" id="co">'+x("copy")+'</button><button class="btn" id="ag">'+x("again")+"</button></div>";$("d").hidden=false;$("d").focus();mail();});
-document.addEventListener("click",function(ev){var b=ev.target.closest("button");if(!b)return;if(b.id==="co"){$("tx").select();var f=function(){b.textContent=x("copied");};if(navigator.clipboard)navigator.clipboard.writeText($("tx").value).then(f,function(){document.execCommand("copy");f();});else{document.execCommand("copy");f();}return;}if(b.id==="ag"){mail();return;}if(b.id==="ne"){show();$("titel").focus();return;}
+document.addEventListener("click",function(ev){var b=ev.target.closest("button");if(!b)return;if(b.id==="co"){$("tx").select();var f=function(){b.textContent=x("copied");};if(navigator.clipboard)navigator.clipboard.writeText($("tx").value).then(f,function(){document.execCommand("copy");f();});else{document.execCommand("copy");f();}return;}if(b.id==="ag"){mail();return;}if(b.id==="ne"){T0=Date.now();show();$("titel").focus();return;}
  if(b.dataset.k||b.dataset.l){merk();if(b.dataset.k)K=b.dataset.k;else L=b.dataset.l;Q.set("land",K);Q.set("lang",L);try{history.replaceState(null,"",location.pathname+"?"+Q);}catch(e){}show();}});show();
 })();
 </script>
