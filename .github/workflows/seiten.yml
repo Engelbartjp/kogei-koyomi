@@ -1,0 +1,43 @@
+# Baut die Seiten in docs/ aus den aktuellen Daten beider Kalender, damit Suchmaschinen und KI-Suchen alle Termine lesen können.
+name: seiten
+on:
+  push:
+    branches: [main]
+    paths: ["data/events.json", "shared/**", ".github/workflows/seiten.yml"]
+  schedule:
+    - cron: "23 3 * * *"   # täglich: abgelaufene Termine fallen heraus, neue aus koyomi-events kommen dazu
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: seiten
+jobs:
+  bauen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/checkout@v4
+        with:
+          repository: Engelbartjp/koyomi-events
+          path: .deutschland
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 shared/build.py --de .deutschland/data/events.json
+      - run: python3 shared/test_lesbar.py --de .deutschland/data/events.json --ohne-browser
+      - name: Veröffentlichen, nur wenn sich etwas geändert hat
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add docs
+          if git diff --cached --quiet; then echo "Keine Änderung"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Seiten aus aktuellen Daten gebaut"
+          git pull --rebase
+          git push
+          # Commits mit dem Actions-Token lösen keinen Pages-Bau aus, darum ausdrücklich anfordern
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds"

@@ -1,0 +1,5 @@
+# Suchmaschinen und KI-Suchen sind willkommen
+User-agent: *
+Allow: /
+
+Sitemap: https://calendar.craftkai.com/sitemap.xml
