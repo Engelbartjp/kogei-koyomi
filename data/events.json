@@ -3,7 +3,7 @@
   "name": "KŌGEI-KOYOMI 工芸暦",
   "brand": "Craftkai",
   "schema_version": 1,
-  "updated": "2026-12-25T03:51:07+01:00",
+  "updated": "2027-01-01T00:47:54+01:00",
   "next_update": "2027-01-01",
   "note": {
    "ja": "掲載情報は主催者の公式発表に基づきます。お出かけ前に公式サイトをご確認ください。",
@@ -8695,6 +8695,38 @@
    "type": "fireworks",
    "crafts": [],
    "url": "https://www.sumidagawa-hanabi.com/"
+  },
+  {
+   "id": "otani-yaki-kamamatsuri-2027",
+   "title": {
+    "ja": "大谷焼窯まつり",
+    "de": "Ofenfest der Ōtani-Keramik",
+    "en": "Otani ware kiln festival"
+   },
+   "typical": {
+    "ja": "例年11月第2土日、大麻町大谷の窯元6軒",
+    "de": "üblich zweites Novemberwochenende, in den sechs Töpfereien von Ōtani",
+    "en": "usually the second weekend of November, at the six kilns of Otani"
+   },
+   "expected_month": "2027-11",
+   "prefecture": {
+    "ja": "徳島県",
+    "de": "Tokushima",
+    "en": "Tokushima"
+   },
+   "city": {
+    "ja": "鳴門市",
+    "de": "Naruto",
+    "en": "Naruto"
+   },
+   "lat": 34.158,
+   "lng": 134.54,
+   "geo_precision": "city",
+   "type": "pottery_fair",
+   "crafts": [
+    "keramik"
+   ],
+   "url": "https://r.goope.jp/ootaniyaki/"
   }
  ],
  "recurring": [
