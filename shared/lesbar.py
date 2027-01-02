@@ -174,6 +174,7 @@ CSS = """*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:
 .w{max-width:900px;margin:0 auto;padding:0 20px}.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--ink);color:#fff;padding:12px 18px;z-index:9}
 .site{border-bottom:1px solid var(--line)}.site .w{display:flex;align-items:center;flex-wrap:wrap;gap:4px 18px;padding-top:12px;padding-bottom:12px}.logo{text-decoration:none;min-height:44px;display:flex;align-items:center;margin-right:auto}.logo b{font:500 30px/1 var(--serif);letter-spacing:-.025em}.logo i{font:400 23px/1 var(--kanji);color:var(--gold);margin-left:7px}
 .lang{display:flex;border:1px solid var(--edge)}.lang a,.lang b{min-width:44px;height:44px;padding:0 11px;font-size:14px;font-weight:500;display:flex;align-items:center;justify-content:center;text-decoration:none}.lang>*+*{border-left:1px solid var(--line)}.lang b{background:var(--ink);color:var(--card)}
+.sn{flex:0 0 100%;display:flex;gap:0 28px;overflow-x:auto;scrollbar-width:none}.sn a{flex:none;display:flex;align-items:center;min-height:44px;min-width:44px;text-decoration:none;font-size:11.52px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink2)}.sn a:hover{color:var(--ink)}.sn .on{color:var(--gold2)}
 .bc{font-size:14px;color:var(--ink2);padding:16px 0 0}.bc a{display:inline-block;padding:6px 0}h1{font:400 40px/1.15 var(--serif);letter-spacing:-.02em;margin:6px 0 12px;text-wrap:balance}.le{font-size:18px;max-width:64ch}.le+.le{margin-top:8px;font-size:16px}.st{font-size:14px;color:var(--ink2);margin-top:8px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;background:var(--shu);color:#fff;text-decoration:none;margin:18px 0 6px}.btn:hover{background:var(--shu2)}
 .nv{margin-top:18px}.nv h2{font:500 14px/1.4 var(--sans);color:var(--ink2);margin:12px 0 6px}.nv ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}.nv a,.nv b{display:flex;align-items:center;min-height:44px;padding:0 13px;border:1px solid var(--edge);background:var(--card);text-decoration:none;font-size:15px;font-weight:400}.nv a:hover{background:var(--soft)}.nv b{background:var(--ink);color:var(--card);border-color:var(--ink)}
@@ -182,12 +183,14 @@ CSS = """*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:
 .no{font-size:14.5px;color:var(--ink2);padding:26px 0 34px}.no a{display:inline-block;padding:10px 0}footer{background:var(--night);color:#f3eee5}footer .w{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;padding-top:14px;padding-bottom:14px}footer b{font:400 17px var(--serif);margin-right:auto}footer a{display:flex;align-items:center;min-height:44px;color:#e4dccf;font-size:14px}
 @media(max-width:640px){.w{padding-left:14px;padding-right:14px}h1{font-size:30px}.le{font-size:17px}article{grid-template-columns:minmax(0,1fr);margin-left:-14px;margin-right:-14px;border-left:0;border-right:0;padding:14px}.d em{display:inline;margin-left:8px}.li{margin:0 -14px;border-left:0;border-right:0}.li li{padding:12px 14px}.g>h2{font-size:23px}}"""
 
+NAV = (("/articles", {"de": "Artikel", "en": "Articles", "ja": "記事"}), ("/workshops", {"de": "Workshops", "en": "Workshops", "ja": "ワークショップ"}), ("/kogei", {"de": "Kogei", "en": "Kogei", "ja": "工芸"}), ("", {"de": "Kalender", "en": "Calendar", "ja": "カレンダー"}), ("/services", {"de": "Dienste", "en": "Services", "ja": "サービス"}))   # wie NAV in shared/template.html
 def shell(fonts, up, l, title, desc, path, alts, index, crumbs, ld, body, img):
     j = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     bc = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": U + p} for i, (n, p) in enumerate(crumbs)]}
     head = "".join(f'<link rel="alternate" hreflang="{q}" href="{U}{p}">\n' for q, p in list(alts.items()) + [("x-default", alts["en"])]) if index else '<meta name="robots" content="noindex,follow">\n'
     og = "".join(f'<meta property="og:{a}" content="{esc(b)}">\n' for a, b in (("type", "website"), ("site_name", "Craftkai"), ("title", title), ("description", desc), ("url", U + path), ("image", U + img)))
     lg = "".join(f'<b lang="{q}" aria-current="page">{n}</b>' if q == l else f'<a href="{up}{alts[q]}" lang="{q}" hreflang="{q}">{n}</a>' for q, n in (("de", "DE"), ("en", "EN"), ("ja", "日本語")))
+    sn = "".join(f'<a href="{"https://craftkai.com" + h if h else up + ("?lang=" + l)}"{"" if h else ' class="on"'}>{n[l]}</a>' for h, n in NAV)
     cr = " › ".join(f'<a href="{up}{p}">{esc(n)}</a>' if i < len(crumbs) - 1 else f"<span>{esc(n)}</span>" for i, (n, p) in enumerate(crumbs))
     return f"""<!DOCTYPE html>
 <html lang="{l}">
@@ -205,7 +208,7 @@ def shell(fonts, up, l, title, desc, path, alts, index, crumbs, ld, body, img):
 </head>
 <body>
 <a class="skip" href="#main">{x("skip", l)}</a>
-<header class="site"><div class="w"><a class="logo" href="https://craftkai.com/"><b>Craftkai</b><i lang="ja">会</i></a><nav class="lang" aria-label="Sprache / Language / 言語">{lg}</nav></div></header>
+<header class="site"><div class="w"><a class="logo" href="https://craftkai.com/"><b>Craftkai</b><i lang="ja">会</i></a><nav class="lang" aria-label="Sprache / Language / 言語">{lg}</nav><nav class="sn" aria-label="Craftkai">{sn}</nav></div></header>
 <main class="w" id="main">
 <nav class="bc" aria-label="Breadcrumb">{cr}</nav>
 {body}

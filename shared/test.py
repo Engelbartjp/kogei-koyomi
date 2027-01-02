@@ -94,7 +94,7 @@ with sync_playwright() as p:
     g = page("", 390, 844); g.evaluate("location.hash='#map/kansai'"); g.wait_for_timeout(80); g.click("#tab-week"); g.go_back(); g.wait_for_timeout(100); ok(g.evaluate("location.hash.startsWith('#map/kansai')&&KKtest.S.reg==='kansai'"), "Zurück-Taste führt eine Ansicht zurück"); g.context.close()
     g = page("#map", 390, 844); g.wait_for_timeout(300); ok(g.evaluate("scrollY") == 0, "#map öffnet oben"); g.context.close()
     for w in (390, 768, 1440):
-        g = page("", w); ok(g.evaluate("()=>{const a=[...document.querySelectorAll('#sitenav a')].map(e=>e.getBoundingClientRect());return a.every((r,i)=>!i||r.x>=a[i-1].right)&&[...document.querySelectorAll('#sitenav a')].every(e=>e.scrollWidth<=e.clientWidth+1)}"), f"Navigation ohne Überlappung bei {w} px"); g.context.close()
+        g = page("", w); ok(g.evaluate("()=>{const a=[...document.querySelectorAll('#sitenav a')].filter(e=>e.offsetParent).map(e=>e.getBoundingClientRect());return a.every((r,i)=>!i||r.x>=a[i-1].right)&&[...document.querySelectorAll('#sitenav a')].every(e=>e.scrollWidth<=e.clientWidth+1)}"), f"Navigation ohne Überlappung bei {w} px"); g.context.close()
     miss = []
     for u in RG:
         for w in (390, 1440):

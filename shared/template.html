@@ -13,31 +13,40 @@ __HEADLINKS__
 --serif:"Fraunces","Noto Serif JP","Hiragino Mincho ProN","Yu Mincho","Times New Roman",serif;--sans:"Inter Tight","Noto Sans JP","Hiragino Sans","Yu Gothic",system-ui,sans-serif;--kanji:"Craftkai Kanji","Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scrollbar-gutter:stable}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.55 var(--sans);letter-spacing:.005em;-webkit-font-smoothing:antialiased}
 button,select{font:inherit;color:inherit}
 button{cursor:pointer}
 a{color:inherit}
 h1,h2,h3,h4,p{margin:0}
 [hidden]{display:none!important}
-.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 32px}
 .skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:12px 18px;z-index:9}.skip:focus{left:8px;top:8px}
 :focus-visible{outline:3px solid var(--shu);outline-offset:2px}html:not([data-kb]) :focus-visible{outline:none}
-/* Kopf */
+/* Kopf: Maße und Menü wie auf craftkai.com. Ändert sich dort das Menü, hier NAV anpassen und in shared/lesbar.py NAV */
+.strip{height:35px;border-bottom:1px solid var(--line);overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 64px,#000 calc(100% - 64px),transparent);mask-image:linear-gradient(90deg,transparent,#000 64px,#000 calc(100% - 64px),transparent)}
+.strip div{display:flex;width:max-content;animation:zug 40s linear infinite}.strip:hover div{animation-play-state:paused}@keyframes zug{to{transform:translateX(-50%)}}
+.strip span{display:flex;align-items:center;gap:8px;height:34px;padding:0 24px;font-size:14px;font-weight:500;white-space:nowrap}.strip [data-cty]{cursor:pointer}.strip [data-cty]:hover{color:var(--shu2)}.strip .no{color:#7c776d}
+.strip small{font-size:8.8px;letter-spacing:.25em;text-transform:uppercase;border:1px solid var(--line);padding:2px 6px;margin-left:4px}
+.fl{display:block;width:20px;height:20px;background:center/cover;box-shadow:0 0 0 1px rgba(28,28,26,.1)}.strip .fl{width:18px;height:12px}.f-de{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20' preserveAspectRatio='xMidYMid slice'%3E%3Cpath d='M0 0h30v20H0z' fill='%23ffce00'/%3E%3Cpath d='M0 0h30v13.3H0z' fill='%23d00'/%3E%3Cpath d='M0 0h30v6.7H0z'/%3E%3C/svg%3E")}.f-ja{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20' preserveAspectRatio='xMidYMid slice'%3E%3Cpath d='M0 0h30v20H0z' fill='%23fff'/%3E%3Ccircle cx='15' cy='10' r='6' fill='%23bc002d'/%3E%3C/svg%3E")}.f-nl{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20' preserveAspectRatio='xMidYMid slice'%3E%3Cpath d='M0 0h30v20H0z' fill='%23fff'/%3E%3Cpath d='M0 0h30v6.7H0z' fill='%23ae1c28'/%3E%3Cpath d='M0 13.3h30V20H0z' fill='%2321468b'/%3E%3C/svg%3E")}.f-fr{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20' preserveAspectRatio='xMidYMid slice'%3E%3Cpath d='M0 0h30v20H0z' fill='%23fff'/%3E%3Cpath d='M0 0h10v20H0z' fill='%23002395'/%3E%3Cpath d='M20 0h10v20H20z' fill='%23ed2939'/%3E%3C/svg%3E")}.f-en{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20' preserveAspectRatio='xMidYMid slice'%3E%3Cpath d='M0 0h30v20H0z' fill='%23012169'/%3E%3Cpath d='M0 0l30 20M30 0L0 20' stroke='%23fff' stroke-width='4'/%3E%3Cpath d='M0 0l30 20M30 0L0 20' stroke='%23c8102e' stroke-width='1.6'/%3E%3Cpath d='M15 0v20M0 10h30' stroke='%23fff' stroke-width='6.6'/%3E%3Cpath d='M15 0v20M0 10h30' stroke='%23c8102e' stroke-width='4'/%3E%3C/svg%3E")}
+.top{display:flex;align-items:center;gap:16px;min-height:94px}
 .site{border-bottom:1px solid var(--line)}
-.top{display:flex;align-items:center;gap:10px 32px;padding-top:14px;padding-bottom:12px}
+.auth{display:flex;align-items:center;gap:8px}.auth a{font-size:12px;line-height:16px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;white-space:nowrap;padding:6px 0;color:var(--ink2)}.auth a:hover{color:var(--shu2)}
+.auth .join,.auth .join:hover{background:#8f5a34;color:#fff;padding:6px 12px}.auth .join:hover{background:var(--gold2)}
 .logo{text-decoration:none;line-height:1;flex:none;min-height:44px;display:block;align-content:center}
-.logo small{display:block;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink2);margin-bottom:5px}
-.logo b{font:500 32px/1 var(--serif);letter-spacing:-.025em}.logo i{font:400 24px/1 var(--kanji);color:var(--gold);margin-left:7px}
-.sitenav{display:flex;gap:4px 24px;margin-left:auto}
-.sitenav a{flex:0 0 auto;white-space:nowrap;display:flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;text-decoration:none;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
-.sitenav a:hover,.sitenav .on{color:var(--shu2)}.sitenav .on{box-shadow:inset 0 -2px var(--shu)}
-.lang{display:flex;border:1px solid var(--edge);flex:none}
-.lang button{border:0;background:none;min-width:44px;height:44px;padding:0 11px;font-size:14px;font-weight:500}
-.lang button+button{border-left:1px solid var(--line)}
-.lang [aria-pressed=true]{background:var(--ink);color:var(--card)}
+.logo small{display:block;font-size:9.6px;letter-spacing:.28em;text-transform:uppercase;color:var(--ink2);margin-bottom:5px}
+.logo b{font:500 36px/40px var(--serif);letter-spacing:-.025em}.logo i{font:400 25.6px/1 var(--kanji);color:var(--gold);margin-left:8px}
+.sitenav{display:flex;flex:1;justify-content:center;gap:4px 36px}
+.sitenav a{flex:0 0 auto;white-space:nowrap;display:flex;align-items:center;min-height:44px;text-decoration:none;font-size:11.52px;letter-spacing:.32em;text-transform:uppercase;color:var(--ink2)}
+.sitenav a:hover{color:var(--ink)}.sitenav .on,.sitenav .on:hover{color:var(--gold2)}.sitenav .mo{display:none}
+.lang{display:flex;border:1px solid var(--line);background:linear-gradient(#d5cdbf,#dbd3c6);padding:4px;flex:none}
+.lang button{border:0;background:none;width:28px;height:28px;padding:0;display:grid;place-items:center}
+.lang .fl{opacity:.6}.lang button:hover .fl{opacity:1}.lang [aria-pressed=true]{background:var(--paper);box-shadow:0 0 0 1px var(--gold)}.lang [aria-pressed=true] .fl{opacity:1;width:22px;height:22px}
+.ico{flex:none;width:36px;height:36px;border:1px solid var(--line);background:var(--paper);display:grid;place-items:center;padding:0;margin-left:-8px}.ico:hover{border-color:var(--shu);color:var(--shu2)}.ico svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#burger{display:none}
 /* Titel und Länderwechsel */
-.intro{display:grid;grid-template-columns:1fr auto;gap:8px 28px;align-items:center;padding-top:22px;padding-bottom:16px}
-.intro h1{font:400 44px/1.1 var(--serif);letter-spacing:-.02em}
+.intro{display:grid;grid-template-columns:1fr auto;gap:8px 28px;align-items:center;padding-top:30px;padding-bottom:16px}
+.ey{font-size:11px;line-height:16px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--shu2);margin-bottom:6px}
+.intro h1{font:400 48px/1.05 var(--serif);letter-spacing:-.02em}
 .intro h1 i{font:400 1em/1 var(--kanji);color:var(--gold2);margin-right:.18em}
 .intro .tl{grid-column:1;color:var(--ink2);min-height:1.55em}
 .sw{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--shu);background:var(--card)}
@@ -54,7 +63,7 @@ h1,h2,h3,h4,p{margin:0}
 .stale{margin-top:14px;padding:10px 14px;border:1px solid var(--line);border-left:4px solid var(--gold);background:var(--card);font-size:15px}
 .panel{padding:16px 0 44px;min-height:60vh}
 .head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;margin-bottom:16px}
-.head h2{font:400 28px/1.2 var(--serif);letter-spacing:-.01em}
+.head h2{font:400 30px/1.2 var(--serif);letter-spacing:-.01em}
 .head p{color:var(--ink2);flex-basis:100%}
 .nav{display:flex;gap:6px;margin-left:auto}
 .btn{border:1px solid var(--edge);background:var(--card);min-height:44px;min-width:44px;padding:0 15px;font-size:15px;font-weight:500;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:6px}
@@ -95,7 +104,7 @@ h1,h2,h3,h4,p{margin:0}
 .src{font-size:12.5px;color:var(--ink2);margin-top:8px;overflow-wrap:anywhere}
 .lst{background:var(--card);border:1px solid var(--line)}
 .lh{display:flex;gap:8px 14px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:14px 18px 12px;border-bottom:1px solid var(--line)}
-.lh h2{font:400 23px/1.25 var(--serif)}
+.lh h2{font:400 24px/1.25 var(--serif);letter-spacing:-.01em}
 .lh p{font-size:15px;color:var(--ink2)}
 .lh .filters{flex-basis:100%;margin:2px 0 0}.lh .filters select{background-color:#fbf8f2}.lh .tgl[aria-pressed=false]{background:#fbf8f2}.lh .filters select.set{background-color:var(--soft)}
 .gh{font:600 13px/1.4 var(--sans);letter-spacing:.04em;color:var(--ink2);padding:16px 18px 5px}
@@ -185,15 +194,17 @@ details.mon summary:hover{background:var(--wash)}
 noscript p{padding:20px;background:var(--card)}
 /* Lesbare Liste für Suchmaschinen und Browser ohne JavaScript, siehe shared/lesbar.py */
 .js #lesbar{display:none}#lesbar h2,#lesbar h3{font:400 24px/1.3 var(--serif);margin:26px 0 8px}#lesbar li{padding:4px 0}
-body.ja .logo small,body.ja .sitenav a{letter-spacing:.05em}
-@media(max-width:1000px){.top{flex-wrap:wrap}.sitenav{order:3;width:100%;margin:0;overflow-x:auto;scrollbar-width:none;gap:0 22px}.sitenav a{letter-spacing:.12em;white-space:nowrap}.lang{margin-left:auto}}
+body.ja .logo small{letter-spacing:.1em}
+@media(max-width:1260px){.sitenav{gap:4px 24px}.sitenav a{letter-spacing:.2em}}
+@media(max-width:1100px){.wrap{padding:0 20px}.top{flex-wrap:wrap;min-height:70px;gap:0 12px}.auth,#shop{display:none}.lang{margin-left:auto}#burger{display:grid}.ico{width:44px;height:44px;margin:0}.lang{padding:0}.lang button{width:44px;height:44px}
+ .sitenav{display:none;order:9;flex:0 0 100%;border-top:1px solid var(--line);padding:6px 0 4px}.sitenav.auf{display:block}.sitenav a{letter-spacing:.24em;font-size:13px;min-height:48px}.sitenav a+a{border-top:1px solid #cdc4b6}.sitenav .mo{display:flex}}
 @media(max-width:900px){.mg{grid-template-columns:minmax(0,1fr);gap:20px}.mapbox{position:static}.jump{display:flex;position:sticky;bottom:10px;margin:12px auto 0;background:var(--ink);color:#fff;border-color:var(--ink);max-width:100%;box-shadow:0 2px 10px rgba(31,27,24,.3)}.jump:hover{color:#fff}.map{max-height:none;max-width:620px;margin:0 auto}.three{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){
  .wrap{padding:0 14px}
- .top{padding-top:9px;padding-bottom:0;gap:0 12px}.logo small{display:none}.logo b{font-size:27px}.logo i{font-size:21px}
- .lang button{font-size:14px;padding:0 9px}
- .sitenav{gap:0 18px}.sitenav a{font-size:12px;letter-spacing:.06em}
- .intro{padding-top:12px;padding-bottom:6px;gap:8px 10px}.intro h1{font-size:27px}
+ .top{min-height:62px;gap:8px;padding-top:8px;padding-bottom:8px}.logo small{display:none}.logo b{font-size:27px}.logo i{font-size:21px;margin-left:6px}
+ .lang button{width:40px}
+ .ey{font-size:10px;line-height:14px;margin-bottom:2px}
+ .intro{padding-top:12px;padding-bottom:6px;gap:8px 10px}.intro h1{font-size:27px;white-space:nowrap}
  .intro .tl{font-size:14.5px;line-height:1.35;min-height:0}
  .sw a{min-width:0;height:46px;padding:0 10px;font-size:14px}
  .tabs{margin:0 -14px;padding:0 4px;justify-content:space-between}.tabs button,.tabs button:first-child{padding:0 6px;height:50px;font-size:15px;line-height:1.15}.tabs button:has(.wd2){display:flex;flex-direction:column;align-items:center;justify-content:center}.tabs .wd2{font-size:12px}.tabs i{display:none}
@@ -207,18 +218,22 @@ body.ja .logo small,body.ja .sitenav a{letter-spacing:.05em}
  .day .ds{display:flex;flex-wrap:wrap;gap:3px;margin-top:2px}.day .ds i{width:8px;height:8px;border-radius:50%}.day .ds small{font-size:11.5px;line-height:9px;color:var(--ink2)}
  .grid{grid-template-columns:minmax(0,1fr)}
 }
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:350px){.logo i{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main" id="skip"></a>
-<header class="site"><div class="wrap top">
+<header class="site"><div class="strip" id="strip" aria-hidden="true"></div><div class="wrap top">
+ <div class="auth"><a href="https://craftkai.com/login">Sign in</a><a class="join" href="https://craftkai.com/signup">Join</a></div>
  <a class="logo" href="https://craftkai.com/"><small id="sl"></small><b>Craftkai</b><i>会</i></a>
  <nav class="sitenav" id="sitenav" aria-label="Craftkai"></nav>
- <div class="lang" id="lang" role="group" aria-label="Sprache / Language / 言語"><button data-l="de" lang="de">DE</button><button data-l="en" lang="en">EN</button><button data-l="ja" lang="ja">日本語</button></div>
+ <div class="lang" id="lang" role="group" aria-label="Language / Sprache / 言語"><button data-l="en" lang="en" aria-label="English" title="English"><i class="fl f-en"></i></button><button data-l="de" lang="de" aria-label="Deutsch" title="Deutsch"><i class="fl f-de"></i></button><button data-l="ja" lang="ja" aria-label="日本語" title="日本語"><i class="fl f-ja"></i></button></div>
+ <a class="ico" id="shop" href="https://craftkai.com/#craftkai-store"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2 2h2l2.7 12.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 1.9-1.6L22 7H5.1"/></svg></a>
+ <button class="ico" id="burger" aria-controls="sitenav" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
 </div></header>
 <div class="wrap">
- <div class="intro"><h1><i lang="ja">暦</i>Koyomi</h1><nav class="sw" id="sw"></nav><p class="tl" id="tl"></p><button class="mk" id="mk" data-go="saved"></button></div>
+ <div class="intro"><div><p class="ey" id="ey"></p><h1><i lang="ja">暦</i>Koyomi</h1></div><nav class="sw" id="sw"></nav><p class="tl" id="tl"></p><button class="mk" id="mk" data-go="saved"></button></div>
  <div class="tabs" id="tabs" role="tablist"></div>
  <p class="stale" id="stale" hidden></p>
  <main class="panel" id="main" role="tabpanel" tabindex="-1">__LESBAR__</main>
@@ -278,7 +293,8 @@ var X={
  expd:["Erwartet, Datum noch nicht bestätigt","Expected, date not confirmed yet","開催見込み（日程未確定）"],expN:["erwartet","expected","件 見込み"],legExp:["nur erwartete Termine","expected events only","見込みのみ"],jump:["anzeigen","show","を見る"],running:["laufend","running","件 開催中"],thisDay:["An diesem Tag","On this day","この日"],still:["Läuft noch","Still running","開催中"],unconf:["Noch nicht bestätigt","Not yet confirmed","未確定"],taxi:["Adresse für Taxi und Karte","Address for taxi and maps","所在地"],toTop:["Zurück zur Übersicht","Back to overview","一覧図へ戻る"],nMore:["weitere","more","件ほか"]
 };
 var LI={de:0,en:1,ja:2};
-var NAV=[["/",["Start","Home","ホーム"]],["/articles",["Artikel","Articles","記事"]],["/workshops",["Workshops","Workshops","ワークショップ"]],["/products",["Produkte","Products","商品"]],["/services",["Dienste","Services","サービス"]]];
+var NAV=[["/articles",["Artikel","Articles","記事"]],["/workshops",["Workshops","Workshops","ワークショップ"]],["/kogei",["Kogei","Kogei","工芸"]],[0,["Kalender","Calendar","カレンダー"]],["/services",["Dienste","Services","サービス"]]],
+ LEISTE=[["ja","jp",["Japan","Japan","日本"]],["de","de",["Deutschland","Germany","ドイツ"]],["nl",0,["Niederlande","Netherlands","オランダ"]],["fr",0,["Frankreich","France","フランス"]]];
 var MON=[["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"],["January","February","March","April","May","June","July","August","September","October","November","December"]];
 var WD=[["So","Mo","Di","Mi","Do","Fr","Sa"],["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],["日","月","火","水","木","金","土"]];
 var SK=["小寒 Shōkan 01-05","大寒 Daikan 01-20","立春 Risshun 02-04","雨水 Usui 02-19","啓蟄 Keichitsu 03-06","春分 Shunbun 03-21","清明 Seimei 04-05","穀雨 Kokuu 04-20","立夏 Rikka 05-06","小満 Shōman 05-21","芒種 Bōshu 06-06","夏至 Geshi 06-21","小暑 Shōsho 07-07","大暑 Taisho 07-23","立秋 Risshū 08-08","処暑 Shosho 08-23","白露 Hakuro 09-08","秋分 Shūbun 09-23","寒露 Kanro 10-08","霜降 Sōkō 10-23","立冬 Rittō 11-07","小雪 Shōsetsu 11-22","大雪 Taisetsu 12-07","冬至 Tōji 12-22"].map(function(s){return s.split(" ");});
@@ -587,8 +603,11 @@ function frameLinks(){var a=$("sw").querySelector("a:not(.on)");if(!a)return;var
 function frame(){
  var nar=innerWidth<=600;document.documentElement.lang=L;document.body.className=L;document.title=t(C.title);
  $("skip").textContent=x("skip");$("sl").textContent=x("slogan");$("tl").textContent=t(innerWidth<=800?C.short:C.tagline);
- $("sitenav").innerHTML=NAV.map(function(n){return'<a href="https://craftkai.com'+n[0]+'">'+n[1][LI[L]]+"</a>";}).join("")+'<a class="on" href="#map" data-go="map" aria-current="page">'+["Kalender","Calendar","カレンダー"][LI[L]]+"</a>";
- var nv=$("sitenav");if(nv.scrollWidth>nv.clientWidth)nv.scrollLeft=nv.scrollWidth;
+ var K="https://craftkai.com",i=LI[L];
+ $("sitenav").innerHTML=NAV.map(function(n){return n[0]?'<a href="'+K+n[0]+'">'+n[1][i]+"</a>":'<a class="on" href="#map" data-go="map" aria-current="page">'+n[1][i]+"</a>";}).join("")+'<a class="mo" href="'+K+'/#craftkai-store">Shop</a><a class="mo" href="'+K+'/login">Sign in</a><a class="mo" href="'+K+'/signup">Join</a>';
+ var z=LEISTE.map(function(c){return"<span"+(c[1]?' data-cty="'+c[1]+'"':' class="no"')+'><i class="fl f-'+c[0]+'"></i>'+c[2][i]+(c[1]?"":"<small>"+["Demnächst","Coming soon","近日公開"][i]+"</small>")+"</span>";}).join("");
+ if($("strip").dataset.s!==L){$("strip").dataset.s=L;$("strip").innerHTML="<div>"+z+z+z+z+z+z+z+z+"</div>";}
+ $("ey").textContent=["Kalender","Calendar","カレンダー"][i];$("shop").setAttribute("aria-label","Craftkai Shop");$("burger").setAttribute("aria-label",["Menü","Menu","メニュー"][i]);
  [].forEach.call($("lang").children,function(b){b.setAttribute("aria-pressed",b.dataset.l===L);});
  $("sw").setAttribute("aria-label",x("swLabel"));
  $("sw").innerHTML=["de","jp"].map(function(k){var on=S.cty===k,s=x((nar?"sh":"in")+(k==="de"?"De":"Jp"));return'<a href="#'+S.tab+'" data-cty="'+k+'"'+(on?' class="on" aria-current="page"':"")+">"+s+"</a>";}).join("");
@@ -604,12 +623,14 @@ function keepFocus(fn){var a=document.activeElement,s=null;if(a&&a!==document.bo
 function tab(k,focus){S.grp={};S.tab=k;S.open=null;S.sel=null;S.lim=40;S.day=null;if(k!=="map")S.reg=null;frame();render();hash();var b=$("tab-"+k),T=$("tabs");if(!b){scrollTo(0,0);return;}T.scrollLeft=Math.max(0,b.offsetLeft-T.offsetLeft-50);if(focus)b.focus();if(T.getBoundingClientRect().top<0)T.scrollIntoView({block:"start"});}
 function fromHash(){var hz=location.hash.replace("#",""),zm=/\/zeit\/(30|90|all)/.exec(hz),q=hz.replace(/\/zeit\/\w+/,"").split("/"),k=q[0];if(C.alias&&C.alias[q[1]])q[1]=C.alias[q[1]];if(k==="main")return;PEND=null;if(k==="e"&&q[1]){try{PEND=decodeURIComponent(q[1]);}catch(e){}S.tab="map";S.sel=S.reg=null;S.when="all";S.open=PEND;return;}S.tab=k==="saved"?k:TABS.indexOf(k)>=0?k:"map";S.sel=null;S.open=null;S.up=null;S.reg=S.tab==="map"&&regDef(q[1])?q[1]:null;var o=S.reg?2:1,w=null;try{w=q[o+1]&&decodeURIComponent(q[o+1]);}catch(e){}if(S.tab==="map"&&w)S.sel=q[o]==="flaeche"&&M[S.reg||C.overview].poly[w]?{a:w}:q[o]==="ort"?{p:w.split("|")[0],ks:w.split("|")}:null;if(S.tab==="map"){S.when=zm?zm[1]:bare()?C.startWhen:"all";S.grp={};}}
 document.addEventListener("click",function(ev){
- var b=ev.target.closest("button,a,.dot,.lt,.ar,.bar,svg.map"),z;if(!b)return;var d=b.dataset||{};
+ var b=ev.target.closest("button,a,.strip [data-cty],.dot,.lt,.ar,.bar,svg.map"),z;if(!b)return;var d=b.dataset||{};
  if(b.id==="mapsvg"||d.pl!=null||d.ar!=null){ /* nächster Punkt gewinnt, damit kleine Punkte am Handy treffbar sind */
   if(d.pl!=null&&(ev.detail===0||b.classList.contains("lt"))){keepFocus(function(){pickPlace(d.pl,null,d.ks);});return;}
   var svg=$("mapsvg"),r=svg.getBoundingClientRect(),vb=svg.viewBox.baseVal,sc=Math.min(r.width/vb.width,r.height/vb.height),ox=r.left+(r.width-vb.width*sc)/2,oy=r.top+(r.height-vb.height*sc)/2,best=null;
   svg.querySelectorAll(".dot").forEach(function(g){var q=g.dataset,dd=Math.hypot(ox+q.x*sc-ev.clientX,oy+q.y*sc-ev.clientY)-q.r*sc;if(dd<11&&(!best||dd<best.d))best={d:dd,p:q.pl,k:q.ks};});
   if(best)keepFocus(function(){pickPlace(best.p,null,best.k);});else if(d.ar!=null)pickPlace(null,d.ar);return;}
+ if(b.id==="burger"){var auf=$("sitenav").classList.toggle("auf");b.setAttribute("aria-expanded",auf);return;}
+ if(d.cty&&b.tagName==="SPAN"){if(d.cty!==S.cty)$("sw").querySelector("a:not(.on)").click();return;}
  if(d.cty){if(d.cty===S.cty){ev.preventDefault();return;}if(KK.preview){ev.preventDefault();S.reg=S.sel=S.open=null;S.f={region:"",cat:"",craft:"",major:false,hands:false,gem:false};S.lim=40;S.mon=null;keepFocus(function(){country(d.cty);all();hash();});}return;}
  if(d.l){L=d.l;try{localStorage.setItem("kk-lang",L);var u=new URL(location.href);if(u.searchParams.has("lang")){u.searchParams.set("lang",L);history.replaceState(null,"",u);}}catch(e){}keepFocus(all);return;}
  if(d.tab){tab(d.tab,true);return;}
